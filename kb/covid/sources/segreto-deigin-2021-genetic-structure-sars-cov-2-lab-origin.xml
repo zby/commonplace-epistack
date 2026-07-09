@@ -1,0 +1,1200 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">3812</journal-id><journal-id journal-id-type="pmc-domain">pheblackwell</journal-id><journal-title-group><journal-title>Bioessays</journal-title><abbrev-journal-title>Bioessays</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7744920</article-id><article-id pub-id-type="pmcaid">7744920</article-id><article-id pub-id-type="pmcaiid">7744920</article-id><article-id pub-id-type="pmid">33200842</article-id><article-id pub-id-type="doi">10.1002/bies.202000240</article-id><title-group><article-title>The genetic structure of SARS‐CoV‐2 does not rule out a laboratory origin</article-title><subtitle>SARS‐COV‐2 chimeric structure and furin cleavage site might be the result of genetic manipulation</subtitle></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Segreto</surname><given-names initials="R">Rossana</given-names></name><xref ref-type="aff" rid="bies202000240-aff-0001">1</xref><xref ref-type="author-notes" rid="_fncrsp93pmc__">✉</xref></contrib><contrib><name name-style="western"><surname>Deigin</surname><given-names initials="Y">Yuri</given-names></name><xref ref-type="aff" rid="bies202000240-aff-0002">2</xref></contrib></contrib-group><aff id="bies202000240-aff-0001"><label>
+<sup>1</sup>
+</label>Department of Microbiology, University of Innsbruck, Innsbruck, Austria</aff><aff id="bies202000240-aff-0002"><label>
+<sup>2</sup>
+</label>Youthereum Genetics Inc. Toronto, Ontario, Canada</aff><author-notes><fn id="correspondenceTo"><label>*</label><p>
+
+<bold>Correspondence</bold>
+, Rossana Segreto, Department of Microbiology, University of Innsbruck, Technikerstraße 25, 6020 Innsbruck, Austria. Email: <email>Rossana.Segreto@uibk.ac.at</email>
+
+</p></fn><fn id="_fncrsp93pmc__"><label>✉</label><p>Corresponding author.</p></fn></author-notes><pub-date><day>17</day><month>11</month><year>2020</year></pub-date><volume>43</volume><issue>3</issue><fpage>2000240</fpage><page-range>2000240</page-range><pub-history><event event-type="pmc-release"><date><day>17</day><month>12</month><year>2020</year></date></event></pub-history><permissions><copyright-statement>© 2020 The Authors. <italic>BioEssays</italic> published by Wiley Periodicals LLC</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="BIES-43-0.pdf" content-type="pmc-pdf"><?cloudpmc-path 5f99/7744920/36aa39a8b59a/BIES-43-0.pdf?><?cloudpmc-bucket app?><?size 733423?></self-uri><abstract id="abstract1"><title>Abstract</title><p>Severe acute respiratory syndrome‐coronavirus (SARS‐CoV)‐2′s origin is still controversial. Genomic analyses show SARS‐CoV‐2 likely to be chimeric, most of its sequence closest to bat CoV RaTG13, whereas its receptor binding domain (RBD) is almost identical to that of a pangolin CoV. Chimeric viruses can arise <italic>via</italic> natural recombination or human intervention. The furin cleavage site in the spike protein of SARS‐CoV‐2 confers to the virus the ability to cross species and tissue barriers, but was previously unseen in other SARS‐like CoVs. Might genetic manipulations have been performed in order to evaluate pangolins as possible intermediate hosts for bat‐derived CoVs that were originally unable to bind to human receptors? Both cleavage site and specific RBD could result from site‐directed mutagenesis, a procedure that does not leave a trace. Considering the devastating impact of SARS‐CoV‐2 and importance of preventing future pandemics, researchers have a responsibility to carry out a thorough analysis of all possible SARS‐CoV‐2 origins.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> BtCov/4991, furin cleavage site, Gain‐of‐function studies, pangolin CoV, RaTG13, receptor binding domain, SARS‐CoV‐2</p></sec></abstract><abstract id="bies202000240-abs-0001" abstract-type="graphical"><p>The perfect binding ability of SARS‐CoV‐2 to human cells and the presence of the furin cleavage site, which is new for SARS‐like coronaviruses, might derive from genetic manipulation performed during evolutionary studies. By combining a bat coronavirus backbone and a receptor binding domain from pangolin coronavirus the resulting <italic>chimera</italic> would seem completely natural.
+</p><boxed-text id="boxed-text1" position="anchor"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-1" xlink:href="BIES-43-0-g001.jpg"><?cloudpmc-path blobs/5f99/7744920/6f5a6f8a60b5/BIES-43-0-g001.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 180?><?original-width 161?><?scaled-height 180?><?scaled-width 161?></graphic></boxed-text></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Revised 2020 Oct 16; Received 2020 Sep 2; Accepted 2020 Oct 22; Issue date 2021 Mar.</p></sec></notes></front><body><sec id="bies202000240-sec-0010" disp-level="1"><title>INTRODUCTION</title><p>Nearly a year has passed since the outbreak of severe acute respiratory syndrome‐coronavirus 2 (SARS‐CoV‐2) in Wuhan, China, and its origin is still controversial. Despite the international research effort conducted, a natural host, either direct or intermediate, has not yet been identified. The hypothesis that the Wuhan Huanan Seafood Wholesale Market was the first source for animal–human virus transmission has now been conclusively dismissed<xref rid="bies202000240-note-0001" ref-type="fn">i</xref> and the few market samples that were collected showed only human‐adapted SARS‐CoV‐2, with no traces of zoonotic predecessor strains<xref rid="bies202000240-note-0002" ref-type="fn">ii</xref>. Almost all scientific papers published to date purport that SARS‐CoV‐2 has a natural origin, and the only published paper considering possible a lab origin<sup>[</sup>
+<xref rid="bies202000240-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>]</sup> focuses on serial passage as the technique that could justify SARS‐CoV‐2 special adaptation to human cells. We here describe how the two main SARS‐CoV‐2 features, (1) the presence of a furin cleavage site missing in other CoVs of the same group and (2) an receptor binding domain (RBD) optimized to bind to human cells<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> might be the result of lab manipulation techniques such as site‐directed mutagenesis. The acquisition of both unique features by SARS‐CoV‐2 more or less simultaneously is less likely to be natural or caused only by cell/animal serial passage.</p></sec><sec id="bies202000240-sec-0020" disp-level="1"><title>SARS‐COV‐2′S CLOSEST RELATIVES ARE BAT AND PANGOLIN CORONAVIRUSES</title><p>Zhou et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> from the Wuhan Institute of Virology (WIV) were the first to identify and characterize a new coronavirus (CoV), SARS‐CoV‐2. The genomic sequences obtained from early cases shared 79% sequence identity to the CoVs that caused severe acute respiratory syndrome (SARS‐CoV) in 2002–2003 and 96.2% sequence identity to RaTG13 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MN996532" ext-link-type="uri">MN996532</ext-link>), a CoV sequence detected from a <italic>Rhinolophus affinis</italic> bat. RaTG13 is currently the closest phylogenetic relative for SARS‐CoV‐2 found,<sup>[</sup>
+<xref rid="bies202000240-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup> but its complete genomic sequence was not published before the outbreak of SARS‐CoV‐2 and the original sample was collected in the Yunnan province (China) by the same group of WIV researchers in 2013. Zhou et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> stated to have found a match between SARS‐CoV‐2 and a short region of RNA‐dependent RNA polymerase (RdRp) of a CoV in their database and then fully sequenced the original sample collected in 2013, which they called RaTG13.</p><p>We discovered that the RdRp of RaTG13 has 100% nucleotide identity with the sequence BtCoV/4991 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/KP876546" ext-link-type="uri">KP876546</ext-link>), which was identified by Ge et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>]</sup> in a <italic>Rhinolophus affinis</italic> bat in the Yunnan province in 2013, same location and year as RaTG13. BtCoV/4991 was collected in a mine colonized by bats near Tongguanzhen, Mojiang, Yunnan. The WIV researchers were invited to investigate the mine after six miners there had contracted severe pneumonia in 2012<xref rid="bies202000240-note-0003" ref-type="fn">iii</xref>, and three of the miners have died.<sup>[</sup>
+<xref rid="bies202000240-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+<sup>]</sup> The miners have been tasked with clearing out bat droppings in the mine, and the severity of their pneumonia correlated with the duration of exposure to the mine.<sup>[</sup>
+<xref rid="bies202000240-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+<sup>]</sup> Four miners’ samples subsequently underwent testing at WIV, where Immunoglobulin G (IgG) antibodies against SARS were identified in all samples.<sup>[</sup>
+<xref rid="bies202000240-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> Considering that only about 5300 people were infected in mainland China during the SARS outbreak of 2002–2004, most of whom resided in Guandong, the odds of four miners in Yunnan retaining antibodies from the 2002–2004 SARS outbreak are negligible. On the other hand, it is possible that the SARS antibody test administered to the miners cross‐reacted with a novel SARS‐like bat virus that the miners had acquired at the mine. Ge et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>
+<sup>]</sup> have identified a number of CoVs in the mine, but based on the phylogenetic analysis, BtCoV/4991 was the only SARS‐related strain, clearly separated from all known alpha‐ and beta‐CoVs at that time. BtCoV/4991 was also different from other bat CoVs in the phylogenetic analysis carried out by Wang et al. in 2019.<sup>[</sup>
+<xref rid="bies202000240-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+<sup>]</sup> Chen et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+<sup>]</sup>
+<sup> </sup>identified BtCoV/4991 as the closest sequence to SARS‐CoV‐2 because RaTG13 had not yet been published at that time. BtCoV/4991 and RaTG13 have been later asserted to be two different coding names of the same strain, as their original authors at WIV registered the two strains as one entry in the Database of Bat‐associated Viruses (DBatVir).<xref rid="bies202000240-note-0004" ref-type="fn">iv</xref>
+</p><p>In late July 2020, Zhengli Shi, the leading CoV researcher from WIV, in an email interview <sup>[</sup>
+<xref rid="bies202000240-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> asserted the renaming of the RaTG13 sample and unexpectedly declared that the full sequencing of RaTG13 has been carried out as far back as in 2018 and not after the SARS‐CoV‐2 outbreak, as stated in Zhou et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> The reversal in WIV's stance on when exactly RaTG13 was fully sequenced could have been due to the discovery by independent researchers into the origins of SARS‐CoV‐2 that the filenames of the raw sequencing reads deposited by WIV on May 19, 2020<xref rid="bies202000240-note-0005" ref-type="fn">v</xref> seem to indicate that sequencing for RaTG13 was done in 2017 and 2018.<xref rid="bies202000240-note-0006" ref-type="fn">vi</xref> However, no formal erratum about year of sequencing and sample renaming from the authors of Zhou et al. <sup>[</sup>
+<xref rid="bies202000240-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+<sup>]</sup> has yet appeared, or as far as is currently known, has been submitted.</p><p>The second non‐human RdRp sequence closest to BtCoV/4991 (91.89% nucleotide identity) is the CoV sequence MP789 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MT084071" ext-link-type="uri">MT084071</ext-link>) isolated in 2019 in a Malaysian pangolin (<italic>Manis javanica</italic>) from the Guangdong province (GD), China.<sup>[</sup>
+<xref rid="bies202000240-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup> The envelope protein of MP789 shows surprisingly 100% aminoacidic identity with the corresponding protein in RaTG13, in bat‐SL‐CoVZXC21 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MG772934.1" ext-link-type="uri">MG772934.1</ext-link>), in bat‐SL‐CoVZC45 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MG772933.1" ext-link-type="uri">MG772933.1</ext-link>) and in some early SARS‐CoV‐2 isolates (e.g. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/protein/YP_009724392" ext-link-type="uri">YP_009724392</ext-link>).<sup>[</sup>
+<xref rid="bies202000240-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+<sup>]</sup> The envelope protein of CoVs is involved in critical aspects of the viral lifecycle, such as viral entry, replication and pathogenesis.<sup>[</sup>
+<xref rid="bies202000240-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+<sup>]</sup>
+</p></sec><sec id="bies202000240-sec-0030" disp-level="1"><title>BAT COVS HAVE BEEN THOROUGHLY STUDIED AND GENETICALLY MANIPULATED</title><p>Many studies have reported that bats are natural reservoirs for a broad diversity of potentially pathogenic SARS‐like CoVs.<sup>[</sup>
+<xref rid="bies202000240-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="bies202000240-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+<sup>]</sup> Some of these viruses can potentially directly infect humans<sup>[</sup>
+<xref rid="bies202000240-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup>, whereas others need to mutate their spike protein in order to effectively bind to the human angiotensin 1‐converting enzyme 2 (hACE2) receptor and mediate virus entry.<sup>[</sup>
+<xref rid="bies202000240-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+<sup>]</sup> In order to evaluate the emergence potential of novel CoVs, researchers have created a number of chimeric CoVs, consisting of bat CoV backbones, normally unable to infect human cells, whose spike proteins were replaced by those from CoVs compatible with human ACE2. These chimeras were meant to simulate recombination events that might occur in nature.<sup>[</sup>
+<xref rid="bies202000240-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="bies202000240-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+<sup>]</sup> Such gain‐of‐function experiments have raised a number of biosafety concerns and stirred controversy among researchers and the general public. One of the main arguments in favor of gain‐of‐function studies is the need to be prepared with an arsenal of drugs and vaccines for the next pandemic.<sup>[</sup>
+<xref rid="bies202000240-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+<sup>]</sup> By contrast, one of the main arguments against them is that the next pandemic itself could be caused by those experiments, due to the risk of lab escape.<sup>[</sup>
+<xref rid="bies202000240-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="bies202000240-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+<sup>]</sup>
+</p><p>In recent years, the field of corona‐virology had been focused on pan‐CoV therapies and vaccines, as evident from research conducted in the past 5 years,<sup>[</sup>
+<xref rid="bies202000240-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="bies202000240-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="bies202000240-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="bies202000240-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+<sup>]</sup> as well as from media reports.<xref rid="bies202000240-note-0007" ref-type="fn">vii</xref> Synthetically generating diverse panels of potential pre‐emergent CoVs was declared a goal of active grants for the EcoHealth Alliance, which funded some of such research at WIV, in collaboration with laboratories in the USA and other international partners.<xref rid="bies202000240-note-0008" ref-type="fn">viii</xref>
+</p></sec><sec id="bies202000240-sec-0040" disp-level="1"><title>CREATING CHIMERIC COVS WITH NOVEL RBDS HAS GONE ON FOR DECADES</title><p>Researchers have been generating chimeric CoVs for over two decades, long before the advent of modern sequencing or genetic engineering techniques. For example, in 1999, a group from Utrecht University used targeted RNA recombination to create a “cat‐and‐mouse” CoV chimera: the RBDs of a feline and murine CoV were swapped, demonstrating that this exchange swapped also species tropism during <italic>in vitro</italic> experiments.<sup>[</sup>
+<xref rid="bies202000240-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+<sup>]</sup>
+</p><p>In 2007, the Shi group at WIV created a series of “bat‐man” CoV chimeric spike proteins while trying to determine what exactly confers CoVs the ability to jump from one species to another. The researchers used different segments of the spike protein of the human SARS virus to replace corresponding segments in the spike protein of a bat viral backbone. It was concluded that a relatively short region (aa 310 to 518) of the spike protein “was necessary and sufficient to convert Rp3‐S into a huACE2‐binding molecule,”<xref rid="bies202000240-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> that is to provide the bat CoV spike protein with a novel ability of binding to a human ACE2 receptor.</p><p>In 2008, the Baric group at the University of North Carolina (UNC) took the WIV research one step further: instead of using human immunodeficiency viruses (HIV) pseudo‐viruses with bat CoV spike proteins, a live chimeric CoV was created. Following the experiments of their 2007 WIV colleagues, the Baric group used a bat SARS‐like CoV as a backbone and replaced its RBD with the RBD from human SARS.<sup>[</sup>
+<xref rid="bies202000240-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+<sup>]</sup>
+</p><p>In 2015, the Shi and Baric groups joined forces and published probably the most famous gain‐of‐function virology paper, which described the creation of another synthetic chimeric virus.<sup>[</sup>
+<xref rid="bies202000240-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+<sup>]</sup> This time the RBD of a mouse‐adapted SARS backbone (SARS‐MA15) was replaced by the RBD of RsSHC014, a bat strain previously isolated from Yunnan bats in 2011 by the Shi group. In 2016, the Baric group repeated their 2015 experiment using the same SARS‐MA15 backbone and the RBD from Rs3367,<sup>[</sup>
+<xref rid="bies202000240-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup> a close relative of RsSHC014 also previously found in Yunnan by WIV and renamed “WIV1” after live culturing.<sup>[</sup>
+<xref rid="bies202000240-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+<sup>]</sup>
+</p><p>Probably the largest reported number of novel chimeric viruses created was described in a 2017 paper from the Shi group at WIV,<sup>[</sup>
+<xref rid="bies202000240-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>]</sup> in which the authors reported creating eight chimeric viruses using WIV1 as a backbone and transplanting into it various RBDs from bat SARS‐like viruses. These viruses were collected over a span of 5 years from the same cave near Kunming, Yunnan Province, where the Shi group originally found Rs3367 and RsSHC014. Only two of the eight live chimeric viruses were successfully rescued, and those two strains were found to possess the ability to bind to the human ACE2 receptor, as confirmed by experiments in hACE2‐expressing HeLa cells and RT‐PCR quantification of viral RNA.</p></sec><sec id="bies202000240-sec-0050" disp-level="1"><title>SARS‐COV‐2 SHARES ITS RBD WITH A PANGOLIN COV</title><p>The possibility that pangolins could be the intermediate host for SARS‐CoV‐2 has long been under discussion. <sup>[</sup>
+<xref rid="bies202000240-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="bies202000240-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="bies202000240-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+<sup>]</sup> The biggest divergence between SARS‐CoV‐2 and RaTG13 is observed in the RBD of their spike proteins.<sup>[</sup>
+<xref rid="bies202000240-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+<sup>]</sup> Although its overall genome similarity is lower to SARS‐CoV‐2 than that of RaTG13, the MP789 pangolin strain isolated from GD pangolins has an almost identical RBD to that of SARS‐CoV‐2. Indeed, pangolin CoVs and SARS‐CoV‐2 possess identical amino acids at the five critical residues of the RBD, whereas RaTG13 only shares one amino acid with SARS‐CoV‐2.<sup>[</sup>
+<xref rid="bies202000240-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>]</sup> ACE2 sequence similarity is higher between humans and pangolins than between humans and bats. Intriguingly, the spike protein of SARS‐CoV‐2 has a higher predicted binding affinity to human ACE2 receptor than to that of pangolins and bats.<xref rid="bies202000240-note-0009" ref-type="fn">ix</xref> Before the SARS‐CoV‐2 outbreak, pangolins were the only mammals other than bats documented to carry and be infected by SARS‐CoV‐2 related CoV.<sup>[</sup>
+<xref rid="bies202000240-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup> Recombination events between the RBD of CoV from pangolins and RaTG13‐like backbone could have produced SARS‐CoV‐2 as chimeric strain. For such recombination to occur naturally, the two viruses must have infected the same cell in the same organism simultaneously, a rather improbable event considering the low population density of pangolins and the scarce presence of CoVs in their natural populations.<xref rid="bies202000240-note-0010" ref-type="fn">x</xref> Moreover, receptor binding studies of reconstituted RaTG13 showed that it does not bind to pangolin ACE2.<xref rid="bies202000240-note-0011" ref-type="fn">xi</xref>
+</p></sec><sec id="bies202000240-sec-0060" disp-level="1"><title>THE FURIN CLEAVAGE SITE: THE KEY DIFFERENCE BETWEEN SARS‐COV‐2 AND ITS CLOSEST RELATIVE RATG13</title><p>SARS‐CoV‐2 differs from its closest relative RaTG13 by a few key characteristics. The most striking difference is the acquisition in the spike protein of SARS‐CoV‐2 of a cleavage site activated by a host‐cell enzyme furin, previously not identified in other beta‐CoVs of lineage b<sup>[</sup>
+<xref rid="bies202000240-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+<sup>]</sup> and similar to that of Middle East respiratory syndrome (MERS) coronavirus.<sup>[</sup>
+<xref rid="bies202000240-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+<sup>]</sup> Host protease processing plays a pivotal role as a species and tissue barrier and engineering of the cleavage sites of CoV spike proteins modifies virus tropism and virulence.<sup>[</sup>
+<xref rid="bies202000240-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+<sup>]</sup> The ubiquitous expression of furin in different organs and tissues have conferred to SARS‐CoV‐2 the ability to infect organs usually invulnerable to other CoVs, leading to systemic infection in the body.<sup>[</sup>
+<xref rid="bies202000240-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+<sup>]</sup> Cell‐cultured SARS‐CoV‐2 that was missing the above‐mentioned cleavage site caused attenuated symptoms in infected hamsters,<sup>[</sup>
+<xref rid="bies202000240-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+<sup>]</sup> and mutagenesis studies have confirmed that the polybasic furin site is essential for SARS‐CoV‐2′s ability to infect human lung cells.<sup>[</sup>
+<xref rid="bies202000240-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+<sup>]</sup>
+</p><p>The polybasic furin site in SARS‐CoV‐2 was created by a 12‐nucleotide insert TCCTCGGCGGGC coding for a PRRA amino acid sequence at the S1/S2 junction (Figure <xref rid="bies202000240-fig-0001" ref-type="fig">1</xref>). Interestingly, the two joint arginines are coded by two CGGCGG codons, which are rare for these viruses: only 5% of arginines are coded by CGG in SARS‐CoV‐2 or RaTG13, and CGGCGG in the new insert is the only doubled instance of this codon in SARS‐CoV‐2. The CGGCGG insert includes a <italic>Fau</italic>I restriction site, of which there are six instances in SARS‐CoV‐2 and four instances in RaTG13 (and two in MP789). The serendipitous location of the <italic>Fau</italic>I site could allow using restriction fragment length polymorphism (RFLP) techniques <sup>[</sup>
+<xref rid="bies202000240-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+<sup>]</sup> for cloning <sup>[</sup>
+<xref rid="bies202000240-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>]</sup> or screening for mutations, <sup>[</sup>
+<xref rid="bies202000240-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+<sup>]</sup> as the new furin site is prone to deletions <italic>in vitro</italic>.<sup>[</sup>
+<xref rid="bies202000240-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="bies202000240-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+<sup>]</sup>
+</p><fig id="bies202000240-fig-0001" position="float"><?disp-level 2?><label>FIGURE 1</label><caption><p>Nucleotide sequence of the S protein at the S1/S2 junction in SARS‐CoV‐2 (NC045512.2) showing the furin cleavage site (in blue) that includes a <italic>FauI</italic> enzyme restriction site</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-3" xlink:href="BIES-43-0-g003.jpg"><?cloudpmc-path blobs/5f99/7744920/73fe3c165f23/BIES-43-0-g003.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 291?><?original-width 800?><?scaled-height 291?><?scaled-width 800?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="BIES-43-0-g003.gif"><?cloudpmc-path blobs/5f99/7744920/cfd06a95b1ae/BIES-43-0-g003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>A study by Zhou et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+<sup>] </sup>reported the discovery of a novel CoV strain RmYN02, which the authors claim exhibits natural PAA amino acid insertions at the S1/S2 cleavage site where SARS‐CoV‐2 has the PRRA insertion. However, upon close examination of the underlying nucleotide sequence of RmYN02 in comparison with its closest ancestors bat‐SL‐CoVZC45 and bat‐SL‐CoVZXC21, no insertions are apparent, just nucleotide mutations (Figure <xref rid="bies202000240-fig-0002" ref-type="fig">2</xref>).</p><fig id="bies202000240-fig-0002" position="float"><?disp-level 2?><label>FIGURE 2</label><caption><p>Alignment of nucleotide and amino acid sequences of the S protein from bat‐SL‐CoVZC45 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MG772933.1" ext-link-type="uri">MG772933.1</ext-link>) and RmYN02 at the S1/S2 junction site. No insertions of nucleotides possibly evolving in a furin cleavage site can be observed (in blue)</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-5" xlink:href="BIES-43-0-g004.jpg"><?cloudpmc-path blobs/5f99/7744920/449b7399df41/BIES-43-0-g004.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 126?><?original-width 600?><?scaled-height 126?><?scaled-width 600?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="BIES-43-0-g004.gif"><?cloudpmc-path blobs/5f99/7744920/2110ee405fde/BIES-43-0-g004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Therefore, SARS‐CoV‐2 remains unique among its beta CoV relatives not only due to a polybasic furin site at the S1/S2 junction, but also due to the four amino acid insert PRRA that had created it. The insertion causes a split in the original codon for serine (TCA) in MP789 or RaTG13 to give part of a new codon for serine (TCT) and part of the amino acid alanine (GCA) in SARS‐CoV‐2 (Figure <xref rid="bies202000240-fig-0003" ref-type="fig">3</xref>).</p><fig id="bies202000240-fig-0003" position="float"><?disp-level 2?><label>FIGURE 3</label><caption><p>Alignment of nucleotide and amino acid sequences of the S protein from RaTG13 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MN996532" ext-link-type="uri">MN996532</ext-link>), MP789 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/nuccore/MT084071" ext-link-type="uri">MT084071</ext-link>) and SARS‐CoV‐2 (NC045512.2) at the S1/S2 site. The common nucleotides and amino acids are given in black, SARS‐CoV‐2 unique nucleotides and amino acids in red, RaTG13 unique nucleotides and amino acids in green and common nucleotides and amino acids in SARS‐CoV‐2 and RaTG13 that differ in MP789 in blue. The codon forserine (TCA) in RaTG13 and MP789 is split in SARS‐CoV‐2 to give part of a new codon forserine (TCT) and part of the amino acidalanine (GCA)</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-7" xlink:href="BIES-43-0-g002.jpg"><?cloudpmc-path blobs/5f99/7744920/cc2e723a818d/BIES-43-0-g002.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 153?><?original-width 800?><?scaled-height 153?><?scaled-width 800?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="BIES-43-0-g002.gif"><?cloudpmc-path blobs/5f99/7744920/f6ba161c6e40/BIES-43-0-g002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The insertion of the furin cleavage site in SARS‐CoV‐2 is not in frame with the rest of the sequence, when compared with the MP789 and the RaTG13 sequences (Figure <xref rid="bies202000240-fig-0003" ref-type="fig">3</xref>). Therefore, it is possible to exclude that such insertion could have originated by polymerase slippage or by releasing and repriming, because insertion mutations generated by these mechanisms have been postulated to maintain the reading frame of the viral sequence.<sup>[</sup>
+<xref rid="bies202000240-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+<sup>]</sup> The possibility that the furin cleavage site could have been acquired by recombination has been recently questioned by Seyran et al.,<sup>[</sup>
+<xref rid="bies202000240-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+<sup>]</sup> because the SARS‐CoV‐2 spike protein seems to lack any further recombination event in contrast with the recombination model of other CoVs.</p></sec><sec id="bies202000240-sec-0070" disp-level="1"><title>CRITIQUE OF “THE PROXIMAL ORIGIN OF SARS‐COV‐2″</title><p>Due to the broad‐spectrum of research conducted over almost 20 years on bat SARS‐CoVs justified by their potential to spill over from animal to human,<sup>[</sup>
+<xref rid="bies202000240-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>
+<sup>]</sup> a possible synthetic origin by laboratory engineering of SARS‐CoV‐2 cannot be excluded. The widely cited article of Andersen et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>] </sup>stated that SARS‐CoV‐2 has most likely a natural origin. The main argument brought by the authors is that the high‐affinity binding of the SARS‐CoV‐2 spike protein to hACE2 could not have been predicted by models based on the RBD of SARS‐CoV. Based on the structural analysis conducted by Wan et al.,<sup>[</sup>
+<xref rid="bies202000240-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>
+<sup>] </sup>SARS‐CoV‐2 has the potential to recognize hACE2 more efficiently than the SARS‐CoV, which emerged in 2002. Moreover, generation of CoV chimeric strains has recently demonstrated that bat CoV spikes can bind to the hACE2 receptor with more plasticity than previously predicted.<sup>[</sup>
+<xref rid="bies202000240-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+<sup>]</sup> All amino acids in the RBD have been extensively analyzed and new models to predict ACE2 affinity are available.<sup>[</sup>
+<xref rid="bies202000240-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+<sup>]</sup> In this regard, BatCoV Rs3367 (99.9% identity to WIV1) has been shown to share with SARS‐CoV‐2 four out of six critical residues in the RBD. Considering that WIV1 was shown to directly bind to hACE2, the same assumption could easily have been made about SARS‐CoV‐2 RBD.<sup>[</sup>
+<xref rid="bies202000240-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+<sup>]</sup>
+</p><p>As described above, creation of chimeric viruses has been carried out over the years with the purpose of studying the potential pathogenicity of bat CoVs for humans. In this context, SARS‐CoV‐2 could have been synthesized by combining a backbone similar to RaTG13 with the RBD of CoV similar to the one recently isolated from pangolins<sup>[</sup>
+<xref rid="bies202000240-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+<sup>]</sup>, because the latter is characterized by a higher affinity with the hACE2 receptor. Such research could have aimed to identify pangolins as possible intermediate hosts for bat‐CoV potentially pathogenic for humans. Subsequent serial cell or animal passage, as described by Sirotkin &amp; Sirotkin <sup>[</sup>
+<xref rid="bies202000240-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>]</sup> could have provided the perfect adaptation of the RBD to the hACE2.</p><p>Regarding the furin cleavage site, Andersen et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> state that “the functional consequence of the polybasic cleavage site in SARS‐CoV‐2 is unknown.” New studies from several groups have lately identified this activation site as possibly enabling the virus to spread efficiently between humans and attack multiple organs.<sup>[</sup>
+<xref rid="bies202000240-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+<sup>]</sup> Experiments on proteolytic cleavage of CoV spike proteins have been recently suggested as future key studies to understand virus transmissibility in different hosts.<sup>[</sup>
+<xref rid="bies202000240-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+<sup>]</sup>
+</p><p>Andersen et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> also state, based on the work of Almazan et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>
+<sup>]</sup> that “the genetic data irrefutably show that SARS‐CoV‐2 is not derived from any previously used virus backbone.” In the last 6 years before the outbreak of SARS‐CoV‐2 the number of potential bat backbones has been undeniably increased by several bat CoV screenings, last but not least bringing RaTG13 to scientific attention in January 2020. Other possible backbones could, as well, still wait for publication.</p><p>Andersen et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> affirm that “the acquisition of both the polybasic cleavage site and predicted O‐linked glycans also argues against culture‐based scenarios.” Methods for insertion of a polybasic cleavage site in infectious bronchitis CoV are given in Cheng et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>
+<sup>]</sup> and resulted in increased pathogenicity. Concerning the predicted O‐linked glycans around the newly inserted polybasic site, it should be noted that this prediction was not confirmed by Cryo‐EM inquiry into the SARS‐CoV‐2 spike glycoprotein.<sup>[</sup>
+<xref rid="bies202000240-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>
+<sup>]</sup> Nevertheless, while it is true that O‐linked glycans are much more likely to arise under immune selection, they could be added in the lab through site‐directed mutagenesis<sup>[</sup>
+<xref rid="bies202000240-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref>
+<sup>]</sup> or arise in the course of <italic>in vivo</italic> experiments, for example, in BLT‐L mice with human lung implants and autologous human immune system<sup>[</sup>
+<xref rid="bies202000240-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref>
+<sup>]</sup> or in mice expressing the hACE2 receptor.<sup>[</sup>
+<xref rid="bies202000240-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+<sup>]</sup> To overcome problems of bat CoV isolation, experiments based on direct inoculation of bat CoV in suckling rats have been carried out.<sup>[</sup>
+<xref rid="bies202000240-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>
+<sup>]</sup> Humanized mice, ferrets, primates and/or other animals with similar ACE2 conformation could have all been used for serial passage experiments, as described in detail by Sirotkin and Sirotkin.<sup>[</sup>
+<xref rid="bies202000240-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>
+<sup>]</sup>
+</p><p>Andersen et al.<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> also state that “subsequent generation of a polybasic cleavage site would have then required repeated passage in cell culture or animals with ACE2 receptors similar to those of humans, but such work has also not previously been described.” It should not be excluded that such experiments could have been aborted due to the SARS‐CoV‐2 outbreak, before a possible publication of the results or that the results were never intended to be published.</p><p>It is important to mention that RaTG13 and the pangolin CoV sequences from smuggled pangolins confiscated in the GD province in March 2019, and to which most of published papers supporting a natural origin of SARS‐CoV‐2 refer,<sup>[</sup>
+<xref rid="bies202000240-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+<sup>]</sup> have recently been questioned as to the accuracy of their assembly data<xref rid="bies202000240-note-0012" ref-type="fn">xii</xref> and require further analyses to prove their correctness.<sup>[</sup>
+<xref rid="bies202000240-note-0013" ref-type="fn">xiii</xref>
+<sup>,</sup>
+<xref rid="bies202000240-note-0014" ref-type="fn">xiv</xref>
+<sup>]</sup> It should also be noted that <italic>in vitro</italic> receptor binding studies of reconstituted RaTG13 yielded some peculiar results.<xref rid="bies202000240-note-0011" ref-type="fn">
+<sup>[xi]</sup>
+</xref> The most surprising observation was that RaTG13, unlike SARS‐CoV‐2, is unable to bind ACE2 in <italic>R. macrotis</italic> bats, a close relative of RaTG13's purported host, <italic>R. affinis</italic>
+<sup>[</sup>
+<xref rid="bies202000240-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>
+<sup>]</sup> (whose ACE2 receptor has not yet been tested). At the same time, RaTG13 was observed to bind hACE2<sup>[</sup>
+<xref rid="bies202000240-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>
+<sup>]</sup>, but not as well as ACE2 of rats and mice, to which SARS‐CoV‐2 did not bind at all. Is it possible that just as SARS‐MA15 was a mouse‐adapted strain of SARS, RaTG13 is actually a mouse‐adapted version of a CoV extracted from the Mojiang cave, rather than a strain obtained from a bat fecal swab? Unfortunately, the RaTG13 sample has been exhausted and it is no longer available for external examination,<sup>[</sup>
+<xref rid="bies202000240-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+<sup>]</sup> which is unfortunate given a number of inconsistencies in its sequencing raw data. Also, the status and availability of the Mojiang miners’ samples remain as well an open and highly relevant question. Several samples from the miners have been collected<sup>[</sup>
+<xref rid="bies202000240-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="bies202000240-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+<sup>]</sup> and likely stored, and it would be of great value to test them for the presence of SARS‐CoV‐2‐like CoVs.</p><p>Another open question is the reason for modification and subsequent deletion of WIV's own viral database. In May 2020, several media outlets have reported that the change tracking system of WIV's internal database showed that the database was renamed from “Wildlife‐borne viral pathogen database” to “Bat and rodent‐borne viral pathogen database,” and its description was edited to replace instances of “wild animal” by “bat and rodent”; in addition, mention of “arthropod vectors” was deleted.<xref rid="bies202000240-note-0016" ref-type="fn">xv</xref> The database description reported that it contained over 60 Mb of data in structured query language (SQL) format, but at as of early May 2020 the download link no longer worked.<xref rid="bies202000240-note-0017" ref-type="fn">xvi</xref> Subsequently, the database page was taken down in its entirety but its snapshot is still available on Web Archive.<xref rid="bies202000240-note-0018" ref-type="fn">xvii</xref> It is possible that other international CoV labs might have downloaded the SQL archive of the WIV database before it was taken down, in which case such groups should make those data publicly available.</p></sec><sec id="bies202000240-sec-0080" disp-level="1"><title>HOW COULD THE VIRUS HAVE ESCAPED FROM A LAB?</title><p>The leak of highly dangerous pathogens from laboratories is not a rare event and occurrences have been documented in several countries. The most notable lab leak known is the 1977 H1N1 lab escape from China that caused a worldwide pandemic.<sup>[</sup>
+<xref rid="bies202000240-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref>
+<sup>]</sup> The most recent one is the November 2019 outbreak of brucellosis that occurred in two research centers in Lanzhou, China, infecting over 100 students and staff members.<sup>[</sup>
+<xref rid="bies202000240-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref>
+<sup>]</sup> Several lab escapes of the first SARS virus have been reported as well: in the summer of 2003 in Singapore,<sup>[</sup>
+<xref rid="bies202000240-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref>
+<sup>]</sup> then in December 2003 in Taiwan,<xref rid="bies202000240-note-0019" ref-type="fn">xviii</xref> and in the spring of 2004 twice in China.<xref rid="bies202000240-note-0020" ref-type="fn">xix</xref>
+</p><p>Concerns about WIV's lab safety were raised in 2018 by U.S. Embassy officials after visiting the Institute and having an interview with Zhengli Shi. The lab auditors summarized their worries in subsequent diplomatic cables to Washington.<xref rid="bies202000240-note-0021" ref-type="fn">xx</xref> Chinese experts have also raised concerns about lab safety in their own country, lamenting that “lab trash can contain man‐made viruses, bacteria or microbes” and that “some researchers discharge laboratory materials into the sewer after experiments without a specific biological disposal mechanism.”<xref rid="bies202000240-note-0022" ref-type="fn">xxi</xref>
+</p><p>American labs have also had their share of safety issues. Recently, research operations in the Biosafety level (BSL)‐4 United States Army Medical Research Institute of Infectious Diseases (USAMRIID) facility in Fort Detrick were interrupted in August 2019 following safety violations, in particular, relating to the disposal of infective materials.<xref rid="bies202000240-note-0023" ref-type="fn">xxii</xref> Other US labs have been cited for safety issues as well.<xref rid="bies202000240-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+<sup>]</sup>
+</p><p>A number of scenarios causing SARS‐CoV‐2 to leak from a lab can be hypothesized. For example, an infected animal could have escaped from a lab or it could have scratched or bitten a worker (a concern raised in 2017 about the establishment of a BSL‐4 primate vaccine testing facility in Kunming, Yunnan<sup>[</sup>
+<xref rid="bies202000240-bib-0064" ref-type="bibr">
+<sup>64</sup>
+</xref>
+<sup>]</sup>), or a researcher could have accidentally stuck themselves with inoculate (as happened in two cases in Russia<xref rid="bies202000240-note-0024" ref-type="fn">xxiii</xref>). Until 2020, CoVs were not considered particularly deadly or virulent. SARS‐like CoVs did not require BSL‐4 and could be manipulated under BSL‐2 and BSL‐3<sup>[</sup>
+<xref rid="bies202000240-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+<sup>]</sup> conditions, making an accidental leak more likely. Aerosol experiments with CoVs<sup>[</sup>
+<xref rid="bies202000240-bib-0065" ref-type="bibr">
+<sup>65</sup>
+</xref>
+<sup>]</sup> could result in lab leak as well, because a failure in the equipment used could go unnoticed for a long time before infection of lab workers is detected. Finally, the virus could potentially have leaked through the sewage system if proper waste disposal and/or decontamination procedures were not followed.</p></sec><sec id="bies202000240-sec-0090" disp-level="1"><title>CONCLUSIONS AND OUTLOOK</title><p>On the basis of our analysis, an artificial origin of SARS‐CoV‐2 is not a baseless conspiracy theory that is to be condemned<sup>[</sup>
+<xref rid="bies202000240-bib-0066" ref-type="bibr">
+<sup>66</sup>
+</xref>
+<sup>]</sup> and researchers have the responsibility to consider all possible causes for SARS‐CoV‐2 emergence. The insertion of human‐adapted pangolin CoV RBD obtained by cell/animal serial passage and furin cleavage site could arise from site‐directed mutagenesis experiments, in a context of evolutionary studies or development of pan‐CoV vaccines or drugs. A recent article in Nature<sup>[</sup>
+<xref rid="bies202000240-bib-0067" ref-type="bibr">
+<sup>67</sup>
+</xref>
+<sup>]</sup> affirms that a laboratory origin for SARS‐CoV‐2 cannot be ruled out, as researchers could have been infected accidentally, and that gain‐of‐function experiments resulting in SARS‐CoV‐2 could have been performed at WIV. Genetic manipulation of SARS‐CoV‐2 may have been carried out in any laboratory in the world with access to the backbone sequence and the necessary equipment and it would not leave any trace. Modern technologies based on synthetic genetics platforms allow the reconstruction of viruses based on their genomic sequence, without the need of a natural isolate.<sup>[</sup>
+<xref rid="bies202000240-bib-0068" ref-type="bibr">
+<sup>68</sup>
+</xref>
+<sup>]</sup>
+</p><p>A thorough investigation on strain collections and research records in all laboratories involved in CoV research before SARS‐CoV‐2 outbreak is urgently needed. Special attention should be paid to strains of CoVs that were generated in virology laboratories but have not yet been published, as those possibly described in the deleted WIV database. Because finding a possible natural host could take years, as with the first SARS,<sup>[</sup>
+<xref rid="bies202000240-bib-0067" ref-type="bibr">
+<sup>67</sup>
+</xref>
+<sup>]</sup> or never succeed, equal priority should be given to investigating natural and laboratory origins of SARS‐CoV‐2.</p><p>Xiao Qiang, a research scientist at Berkeley, recently stated: “To understand exactly how this virus has originated is critical knowledge for preventing this from happening in the future.”<xref rid="bies202000240-note-0021" ref-type="fn">
+<sup>[xxi]</sup>
+</xref>
+</p></sec><sec id="bies202000240-sec-0110" disp-level="1"><title>CONFLICT OF INTEREST</title><p>Rossana Segreto and Yuri Deigin do not have any conflicts of interest.</p></sec><sec id="bies202000240-sec-0100" sec-type="ack" disp-level="1"><title>ACKNOWLEDGMENTS</title><p>We are very grateful to Prof. Allan Krill (NTNU) for proof reading the manuscript, all the valuable comments and being open‐minded about controversial hypotheses; Prof. Heribert Insam (Head of the Department of Microbiology; University of Innsbruck) for his support and Dr. Lawrence Sellin for all the useful information. A special thanks goes to Dr. Fernando Castro‐Chavez (former Post‐Doc at the New York Medical College) for his support with Research Gate. We are very thankful to René Bergelt, for having discovered the database that confirmed our finding that BtCoV4991 and RaTG13 refer to the same sample. Finally, we are extremely grateful to members of the D.R.A.S.T.I.C. (Decentralised Radical Autonomous Search Team Investigating COVID‐19) Twitter group for all their work in uncovering many previously unpublished facts about SARS‐CoV‐2 and its relative strains. In particular, we are grateful to Luigi Warren for continuously probing the possible connection of the 2012 Mojiang pneumonia outbreak to WIV and SARS‐CoV‐2, to @TheSeeker268 for finding Chinese‐language 2013 Xu MSc and 2016 Huang PhD theses, which have confirmed the SARS‐like viral nature of the 2012 Mojiang pneumonia outbreak and have elucidated WIV's role in investigating that outbreak, including WIV's collection of the 4991/RaTG13 strain from the Mojiang mine, and to Francisco de Asis de Ribera Martin for providing us the English translation of the two theses, and also discovering the RaTG13 amplicon dates.</p></sec><sec id="notes1" disp-level="1"><p>
+
+
+Segreto, R.
+, &amp; 
+Deigin, Y.
+ (2021). The genetic structure of SARS‐CoV‐2 does not rule out a laboratory origin. BioEssays, 43, e2000240. 10.1002/bies.202000240.
+</p><sec id="fn-group1" sec-type="fn-group" disp-level="2"><fn-group><fn id="bies202000240-note-0027"><p>No external funding was received for this work.</p></fn><fn id="bies202000240-note-0028"><p>Rossana Segreto and Yuri Deigin contributed equally to this study.</p></fn></fn-group></sec></sec><sec id="fn-group2" sec-type="fn-group" disp-level="1"><title>Footnotes</title><fn-group><fn id="bies202000240-note-0001"><label>i</label><p>Areddy, J. T. (<bold>2020</bold>). China rules out animal market and lab as coronavirus origin. <italic>The</italic>
+<italic>Wall Street Journal</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.wsj.com/articles/china-rules-out-animal-market-and-lab-as-coronavirus-origin-11590517508" ext-link-type="uri">https://www.wsj.com/articles/china-rules-out-animal-market-and-lab-as-coronavirus-origin-11590517508</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0002"><label>ii</label><p>Zhan, S. H., Deverman, B. E., Chan, Y. A. (<bold>2020</bold>). SARS‐CoV‐2 is well adapted for humans. What does this mean for re‐emergence? <italic>BioRxiv</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1101/2020.05.01.073262" ext-link-type="uri">https://doi.org/10.1101/2020.05.01.073262</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0003"><label>iii</label><p>Qiu, J. (<bold>2020</bold>). How China's ‘Bat Woman’ hunted down viruses from SARS to the new coronavirus. <italic>Sci. Am</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.scientificamerican.com/article/how-chinas-bat-woman-hunted-down-viruses-from-sars-to-the-new-coronavirus1/" ext-link-type="uri">https://www.scientificamerican.com/article/how-chinas-bat-woman-hunted-down-viruses-from-sars-to-the-new-coronavirus1/</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0004"><label>iv</label><p>DBatVir – <italic>The Database of Bat‐Associated Viruses</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.mgc.ac.cn/cgi-bin/DBatVir/main.cgi?func=accession&amp;acc=MN996532" ext-link-type="uri">http://www.mgc.ac.cn/cgi-bin/DBatVir/main.cgi?func=accession&amp;acc=MN996532</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0005"><label>v</label><p>SRX8357956: amplicon sequences of RaTG13. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/sra/SRX8357956" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/sra/SRX8357956</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0006"><label>vi</label><p>Anon. (<bold>2020</bold>). Names of the RaTG13 amplicon sequences. https://web.archive.org/web/20200918174030/https://graph.org/RaTG13‐Amplicon‐Names‐07‐03 (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0007"><label>vii</label><p>Kahn, J. (<bold>2020</bold>). How scientists could stop the next pandemic before it starts. <italic>NYT</italic> Magazine. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nytimes.com/2020/04/21/magazine/pandemic-vaccine.html" ext-link-type="uri">https://www.nytimes.com/2020/04/21/magazine/pandemic-vaccine.html</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0008"><label>viii</label><p>Project Number 2R01AI110964‐06, <italic>ECOHEALTH ALLIANCE, INC</italic>., <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://projectreporter.nih.gov/project_info_description.cfm?aid=9819304&amp;icde=49645421&amp;ddparam=&amp;ddvalue=&amp;ddsub=&amp;cr=1&amp;csb=default&amp;cs=ASC&amp;pball=" ext-link-type="uri">https://projectreporter.nih.gov/project_info_description.cfm?aid=9819304&amp;icde=49645421&amp;ddparam=&amp;ddvalue=&amp;ddsub=&amp;cr=1&amp;csb=default&amp;cs=ASC&amp;pball=</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0009"><label>ix</label><p>Piplani, S., Singh, P. K., Winkler, D. A., Petrovsky, N. (<bold>2020</bold>). In silico comparison of spike protein‐ACE2 binding affinities across species; significance for the possible origin of the SARS‐CoV‐2 virus.<italic>arXiv</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://arxiv.org/abs/2005.06199" ext-link-type="uri">http://arxiv.org/abs/2005.06199</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0010"><label>x</label><p>Lee, J., Hughes, T., Lee, M.‐H., Field, H., Rovie‐Ryan, J. J., Sitam, F. T., … Daszak, P. (<bold>2020</bold>). No evidence of coronaviruses or other potentially zoonotic viruses in Sunda pangolins (<italic>Manis javanica</italic>) entering the wildlife trade <italic>via</italic> Malaysia. <italic>BioRxiv</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1101/2020.06.19.158717" ext-link-type="uri">https://doi.org/10.1101/2020.06.19.158717</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0011"><label>xi</label><p>Mou, H., Quinlan, B. D., Peng, H., Guo, Y., Peng, S., Zhang, L., … Farzan, M. (<bold>2020</bold>). Mutations from bat ACE2 orthologs markedly enhance ACE2‐Fc neutralization of SARS‐CoV‐2. <italic>BioRxiv</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1101/2020.06.29.178459" ext-link-type="uri">https://doi.org/10.1101/2020.06.29.178459</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0012"><label>xii</label><p>Zhang, D. (2020). Anomalies in BatCoV/RaTG13 sequencing and provenance. <italic>Zenodo</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://zenodo.org/record/3969272" ext-link-type="uri">https://zenodo.org/record/3969272</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0013"><label>xiii</label><p>Singla, M., Ahmad, S., Gupta, C., Sethi, T. (<bold>2020</bold>). De novo assembly of RaTG13 genome reveals inconsistencies further obscuring SARS‐CoV‐2 origins. <italic>Preprints</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.20944/preprints202008.0595.v1" ext-link-type="uri">https://doi.org/10.20944/preprints202008.0595.v1</ext-link> (last accessed on Oct 12, 2020).</p></fn><fn id="bies202000240-note-0014"><label>xiv</label><p>Chan, Y. A., Zhan, S. H. (<bold>2020</bold>). Single source of pangolin CoVs with a near identical spike RBD to SARS‐CoV‐2. <italic>BioRxiv</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1101/2020.07.07.184374" ext-link-type="uri">https://doi.org/10.1101/2020.07.07.184374</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0016"><label>xv</label><p>Devine, M. (<bold>2020</bold>). What is China covering up about the coronavirus? <italic>NYT</italic> Magazine. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://nypost.com/2020/05/06/what-is-china-covering-up-about-the-coronavirus-devine/" ext-link-type="uri">https://nypost.com/2020/05/06/what-is-china-covering-up-about-the-coronavirus-devine/</ext-link> (last accessed on Oct 12, 2020).</p></fn><fn id="bies202000240-note-0017"><label>xvi</label><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://twitter.com/ydeigin/status/1259891518468427776" ext-link-type="uri">https://twitter.com/ydeigin/status/1259891518468427776</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0018"><label>xvii</label><p>Bat and rodent‐borne viral pathogen database. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://web.archive.org/web/20200529174243/http://csdata.org/p/308/" ext-link-type="uri">https://web.archive.org/web/20200529174243/http://csdata.org/p/308/</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0019"><p><bold>xviii:</bold> Reuters (<bold>2003</bold>). SARS case confirmed in Taiwan. <italic>Wired</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.wired.com/2003/12/sars-case-confirmed-in-taiwan/" ext-link-type="uri">https://www.wired.com/2003/12/sars-case-confirmed-in-taiwan/</ext-link> (last accessed on Oct 13, 2020).</p></fn><fn id="bies202000240-note-0020"><label>xix</label><p>Walgate, R. (<bold>2004</bold>). SARS escaped Beijing lab twice. <italic>The Scientist Magazine</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.the-scientist.com/news-analysis/sars-escaped-beijing-lab-twice-50137" ext-link-type="uri">https://www.the-scientist.com/news-analysis/sars-escaped-beijing-lab-twice-50137</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0021"><label>xx</label><p>Rogin, J. (<bold>2020</bold>). State Department cables warned of safety issues at Wuhan lab studying bat coronaviruses. <italic>The Washington Post</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.washingtonpost.com/opinions/2020/04/14/state-department-cables-warned-safety-issues-wuhan-lab-studying-bat-coronaviruses/" ext-link-type="uri">https://www.washingtonpost.com/opinions/2020/04/14/state-department-cables-warned-safety-issues-wuhan-lab-studying-bat-coronaviruses/</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0022"><label>xxi</label><p>Caiyu, L., Shumei, L. (<bold>2020</bold>). Biosafety guideline issued to fix chronic management loopholes at virus labs. <italic>Global Times</italic>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.globaltimes.cn/content/1179747.shtml" ext-link-type="uri">https://www.globaltimes.cn/content/1179747.shtml</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0023"><label>xxii</label><p>Grady, D. (<bold>2020</bold>). Deadly germ research is shut down at army lab over safety concerns. <italic>NYT</italic> Magazine. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nytimes.com/2019/08/05/health/germs-fort-detrick-biohazard.html" ext-link-type="uri">https://www.nytimes.com/2019/08/05/health/germs-fort-detrick-biohazard.html</ext-link> (last accessed on Oct 15, 2020).</p></fn><fn id="bies202000240-note-0024"><p><bold>xxiii:</bold> Miller, J. (<bold>2004</bold>). Russian scientist dies in Ebola accident at former weapons Lab. <italic>NYT</italic> Magazine. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nytimes.com/2004/05/25/world/russian-scientist-dies-in-ebola-accident-at-former-weapons-lab.html" ext-link-type="uri">https://www.nytimes.com/2004/05/25/world/russian-scientist-dies-in-ebola-accident-at-former-weapons-lab.html</ext-link> (last accessed on Oct 15, 2020).</p></fn></fn-group></sec><sec id="bies202000240" xml:lang="en" sec-type="fn-group" disp-level="1"><fn-group><fn id="bies202000240-note-0026"><label>xxiv</label><p>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://twitter.com/ydeigin/status/1262686286898397189" ext-link-type="uri">https://twitter.com/ydeigin/status/1262686286898397189</ext-link> (last accessed on Oct 15, 2020).</p></fn></fn-group></sec><sec id="bies202000240-sec-0130" disp-level="1"><title>DATA AVAILABILITY STATEMENT</title><p>Data sharing not applicable to this article as no datasets were generated or analysed during the current study.</p></sec><sec id="bies202000240-bibl-0001" sec-type="ref-list" disp-level="1"><title>REFERENCES</title><sec id="bies202000240-bibl-0001_sec2" disp-level="2"><ref-list><ref id="bies202000240-bib-0001"><label>1.</label><mixed-citation id="bies202000240-cit-0001"><named-content content-type="citation-string">
+
+Sirotkin, K.
+, &amp; 
+Sirotkin, D.
+ (2020). Might SARS‐CoV‐2 have arisen <italic>via</italic> serial passage through an animal host or cell culture? A potential explanation for much of the novel coronavirus’ distinctive genome. BioEssays, 42, 1‐7. 10.1002/bies.202000091
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/bies.202000091"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7435492"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32786014"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=BioEssays&amp;title=Might SARS‐CoV‐2 have arisen via serial passage through an animal host or cell culture? A potential explanation for much of the novel coronavirus’ distinctive genome&amp;author=K. Sirotkin&amp;author=D. Sirotkin&amp;volume=42&amp;publication_year=2020&amp;pages=1-7&amp;pmid=32786014&amp;doi=10.1002/bies.202000091&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0002"><label>2.</label><mixed-citation id="bies202000240-cit-0002"><named-content content-type="citation-string">
+
+Andersen, K. G.
+, 
+Rambaut, A.
+, 
+Lipkin, W. I.
+, 
+Holmes, E. C.
+, &amp; 
+Garry, R. F.
+ (2020). The proximal origin of SARS‐CoV‐2. Nat. Med., 26, 450‐452. 10.1038/s41591-020-0820-9
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41591-020-0820-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7095063"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32284615"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Med.&amp;title=The proximal origin of SARS‐CoV‐2&amp;author=K. G. Andersen&amp;author=A. Rambaut&amp;author=W. I. Lipkin&amp;author=E. C. Holmes&amp;author=R. F. Garry&amp;volume=26&amp;publication_year=2020&amp;pages=450-452&amp;pmid=32284615&amp;doi=10.1038/s41591-020-0820-9&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0003"><label>3.</label><mixed-citation id="bies202000240-cit-0003"><named-content content-type="citation-string">
+
+Zhou, P.
+, 
+Yang, X. L.
+, 
+Wang, X. G.
+, 
+Hu, B.
+, 
+Zhang, L.
+, 
+Zhang, W.
+, … 
+Shi, Z. L.
+ (2020). A pneumonia outbreak associated with a new coronavirus of probable bat origin. Nature, 579, 270‐273. 10.1038/s41586-020-2012-7
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-020-2012-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7095418"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32015507"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=A pneumonia outbreak associated with a new coronavirus of probable bat origin&amp;author=P. Zhou&amp;author=X. L. Yang&amp;author=X. G. Wang&amp;author=B. Hu&amp;author=L. Zhang&amp;volume=579&amp;publication_year=2020&amp;pages=270-273&amp;pmid=32015507&amp;doi=10.1038/s41586-020-2012-7&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0004"><label>4.</label><mixed-citation id="bies202000240-cit-0004"><named-content content-type="citation-string">
+
+Cagliani, R.
+, 
+Forni, D.
+, 
+Clerici, M.
+, &amp; 
+Sironi, M.
+ (2020). Computational inference of selection underlying the evolution of the novel coronavirus, severe acute respiratory syndrome coronavirus 2. J. Virol., 94, 1‐11. 10.1128/jvi.00411-20
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/jvi.00411-20"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7307108"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32238584"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Computational inference of selection underlying the evolution of the novel coronavirus, severe acute respiratory syndrome coronavirus 2&amp;author=R. Cagliani&amp;author=D. Forni&amp;author=M. Clerici&amp;author=M. Sironi&amp;volume=94&amp;publication_year=2020&amp;pages=1-11&amp;pmid=32238584&amp;doi=10.1128/jvi.00411-20&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0005"><label>5.</label><mixed-citation id="bies202000240-cit-0005"><named-content content-type="citation-string">
+
+Ge, X. Y.
+, 
+Wang, N.
+, 
+Zhang, W.
+, 
+Hu, B.
+, 
+Li, B.
+, 
+Zhang, Y. Z.
+, … 
+Shi, Z. L.
+ (2016). Coexistence of multiple coronaviruses in several bat colonies in an abandoned mineshaft. Virol. Sin., 31, 31‐40. 10.1007/s12250-016-3713-9
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s12250-016-3713-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7090819"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26920708"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Virol. Sin.&amp;title=Coexistence of multiple coronaviruses in several bat colonies in an abandoned mineshaft&amp;author=X. Y. Ge&amp;author=N. Wang&amp;author=W. Zhang&amp;author=B. Hu&amp;author=B. Li&amp;volume=31&amp;publication_year=2016&amp;pages=31-40&amp;pmid=26920708&amp;doi=10.1007/s12250-016-3713-9&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0006"><label>6.</label><mixed-citation id="bies202000240-cit-0006"><named-content content-type="citation-string">
+
+Wu, Z.
+, 
+Yang, L.
+, 
+Yang, F.
+, 
+Ren, X.
+, 
+Jiang, J.
+, 
+Dong, J.
+, … 
+Jin, Q.
+ (2014). Novel henipa‐like virus, mojiang paramyxovirus, in rats, China, 2012. Emerg. Infect. Dis., 20, 1064‐1066. 10.3201/eid2006.131022
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3201/eid2006.131022"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4036791"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24865545"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Emerg. Infect. Dis.&amp;title=Novel henipa‐like virus, mojiang paramyxovirus, in rats, China, 2012&amp;author=Z. Wu&amp;author=L. Yang&amp;author=F. Yang&amp;author=X. Ren&amp;author=J. Jiang&amp;volume=20&amp;publication_year=2014&amp;pages=1064-1066&amp;pmid=24865545&amp;doi=10.3201/eid2006.131022&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0007"><label>7.</label><mixed-citation id="bies202000240-cit-0007"><named-content content-type="citation-string">
+
+Xu, L.
+ (2013). The analysis of 6 patients with severe pneumonia caused by unknown viruses (Master's Thesis). Kunming Medical University, Emergency Medicine (professional degree). <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://eng.oversea.cnki.net/Kcms/detail/detail.aspx?filename=1013327523.nh&amp;dbcode=CMFD&amp;dbname=CMFD2014" ext-link-type="uri">http://eng.oversea.cnki.net/Kcms/detail/detail.aspx?filename=1013327523.nh&amp;dbcode=CMFD&amp;dbname=CMFD2014</ext-link>
+</named-content></mixed-citation></ref><ref id="bies202000240-bib-0008"><label>8.</label><mixed-citation id="bies202000240-cit-0008"><named-content content-type="citation-string">
+
+Huang, C.
+ (2016). Novel virus discovery in bat and the exploration of receptor of bat coronavirus HKU9 (PhD Thesis). Chinese Center for Disease Control and Prevention. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://eng.oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CDFD&amp;dbname=CDFDLAST2018&amp;filename=1017118517.nh" ext-link-type="uri">http://eng.oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CDFD&amp;dbname=CDFDLAST2018&amp;filename=1017118517.nh</ext-link>
+</named-content></mixed-citation></ref><ref id="bies202000240-bib-0009"><label>9.</label><mixed-citation id="bies202000240-cit-0009"><named-content content-type="citation-string">
+
+Wang, N.
+, 
+Luo, C.
+, 
+Liu, H.
+, 
+Yang, X.
+, 
+Hu, B.
+, 
+Zhang, W.
+, … 
+Shi, Z.
+ (2019). Characterization of a new member of alphacoronavirus with unique genomic features in <italic>Rhinolophus</italic> bats. Viruses, 11(4), 379. 10.3390/v11040379
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/v11040379"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6521148"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31022925"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Viruses&amp;title=Characterization of a new member of alphacoronavirus with unique genomic features in Rhinolophus bats&amp;author=N. Wang&amp;author=C. Luo&amp;author=H. Liu&amp;author=X. Yang&amp;author=B. Hu&amp;volume=11&amp;issue=4&amp;publication_year=2019&amp;pages=379&amp;pmid=31022925&amp;doi=10.3390/v11040379&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0010"><label>10.</label><mixed-citation id="bies202000240-cit-0010"><named-content content-type="citation-string">
+
+Chen, L.
+, 
+Liu, W.
+, 
+Zhang, Q.
+, 
+Xu, K.
+, 
+Ye, G.
+, 
+Wu, W.
+, … 
+Liu, Y.
+ (2020). RNA based mNGS approach identifies a novel human coronavirus from two individual pneumonia cases in 2019 Wuhan outbreak. Emerg. Microbes Infect., 9, 313‐319. 10.1080/22221751.2020.1725399
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/22221751.2020.1725399"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7033720"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32020836"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Emerg. Microbes Infect.&amp;title=RNA based mNGS approach identifies a novel human coronavirus from two individual pneumonia cases in 2019 Wuhan outbreak&amp;author=L. Chen&amp;author=W. Liu&amp;author=Q. Zhang&amp;author=K. Xu&amp;author=G. Ye&amp;volume=9&amp;publication_year=2020&amp;pages=313-319&amp;pmid=32020836&amp;doi=10.1080/22221751.2020.1725399&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0011"><label>11.</label><mixed-citation id="bies202000240-cit-0011"><named-content content-type="citation-string">
+
+Cohen, J.
+ (2020). Wuhan coronavirus hunter Shi Zhengli speaks out. Science, 369, 487‐488. 10.1126/science.369.6503.487
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.369.6503.487"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32732399"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Wuhan coronavirus hunter Shi Zhengli speaks out&amp;author=J. Cohen&amp;volume=369&amp;publication_year=2020&amp;pages=487-488&amp;pmid=32732399&amp;doi=10.1126/science.369.6503.487&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0012"><label>12.</label><mixed-citation id="bies202000240-cit-0012"><named-content content-type="citation-string">
+
+Liu, P.
+, 
+Chen, W.
+, &amp; 
+Chen, J. P.
+ (2019). Viral metagenomics revealed sendai virus and coronavirus infection of malayan pangolins (<italic>Manis javanica</italic>). Viruses, 11(11), 979. 10.3390/v11110979
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/v11110979"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6893680"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31652964"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Viruses&amp;title=Viral metagenomics revealed sendai virus and coronavirus infection of malayan pangolins (Manis javanica)&amp;author=P. Liu&amp;author=W. Chen&amp;author=J. P. Chen&amp;volume=11&amp;issue=11&amp;publication_year=2019&amp;pages=979&amp;pmid=31652964&amp;doi=10.3390/v11110979&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0013"><label>13.</label><mixed-citation id="bies202000240-cit-0013"><named-content content-type="citation-string">
+
+Bianchi, M.
+, 
+Benvenuto, D.
+, 
+Giovanetti, M.
+, 
+Angeletti, S.
+, 
+Ciccozzi, M.
+, &amp; 
+Pascarella, S.
+ (2020). Sars‐CoV‐2 envelope and membrane proteins: Structural differences linked to virus characteristics?
+Biomed. Res. Int., 2020. 10.1155/2020/4389089
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1155/2020/4389089"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7261327"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32596311"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biomed. Res. Int.&amp;title=Sars‐CoV‐2 envelope and membrane proteins: Structural differences linked to virus characteristics?&amp;author=M. Bianchi&amp;author=D. Benvenuto&amp;author=M. Giovanetti&amp;author=S. Angeletti&amp;author=M. Ciccozzi&amp;volume=2020&amp;publication_year=2020&amp;pmid=32596311&amp;doi=10.1155/2020/4389089&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0014"><label>14.</label><mixed-citation id="bies202000240-cit-0014"><named-content content-type="citation-string">
+
+Schoeman, D.
+, &amp; 
+Fielding, B. C.
+ (2019). Coronavirus envelope protein: Current knowledge. Virol. J., 16, 1‐22. 10.1186/s12985-019-1182-0
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/s12985-019-1182-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6537279"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31133031"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Virol. J.&amp;title=Coronavirus envelope protein: Current knowledge&amp;author=D. Schoeman&amp;author=B. C. Fielding&amp;volume=16&amp;publication_year=2019&amp;pages=1-22&amp;pmid=31133031&amp;doi=10.1186/s12985-019-1182-0&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0015"><label>15.</label><mixed-citation id="bies202000240-cit-0015"><named-content content-type="citation-string">
+
+Hu, B.
+, 
+Zeng, L. P.
+, 
+Yang, X. Lou
+, 
+Ge, X. Y.
+, 
+Zhang, W.
+, 
+Li, B.
+, … 
+Shi, Z. L.
+ (2017). Discovery of a rich gene pool of bat SARS‐related coronaviruses provides new insights into the origin of SARS coronavirus. PLoS Pathog., 13, 1‐27. 10.1371/journal.ppat.1006698
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.ppat.1006698"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5708621"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29190287"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS Pathog.&amp;title=Discovery of a rich gene pool of bat SARS‐related coronaviruses provides new insights into the origin of SARS coronavirus&amp;author=B. Hu&amp;author=L. P. Zeng&amp;author=X. Lou Yang&amp;author=X. Y. Ge&amp;author=W. Zhang&amp;volume=13&amp;publication_year=2017&amp;pages=1-27&amp;pmid=29190287&amp;doi=10.1371/journal.ppat.1006698&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0016"><label>16.</label><mixed-citation id="bies202000240-cit-0016"><named-content content-type="citation-string">
+
+Fan, Y.
+, 
+Zhao, K.
+, 
+Shi, Z. L.
+, &amp; 
+Zhou, P.
+ (2019). Bat coronaviruses in China. Viruses, 11(3), 210‐. 10.3390/v11030210
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/v11030210"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6466186"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30832341"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Viruses&amp;title=Bat coronaviruses in China&amp;author=Y. Fan&amp;author=K. Zhao&amp;author=Z. L. Shi&amp;author=P. Zhou&amp;volume=11&amp;issue=3&amp;publication_year=2019&amp;pages=210&amp;pmid=30832341&amp;doi=10.3390/v11030210&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0017"><label>17.</label><mixed-citation id="bies202000240-cit-0017"><named-content content-type="citation-string">
+
+Ge, X. Y.
+, 
+Li, J. L.
+, 
+Yang, X. Lou
+, 
+Chmura, A. A.
+, 
+Zhu, G.
+, 
+Epstein, J. H.
+, … 
+Shi, Z. L.
+ (2013). Isolation and characterization of a bat SARS‐like coronavirus that uses the ACE2 receptor. Nature, 503, 535‐538. 10.1038/nature12711
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature12711"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5389864"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24172901"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Isolation and characterization of a bat SARS‐like coronavirus that uses the ACE2 receptor&amp;author=X. Y. Ge&amp;author=J. L. Li&amp;author=X. Lou Yang&amp;author=A. A. Chmura&amp;author=G. Zhu&amp;volume=503&amp;publication_year=2013&amp;pages=535-538&amp;pmid=24172901&amp;doi=10.1038/nature12711&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0018"><label>18.</label><mixed-citation id="bies202000240-cit-0018"><named-content content-type="citation-string">
+
+Graham, R. L.
+, &amp; 
+Baric, R. S.
+ (2010). Recombination, reservoirs, and the modular spike: Mechanisms of coronavirus cross‐species transmission. J. Virol., 84, 3134‐3146. 10.1128/jvi.01394-09
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/jvi.01394-09"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2838128"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19906932"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Recombination, reservoirs, and the modular spike: Mechanisms of coronavirus cross‐species transmission&amp;author=R. L. Graham&amp;author=R. S. Baric&amp;volume=84&amp;publication_year=2010&amp;pages=3134-3146&amp;pmid=19906932&amp;doi=10.1128/jvi.01394-09&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0019"><label>19.</label><mixed-citation id="bies202000240-cit-0019"><named-content content-type="citation-string">
+
+Menachery, V. D.
+, 
+Yount, B. L.
+, 
+Debbink, K.
+, 
+Agnihothram, S.
+, 
+Gralinski, L. E.
+, 
+Plante, J. A.
+, … 
+Baric, R. S.
+ (2015). A SARS‐like cluster of circulating bat coronaviruses shows potential for human emergence. Nat. Med., 21, 1508‐1513. 10.1038/nm.3985
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nm.3985"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4797993"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26552008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Med.&amp;title=A SARS‐like cluster of circulating bat coronaviruses shows potential for human emergence&amp;author=V. D. Menachery&amp;author=B. L. Yount&amp;author=K. Debbink&amp;author=S. Agnihothram&amp;author=L. E. Gralinski&amp;volume=21&amp;publication_year=2015&amp;pages=1508-1513&amp;pmid=26552008&amp;doi=10.1038/nm.3985&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0020"><label>20.</label><mixed-citation id="bies202000240-cit-0020"><named-content content-type="citation-string">
+
+Johnson, B. A.
+, 
+Graham, R. L.
+, &amp; 
+Menachery, V. D.
+ (2018). Viral metagenomics, protein structure, and reverse genetics: Key strategies for investigating coronaviruses. Virology, 517, 30‐37. 10.1016/j.virol.2017.12.009
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.virol.2017.12.009"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5869085"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29279138"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Virology&amp;title=Viral metagenomics, protein structure, and reverse genetics: Key strategies for investigating coronaviruses&amp;author=B. A. Johnson&amp;author=R. L. Graham&amp;author=V. D. Menachery&amp;volume=517&amp;publication_year=2018&amp;pages=30-37&amp;pmid=29279138&amp;doi=10.1016/j.virol.2017.12.009&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0021"><label>21.</label><mixed-citation id="bies202000240-cit-0021"><named-content content-type="citation-string">
+
+Racaniello, V.
+ (2016). Moving beyond metagenomics to find the next pandemic virus. PNAS, 113, 2812‐2814. 10.1073/pnas.1601512113.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1601512113"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4801287"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26976606"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PNAS&amp;title=Moving beyond metagenomics to find the next pandemic virus&amp;author=V. Racaniello&amp;volume=113&amp;publication_year=2016&amp;pages=2812-2814&amp;pmid=26976606&amp;doi=10.1073/pnas.1601512113&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0022"><label>22.</label><mixed-citation id="bies202000240-cit-0022"><named-content content-type="citation-string">
+
+Weiss, S.
+, 
+Yitzhaki, S.
+, &amp; 
+Shapira, S. C.
+ (2015). Lessons to be learned from recent biosafety incidents in the United States. Isr. Med. Assoc. J., 17, 269‐273. 10.1073/pnas.1601512113
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1601512113"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26137650"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Isr. Med. Assoc. J.&amp;title=Lessons to be learned from recent biosafety incidents in the United States&amp;author=S. Weiss&amp;author=S. Yitzhaki&amp;author=S. C. Shapira&amp;volume=17&amp;publication_year=2015&amp;pages=269-273&amp;pmid=26137650&amp;doi=10.1073/pnas.1601512113&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0023"><label>23.</label><mixed-citation id="bies202000240-cit-0023"><named-content content-type="citation-string">
+
+Casadevall, A.
+, &amp; 
+Imperiale, M. J.
+ (2014). Risks and benefits of gain‐of‐function experiments with pathogens of pandemic potential, such as influenza virus: A call for a science‐based discussion. MBio, 5, 1‐5. 10.1128/mBio.01730-14
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/mBio.01730-14"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4128368"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25085113"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=MBio&amp;title=Risks and benefits of gain‐of‐function experiments with pathogens of pandemic potential, such as influenza virus: A call for a science‐based discussion&amp;author=A. Casadevall&amp;author=M. J. Imperiale&amp;volume=5&amp;publication_year=2014&amp;pages=1-5&amp;pmid=25085113&amp;doi=10.1128/mBio.01730-14&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0024"><label>24.</label><mixed-citation id="bies202000240-cit-0024"><named-content content-type="citation-string">
+
+Agostini, M. L.
+, 
+Andres, E. L.
+, 
+Sims, A. C.
+, 
+Graham, R. L.
+, 
+Sheahan, T. P.
+, 
+Lu, X.
+, … 
+Denison, M. R.
+ (2018). Coronavirus susceptibility to the antiviral remdesivir (GS‐5734) is mediated by the viral polymerase and the proofreading exoribonuclease. MBio, 9, 1‐15. 10.1128/mBio.00221-18
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/mBio.00221-18"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5844999"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29511076"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=MBio&amp;title=Coronavirus susceptibility to the antiviral remdesivir (GS‐5734) is mediated by the viral polymerase and the proofreading exoribonuclease&amp;author=M. L. Agostini&amp;author=E. L. Andres&amp;author=A. C. Sims&amp;author=R. L. Graham&amp;author=T. P. Sheahan&amp;volume=9&amp;publication_year=2018&amp;pages=1-15&amp;pmid=29511076&amp;doi=10.1128/mBio.00221-18&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0025"><label>25.</label><mixed-citation id="bies202000240-cit-0025"><named-content content-type="citation-string">
+
+Xia, S.
+, 
+Liu, M.
+, 
+Wang, C.
+, 
+Xu, W.
+, 
+Lan, Q.
+, 
+Feng, S.
+, … 
+Lu, L.
+ (2020). Inhibition of SARS‐CoV‐2 (previously 2019‐nCoV) infection by a highly potent pan‐coronavirus fusion inhibitor targeting its spike protein that harbors a high capacity to mediate membrane fusion. Cell Res., 30, 343‐355. 10.1038/s41422-020-0305-x
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41422-020-0305-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7104723"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32231345"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Res.&amp;title=Inhibition of SARS‐CoV‐2 (previously 2019‐nCoV) infection by a highly potent pan‐coronavirus fusion inhibitor targeting its spike protein that harbors a high capacity to mediate membrane fusion&amp;author=S. Xia&amp;author=M. Liu&amp;author=C. Wang&amp;author=W. Xu&amp;author=Q. Lan&amp;volume=30&amp;publication_year=2020&amp;pages=343-355&amp;pmid=32231345&amp;doi=10.1038/s41422-020-0305-x&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0026"><label>26.</label><mixed-citation id="bies202000240-cit-0026"><named-content content-type="citation-string">
+
+Totura, A. L.
+, &amp; 
+Bavari, S.
+ (2019). Broad‐spectrum coronavirus antiviral drug discovery. Expert Opin. Drug Discov., 14, 397‐412. 10.1080/17460441.2019.1581171
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/17460441.2019.1581171"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7103675"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30849247"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Expert Opin. Drug Discov.&amp;title=Broad‐spectrum coronavirus antiviral drug discovery&amp;author=A. L. Totura&amp;author=S. Bavari&amp;volume=14&amp;publication_year=2019&amp;pages=397-412&amp;pmid=30849247&amp;doi=10.1080/17460441.2019.1581171&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0027"><label>27.</label><mixed-citation id="bies202000240-cit-0027"><named-content content-type="citation-string">
+
+Wang, Y.
+, 
+Sun, Y.
+, 
+Wu, A.
+, 
+Xu, S.
+, 
+Pan, R.
+, 
+Zeng, C.
+, … 
+Guo, D.
+ (2015). Coronavirus nsp10/nsp16 Methyltransferase can be targeted by nsp10‐derived peptide in vitro and in vivo to reduce replication and pathogenesis. J. Virol., 89, 8416‐8427. 10.1128/jvi.00948-15
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/jvi.00948-15"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4524257"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26041293"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Coronavirus nsp10/nsp16 Methyltransferase can be targeted by nsp10‐derived peptide in vitro and in vivo to reduce replication and pathogenesis&amp;author=Y. Wang&amp;author=Y. Sun&amp;author=A. Wu&amp;author=S. Xu&amp;author=R. Pan&amp;volume=89&amp;publication_year=2015&amp;pages=8416-8427&amp;pmid=26041293&amp;doi=10.1128/jvi.00948-15&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0028"><label>28.</label><mixed-citation id="bies202000240-cit-0028"><named-content content-type="citation-string">
+
+Kuo, L.
+, 
+Godeke, G. J.
+, 
+Raamsman, M. J. B.
+, 
+Masters, P. S.
+, &amp; 
+Rottier, P. J. M.
+ (2000). Retargeting of coronavirus by substitution of the spike glycoprotein ectodomain: Crossing the host cell species barrier. J. Virol., 74, 1393‐1406. 10.1128/jvi.74.3.1393-1406.2000
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/jvi.74.3.1393-1406.2000"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC111474"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10627550"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Retargeting of coronavirus by substitution of the spike glycoprotein ectodomain: Crossing the host cell species barrier&amp;author=L. Kuo&amp;author=G. J. Godeke&amp;author=M. J. B. Raamsman&amp;author=P. S. Masters&amp;author=P. J. M. Rottier&amp;volume=74&amp;publication_year=2000&amp;pages=1393-1406&amp;pmid=10627550&amp;doi=10.1128/jvi.74.3.1393-1406.2000&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0029"><label>29.</label><mixed-citation id="bies202000240-cit-0029"><named-content content-type="citation-string">
+
+Maier, H. J.
+, 
+Bickerton, E.
+, &amp; 
+Britton, P.
+ (2015). Coronaviruses – Methods and protocols. London: Humana Press.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Coronaviruses – Methods and protocols&amp;author=H. J. Maier&amp;author=E. Bickerton&amp;author=P. Britton&amp;publication_year=2015&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0030"><label>30.</label><mixed-citation id="bies202000240-cit-0030"><named-content content-type="citation-string">
+
+Becker, M. M.
+, 
+Graham, R. L.
+, 
+Donaldson, E. F.
+, 
+Rockx, B.
+, 
+Sims, A. C.
+, 
+Sheahan, T.
+, … 
+Denison, M. R.
+ (2008). Synthetic recombinant bat SARS‐like coronavirus is infectious in cultured cells and in mice. PNAS, 105, 19944‐19949. 10.1073/pnas.0808116105
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.0808116105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2588415"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19036930"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PNAS&amp;title=Synthetic recombinant bat SARS‐like coronavirus is infectious in cultured cells and in mice&amp;author=M. M. Becker&amp;author=R. L. Graham&amp;author=E. F. Donaldson&amp;author=B. Rockx&amp;author=A. C. Sims&amp;volume=105&amp;publication_year=2008&amp;pages=19944-19949&amp;pmid=19036930&amp;doi=10.1073/pnas.0808116105&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0031"><label>31.</label><mixed-citation id="bies202000240-cit-0031"><named-content content-type="citation-string">
+
+Menachery, V. D.
+, 
+Yount, B. L.
+, 
+Sims, A. C.
+, 
+Debbink, K.
+, 
+Agnihothram, S. S.
+, 
+Gralinski, L. E.
+, … 
+Baric, R. S.
+ (2016). SARS‐like WIV1‐CoV poised for human emergence. PNAS, 113, 3048‐3053. 10.1073/pnas.1517719113
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1073/pnas.1517719113"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4801244"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26976607"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PNAS&amp;title=SARS‐like WIV1‐CoV poised for human emergence&amp;author=V. D. Menachery&amp;author=B. L. Yount&amp;author=A. C. Sims&amp;author=K. Debbink&amp;author=S. S. Agnihothram&amp;volume=113&amp;publication_year=2016&amp;pages=3048-3053&amp;pmid=26976607&amp;doi=10.1073/pnas.1517719113&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0032"><label>32.</label><mixed-citation id="bies202000240-cit-0032"><named-content content-type="citation-string">
+
+Li, X.
+, 
+Zai, J.
+, 
+Zhao, Q.
+, 
+Nie, Q.
+, 
+Li, Y.
+, 
+Foley, B. T.
+, &amp; 
+Chaillon, A.
+ (2020). Evolutionary history, potential intermediate animal host, and cross‐species analyses of SARS‐CoV‐2. J. Med. Virol., 92, 602‐611. 10.1002/jmv.25731
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/jmv.25731"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7228310"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32104911"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Med. Virol.&amp;title=Evolutionary history, potential intermediate animal host, and cross‐species analyses of SARS‐CoV‐2&amp;author=X. Li&amp;author=J. Zai&amp;author=Q. Zhao&amp;author=Q. Nie&amp;author=Y. Li&amp;volume=92&amp;publication_year=2020&amp;pages=602-611&amp;pmid=32104911&amp;doi=10.1002/jmv.25731&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0033"><label>33.</label><mixed-citation id="bies202000240-cit-0033"><named-content content-type="citation-string">
+
+Lam, T. T. Y.
+, 
+Jia, N.
+, 
+Zhang, Y. W.
+, 
+Shum, M. H. H.
+, 
+Jiang, J. F.
+, 
+Zhu, H. C.
+, … 
+Cao, W. C.
+ (2020). Identifying SARS‐CoV‐2‐related coronaviruses in Malayan pangolins. Nature, 583, 282‐285. 10.1038/s41586-020-2169-0
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-020-2169-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32218527"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Identifying SARS‐CoV‐2‐related coronaviruses in Malayan pangolins&amp;author=T. T. Y. Lam&amp;author=N. Jia&amp;author=Y. W. Zhang&amp;author=M. H. H. Shum&amp;author=J. F. Jiang&amp;volume=583&amp;publication_year=2020&amp;pages=282-285&amp;pmid=32218527&amp;doi=10.1038/s41586-020-2169-0&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0034"><label>34.</label><mixed-citation id="bies202000240-cit-0034"><named-content content-type="citation-string">
+
+Xiao, K.
+, 
+Zhai, J.
+, 
+Feng, Y.
+, 
+Zhou, N.
+, 
+Zhang, X.
+, 
+Zou, J. J.
+, … 
+Shen, Y.
+ (2020). Isolation of SARS‐CoV‐2‐related coronavirus from Malayan pangolins. Nature, 583, 286‐289. 10.1038/s41586-020-2313-x
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-020-2313-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32380510"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Isolation of SARS‐CoV‐2‐related coronavirus from Malayan pangolins&amp;author=K. Xiao&amp;author=J. Zhai&amp;author=Y. Feng&amp;author=N. Zhou&amp;author=X. Zhang&amp;volume=583&amp;publication_year=2020&amp;pages=286-289&amp;pmid=32380510&amp;doi=10.1038/s41586-020-2313-x&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0035"><label>35.</label><mixed-citation id="bies202000240-cit-0035"><named-content content-type="citation-string">
+
+Zhang, T.
+, 
+Wu, Q.
+, &amp; 
+Zhang, Z.
+ (2020). Probable pangolin origin of SARS‐CoV‐2 associated with the COVID‐19 outbreak. Curr. Biol., 30, 1346‐1351.E2. 10.1016/j.cub.2020.03.022
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cub.2020.03.022"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7156161"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32197085"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Biol.&amp;title=Probable pangolin origin of SARS‐CoV‐2 associated with the COVID‐19 outbreak&amp;author=T. Zhang&amp;author=Q. Wu&amp;author=Z. Zhang&amp;volume=30&amp;publication_year=2020&amp;pages=1346-1351.E2&amp;pmid=32197085&amp;doi=10.1016/j.cub.2020.03.022&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0036"><label>36.</label><mixed-citation id="bies202000240-cit-0036"><named-content content-type="citation-string">
+
+Coutard, B.
+, 
+Valle, C.
+, 
+de Lamballerie, X.
+, 
+Canard, B.
+, 
+Seidah, N. G.
+, &amp; 
+Decroly, E
+. (2020). The spike glycoprotein of the new coronavirus 2019‐nCoV contains a furin‐ like cleavage site absent in CoV of the same clade. Antivir. Res., 176, 104742. 10.1016/j.antiviral.2020.104742
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.antiviral.2020.104742"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7114094"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32057769"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Antivir. Res.&amp;title=The spike glycoprotein of the new coronavirus 2019‐nCoV contains a furin‐ like cleavage site absent in CoV of the same clade&amp;author=B. Coutard&amp;author=C. Valle&amp;author=X. de Lamballerie&amp;author=B. Canard&amp;author=N. G. Seidah&amp;volume=176&amp;publication_year=2020&amp;pages=104742&amp;pmid=32057769&amp;doi=10.1016/j.antiviral.2020.104742&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0037"><label>37.</label><mixed-citation id="bies202000240-cit-0037"><named-content content-type="citation-string">
+
+Letko, M.
+, 
+Marzi, A.
+, &amp; 
+Munster, V.
+ (2020). Functional assessment of cell entry and receptor usage for SARS‐CoV‐2 and other lineage B betacoronaviruses. Nat. Microbiol., 5, 562‐569. 10.1038/s41564-020-0688-y
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41564-020-0688-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7095430"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32094589"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Microbiol.&amp;title=Functional assessment of cell entry and receptor usage for SARS‐CoV‐2 and other lineage B betacoronaviruses&amp;author=M. Letko&amp;author=A. Marzi&amp;author=V. Munster&amp;volume=5&amp;publication_year=2020&amp;pages=562-569&amp;pmid=32094589&amp;doi=10.1038/s41564-020-0688-y&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0038"><label>38.</label><mixed-citation id="bies202000240-cit-0038"><named-content content-type="citation-string">
+
+Wang, Q.
+, 
+Qiu, Y.
+, 
+Li, J. Y.
+, 
+Zhou, Z. J.
+, 
+Liao, C. H.
+, &amp; 
+Ge, X. Y.
+ (2020). A unique protease cleavage site predicted in the spike protein of the novel pneumonia coronavirus (2019‐nCoV) potentially related to viral transmissibility. Virol. Sin., 35, 337‐339. 10.1007/s12250-020-00212-7
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s12250-020-00212-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7091172"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32198713"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Virol. Sin.&amp;title=A unique protease cleavage site predicted in the spike protein of the novel pneumonia coronavirus (2019‐nCoV) potentially related to viral transmissibility&amp;author=Q. Wang&amp;author=Y. Qiu&amp;author=J. Y. Li&amp;author=Z. J. Zhou&amp;author=C. H. Liao&amp;volume=35&amp;publication_year=2020&amp;pages=337-339&amp;pmid=32198713&amp;doi=10.1007/s12250-020-00212-7&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0039"><label>39.</label><mixed-citation id="bies202000240-cit-0039"><named-content content-type="citation-string">
+
+Lau, S.
+, 
+Wang, P.
+, 
+Mok, B. W.
+, 
+Zhang, A. J.
+, 
+Chu, H.
+, 
+Lee, A. C.
+, … 
+Chen, H.
+ (2020). Attenuated SARS‐CoV‐2 variants with deletions at the S1 / S2 junction. Emerg. Microbes Infect., 9, 837‐842. 10.1080/22221751.2020.1756700
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/22221751.2020.1756700"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7241555"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32301390"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Emerg. Microbes Infect.&amp;title=Attenuated SARS‐CoV‐2 variants with deletions at the S1 / S2 junction&amp;author=S. Lau&amp;author=P. Wang&amp;author=B. W. Mok&amp;author=A. J. Zhang&amp;author=H. Chu&amp;volume=9&amp;publication_year=2020&amp;pages=837-842&amp;pmid=32301390&amp;doi=10.1080/22221751.2020.1756700&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0040"><label>40.</label><mixed-citation id="bies202000240-cit-0040"><named-content content-type="citation-string">
+
+Hoffmann, M.
+, &amp; 
+Kleine‐Weber, H.
+ (2020). A multibasic cleavage site in the spike protein of SARS‐CoV‐2 is essential for infection of human lung cells. Mol. Cell., 78, 779‐784.E5. 10.1016/j.molcel.2020.04.022
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.molcel.2020.04.022"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7194065"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32362314"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mol. Cell.&amp;title=A multibasic cleavage site in the spike protein of SARS‐CoV‐2 is essential for infection of human lung cells&amp;author=M. Hoffmann&amp;author=H. Kleine‐Weber&amp;volume=78&amp;publication_year=2020&amp;pages=779-784.E5&amp;pmid=32362314&amp;doi=10.1016/j.molcel.2020.04.022&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0041"><label>41.</label><mixed-citation id="bies202000240-cit-0041"><named-content content-type="citation-string">
+
+Kaundun, S. S.
+, 
+Marchegiani, E.
+, 
+Hutchings, S. J.
+, &amp; 
+Baker, K.
+ (2019). Derived polymorphic amplified cleaved sequence (dPACS): A novel PCR‐RFLP procedure for detecting known single nucleotide and deletion – insertion polymorphisms. Int. J. Mol. Sci., 20(13), 3193. 10.3390/ijms20133193
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/ijms20133193"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6651057"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31261867"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Mol. Sci.&amp;title=Derived polymorphic amplified cleaved sequence (dPACS): A novel PCR‐RFLP procedure for detecting known single nucleotide and deletion – insertion polymorphisms&amp;author=S. S. Kaundun&amp;author=E. Marchegiani&amp;author=S. J. Hutchings&amp;author=K. Baker&amp;volume=20&amp;issue=13&amp;publication_year=2019&amp;pages=3193&amp;pmid=31261867&amp;doi=10.3390/ijms20133193&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0042"><label>42.</label><mixed-citation id="bies202000240-cit-0042"><named-content content-type="citation-string">
+
+Zeng, L. P.
+, 
+Gao, Y. T.
+, 
+Ge, X. Y.
+, 
+Zhang, Q.
+, 
+Peng, C.
+, 
+Yang, X. L.
+, … 
+Shi, Z. L.
+ (2016). Bat severe acute respiratory syndrome‐like coronavirus WIV1 encodes an extra accessory protein, ORFX, involved in modulation. J. Virol., 90, 6573‐6582. 10.1128/JVI.03079-15
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/JVI.03079-15"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4936131"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27170748"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Bat severe acute respiratory syndrome‐like coronavirus WIV1 encodes an extra accessory protein, ORFX, involved in modulation&amp;author=L. P. Zeng&amp;author=Y. T. Gao&amp;author=X. Y. Ge&amp;author=Q. Zhang&amp;author=C. Peng&amp;volume=90&amp;publication_year=2016&amp;pages=6573-6582&amp;pmid=27170748&amp;doi=10.1128/JVI.03079-15&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0043"><label>43.</label><mixed-citation id="bies202000240-cit-0043"><named-content content-type="citation-string">
+
+Khan, S. G.
+, 
+Muniz‐Medina, V.
+, 
+Shahlavi, T.
+, 
+Baker, C. C.
+, 
+Inui, H.
+, 
+Ueda, T.
+, … 
+Kraemer, K. H.
+ (2002). The human XPC DNA repair gene: Arrangement, splice site information content and influence of a single nucleotide polymorphism in a splice acceptor site on alternative splicing and function. Nucleic Acids Res., 30, 3624‐3631. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC134237/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC134237/</ext-link>.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1093/nar/gkf469"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC134237"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12177305"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nucleic Acids Res.&amp;title=The human XPC DNA repair gene: Arrangement, splice site information content and influence of a single nucleotide polymorphism in a splice acceptor site on alternative splicing and function&amp;author=S. G. Khan&amp;author=V. Muniz‐Medina&amp;author=T. Shahlavi&amp;author=C. C. Baker&amp;author=H. Inui&amp;volume=30&amp;publication_year=2002&amp;pages=3624-3631&amp;pmid=12177305&amp;doi=10.1093/nar/gkf469&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0044"><label>44.</label><mixed-citation id="bies202000240-cit-0044"><named-content content-type="citation-string">
+
+Liu, Z.
+, 
+Zheng, H.
+, 
+Lin, H.
+, 
+Li, M.
+, 
+Yuan, R.
+, 
+Peng, J.
+, … 
+Lu, J.
+ (2020). Identification of common deletions in the spike protein of severe acute respiratory syndrome coronavirus 2. J. Virol., 94, e00790‐20. 10.1128/JVI.00790-20
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/JVI.00790-20"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7431800"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32571797"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Identification of common deletions in the spike protein of severe acute respiratory syndrome coronavirus 2&amp;author=Z. Liu&amp;author=H. Zheng&amp;author=H. Lin&amp;author=M. Li&amp;author=R. Yuan&amp;volume=94&amp;publication_year=2020&amp;pages=e00790-20&amp;pmid=32571797&amp;doi=10.1128/JVI.00790-20&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0045"><label>45.</label><mixed-citation id="bies202000240-cit-0045"><named-content content-type="citation-string">
+
+Zhou, H.
+, 
+Chen, X.
+, 
+Hu, T.
+, 
+Li, J.
+, 
+Song, H.
+, 
+Liu, Y.
+, … 
+Shi, W.
+ (2020). A Novel bat coronavirus closely related to SARS‐CoV‐2 contains natural insertions at the S1/S2 cleavage site of the spike protein. Curr. Biol., 30, 2196‐2203.E3. 10.1016/j.cub.2020.05.023
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cub.2020.05.023"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7211627"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32416074"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Biol.&amp;title=A Novel bat coronavirus closely related to SARS‐CoV‐2 contains natural insertions at the S1/S2 cleavage site of the spike protein&amp;author=H. Zhou&amp;author=X. Chen&amp;author=T. Hu&amp;author=J. Li&amp;author=H. Song&amp;volume=30&amp;publication_year=2020&amp;pages=2196-2203.E3&amp;pmid=32416074&amp;doi=10.1016/j.cub.2020.05.023&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0046"><label>46.</label><mixed-citation id="bies202000240-cit-0046"><named-content content-type="citation-string">
+
+Steinhauer, D. A.
+ (1999). Role of hemagglutinin cleavage for the pathogenicity of influenza virus. Virology, 258, 1‐20. 10.1006/viro.1999.9716
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1006/viro.1999.9716"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10329563"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Virology&amp;title=Role of hemagglutinin cleavage for the pathogenicity of influenza virus&amp;author=D. A. Steinhauer&amp;volume=258&amp;publication_year=1999&amp;pages=1-20&amp;pmid=10329563&amp;doi=10.1006/viro.1999.9716&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0047"><label>47.</label><mixed-citation id="bies202000240-cit-0047"><named-content content-type="citation-string">
+
+Seyran, M.
+, 
+Pizzol, D.
+, 
+Adadi, P.
+, 
+El‐Aziz, T. M. A.
+, 
+Hassan, S. S.
+, 
+Soares, A.
+, … 
+Brufsky, A. M.
+ (2020). Questions concerning the proximal origin of SARS‐CoV‐2. J. Med. Virol., 03. 10.1002/jmv.26478
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/jmv.26478"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7898912"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32880995"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Med. Virol.&amp;title=Questions concerning the proximal origin of SARS‐CoV‐2&amp;author=M. Seyran&amp;author=D. Pizzol&amp;author=P. Adadi&amp;author=T. M. A. El‐Aziz&amp;author=S. S. Hassan&amp;publication_year=2020&amp;pmid=32880995&amp;doi=10.1002/jmv.26478&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0048"><label>48.</label><mixed-citation id="bies202000240-cit-0048"><named-content content-type="citation-string">
+
+Wang, L. F.
+, &amp; 
+Anderson, D. E.
+ (2019). Viruses in bats and potential spillover to animals and humans. Curr. Opin. Virol., 34, 79‐89. 10.1016/j.coviro.2018.12.007
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.coviro.2018.12.007"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7102861"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30665189"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Virol.&amp;title=Viruses in bats and potential spillover to animals and humans&amp;author=L. F. Wang&amp;author=D. E. Anderson&amp;volume=34&amp;publication_year=2019&amp;pages=79-89&amp;pmid=30665189&amp;doi=10.1016/j.coviro.2018.12.007&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0049"><label>49.</label><mixed-citation id="bies202000240-cit-0049"><named-content content-type="citation-string">
+
+Wan, Y.
+, 
+Shang, J.
+, 
+Graham, R.
+, 
+Baric, R. S.
+, &amp; 
+Li, F.
+ (2020). Receptor recognition by the novel coronavirus from Wuhan: An analysis based on decade‐long structural studies of SARS coronavirus. J. Virol., 94(7), 1‐9. 10.1128/jvi.00127-20
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1128/jvi.00127-20"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7081895"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31996437"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Virol.&amp;title=Receptor recognition by the novel coronavirus from Wuhan: An analysis based on decade‐long structural studies of SARS coronavirus&amp;author=Y. Wan&amp;author=J. Shang&amp;author=R. Graham&amp;author=R. S. Baric&amp;author=F. Li&amp;volume=94&amp;issue=7&amp;publication_year=2020&amp;pages=1-9&amp;pmid=31996437&amp;doi=10.1128/jvi.00127-20&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0050"><label>50.</label><mixed-citation id="bies202000240-cit-0050"><named-content content-type="citation-string">
+
+Cui, J.
+, 
+Li, F.
+, &amp; 
+Shi, Z. L.
+ (2019). Origin and evolution of pathogenic coronaviruses. Nat. Rev. Microbiol., 17, 181‐192. 10.1038/s41579-018-0118-9
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41579-018-0118-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7097006"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30531947"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Microbiol.&amp;title=Origin and evolution of pathogenic coronaviruses&amp;author=J. Cui&amp;author=F. Li&amp;author=Z. L. Shi&amp;volume=17&amp;publication_year=2019&amp;pages=181-192&amp;pmid=30531947&amp;doi=10.1038/s41579-018-0118-9&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0051"><label>51.</label><mixed-citation id="bies202000240-cit-0051"><named-content content-type="citation-string">
+
+Fraguas Bringas, C.
+, &amp; 
+Booth, D.
+ (2020). Identification of a SARS‐like bat coronavirus that shares structural features with the spike glycoprotein receptor‐binding domain of SARS‐CoV‐2. Access Microbiol., 10‐17. 10.1099/acmi.0.000166.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1099/acmi.0.000166"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7717483"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33294769"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Access Microbiol.&amp;title=Identification of a SARS‐like bat coronavirus that shares structural features with the spike glycoprotein receptor‐binding domain of SARS‐CoV‐2&amp;author=C. Fraguas Bringas&amp;author=D. Booth&amp;publication_year=2020&amp;pages=10-17&amp;pmid=33294769&amp;doi=10.1099/acmi.0.000166&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0052"><label>52.</label><mixed-citation id="bies202000240-cit-0052"><named-content content-type="citation-string">
+
+Mallapati, S.
+ (2020). Why does the coronavirus spread so easily between people?
+Nature, 579, 183. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nature.com/articles/d41586-020-00660-x" ext-link-type="uri">https://www.nature.com/articles/d41586-020-00660-x</ext-link>.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/d41586-020-00660-x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32157230"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Why does the coronavirus spread so easily between people?&amp;author=S. Mallapati&amp;volume=579&amp;publication_year=2020&amp;pages=183&amp;pmid=32157230&amp;doi=10.1038/d41586-020-00660-x&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0053"><label>53.</label><mixed-citation id="bies202000240-cit-0053"><named-content content-type="citation-string">
+
+Almazán, F.
+, 
+Sola, I.
+, 
+Zuñiga, S.
+, 
+Marquez‐Jurado, S.
+, 
+Morales, L.
+, 
+Becares, M.
+, &amp; 
+Enjuanes, L.
+ (2014). Coronavirus reverse genetic systems: Infectious clones and replicons. Virus Res., 189, 262‐270. 10.1016/j.virusres.2014.05.026
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.virusres.2014.05.026"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4727449"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24930446"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Virus Res.&amp;title=Coronavirus reverse genetic systems: Infectious clones and replicons&amp;author=F. Almazán&amp;author=I. Sola&amp;author=S. Zuñiga&amp;author=S. Marquez‐Jurado&amp;author=L. Morales&amp;volume=189&amp;publication_year=2014&amp;pages=262-270&amp;pmid=24930446&amp;doi=10.1016/j.virusres.2014.05.026&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0054"><label>54.</label><mixed-citation id="bies202000240-cit-0054"><named-content content-type="citation-string">
+
+Cheng, J.
+, 
+Zhao, Y.
+, 
+Xu, G.
+, 
+Zhang, K.
+, 
+Jia, W.
+, 
+Sun, Y.
+, … 
+Zhang, G.
+ (2019). The S2 subunit of QX‐type infectious bronchitis coronavirus spike protein is an essential determinant of neurotropism. Viruses, 11(10), 972. 10.3390/v11100972
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/v11100972"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6832359"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31652591"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Viruses&amp;title=The S2 subunit of QX‐type infectious bronchitis coronavirus spike protein is an essential determinant of neurotropism&amp;author=J. Cheng&amp;author=Y. Zhao&amp;author=G. Xu&amp;author=K. Zhang&amp;author=W. Jia&amp;volume=11&amp;issue=10&amp;publication_year=2019&amp;pages=972&amp;pmid=31652591&amp;doi=10.3390/v11100972&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0055"><label>55.</label><mixed-citation id="bies202000240-cit-0055"><named-content content-type="citation-string">
+
+Wrapp, D.
+, 
+Wang, N.
+, 
+Corbett, K. S.
+, 
+Goldsmith, J. A.
+, 
+Hsieh, C. L.
+, 
+Abiona, O.
+, … 
+McLellan, J. S.
+ (2020). Cryo‐EM structure of the 2019‐nCoV spike in the prefusion conformation. Science, 367, 1260‐1263. 10.1126/science.abb2507
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/science.abb2507"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7164637"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32075877"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Science&amp;title=Cryo‐EM structure of the 2019‐nCoV spike in the prefusion conformation&amp;author=D. Wrapp&amp;author=N. Wang&amp;author=K. S. Corbett&amp;author=J. A. Goldsmith&amp;author=C. L. Hsieh&amp;volume=367&amp;publication_year=2020&amp;pages=1260-1263&amp;pmid=32075877&amp;doi=10.1126/science.abb2507&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0056"><label>56.</label><mixed-citation id="bies202000240-cit-0056"><named-content content-type="citation-string">
+
+Du, L.
+, 
+Tai, W.
+, 
+Yang, Y.
+, 
+Zhao, G.
+, 
+Zhu, Q.
+, 
+Sun, S.
+, … 
+Li, F.
+ (2016). Introduction of neutralizing immunogenicity index to the rational design of MERS coronavirus subunit vaccines. Nat. Commun., 7, 1‐9. 10.1038/ncomms13473
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms13473"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5121417"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27874853"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Introduction of neutralizing immunogenicity index to the rational design of MERS coronavirus subunit vaccines&amp;author=L. Du&amp;author=W. Tai&amp;author=Y. Yang&amp;author=G. Zhao&amp;author=Q. Zhu&amp;volume=7&amp;publication_year=2016&amp;pages=1-9&amp;pmid=27874853&amp;doi=10.1038/ncomms13473&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0057"><label>57.</label><mixed-citation id="bies202000240-cit-0057"><named-content content-type="citation-string">
+
+Wahl, A.
+, 
+De, C.
+, 
+Abad Fernandez, M.
+, 
+Lenarcic, E. M.
+, 
+Xu, Y.
+, 
+Cockrell, A. S.
+, … 
+Garcia, J. V.
+ (2019). Precision mouse models with expanded tropism for human pathogens. Nat. Biotechnol., 37, 1163‐1173. 10.1038/s41587-019-0225-9
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41587-019-0225-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6776695"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31451733"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Biotechnol.&amp;title=Precision mouse models with expanded tropism for human pathogens&amp;author=A. Wahl&amp;author=C. De&amp;author=M. Abad Fernandez&amp;author=E. M. Lenarcic&amp;author=Y. Xu&amp;volume=37&amp;publication_year=2019&amp;pages=1163-1173&amp;pmid=31451733&amp;doi=10.1038/s41587-019-0225-9&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0058"><label>58.</label><mixed-citation id="bies202000240-cit-0058"><named-content content-type="citation-string">
+
+Hu, D.
+, 
+Zhu, C.
+, 
+Ai, L.
+, 
+He, T.
+, 
+Wang, Y.
+, 
+Ye, F.
+, … 
+Wang, C.
+ (2018). Genomic characterization and infectivity of a novel SARS‐like coronavirus in Chinese bats. Emerg. Microbes Infect., 7, 1‐10. 10.1038/s41426-018-0155-5
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41426-018-0155-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6135831"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30209269"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Emerg. Microbes Infect.&amp;title=Genomic characterization and infectivity of a novel SARS‐like coronavirus in Chinese bats&amp;author=D. Hu&amp;author=C. Zhu&amp;author=L. Ai&amp;author=T. He&amp;author=Y. Wang&amp;volume=7&amp;publication_year=2018&amp;pages=1-10&amp;pmid=30209269&amp;doi=10.1038/s41426-018-0155-5&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0059"><label>59.</label><mixed-citation id="bies202000240-cit-0059"><named-content content-type="citation-string">
+
+Hron, T.
+, 
+Farkašová, H.
+, 
+Gifford, R. J.
+, 
+Benda, P.
+, 
+Hulva, P.
+, 
+Görföl, T.
+, … 
+Elleder, D.
+ (2018). Remnants of an ancient deltaretrovirus in the genomes of horseshoe bats (Rhinolophidae). Viruses, 10(4), 185‐. 10.3390/v10040185
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/v10040185"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5923479"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29642581"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Viruses&amp;title=Remnants of an ancient deltaretrovirus in the genomes of horseshoe bats (Rhinolophidae)&amp;author=T. Hron&amp;author=H. Farkašová&amp;author=R. J. Gifford&amp;author=P. Benda&amp;author=P. Hulva&amp;volume=10&amp;issue=4&amp;publication_year=2018&amp;pages=185&amp;pmid=29642581&amp;doi=10.3390/v10040185&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0060"><label>60.</label><mixed-citation id="bies202000240-cit-0060"><named-content content-type="citation-string">
+
+Shang, J.
+, 
+Ye, G.
+, 
+Shi, K.
+, 
+Wan, Y.
+, 
+Luo, C.
+, 
+Aihara, H.
+, … 
+Li, F.
+ (2020). Structural basis of receptor recognition by SARS‐CoV‐2. Nature, 581, 221‐224. 10.1038/s41586-020-2179-y
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-020-2179-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7328981"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32225175"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Structural basis of receptor recognition by SARS‐CoV‐2&amp;author=J. Shang&amp;author=G. Ye&amp;author=K. Shi&amp;author=Y. Wan&amp;author=C. Luo&amp;volume=581&amp;publication_year=2020&amp;pages=221-224&amp;pmid=32225175&amp;doi=10.1038/s41586-020-2179-y&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0061"><label>61.</label><mixed-citation id="bies202000240-cit-0061"><named-content content-type="citation-string">
+
+Wertheim, J. O.
+ (2010). The re‐emergence of H1N1 influenza virus in 1977: A cautionary tale for estimating divergence times using biologically unrealistic sampling dates. PLoS ONE, 5, 2‐5. 10.1371/journal.pone.0011184
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0011184"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2887442"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20567599"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS ONE&amp;title=The re‐emergence of H1N1 influenza virus in 1977: A cautionary tale for estimating divergence times using biologically unrealistic sampling dates&amp;author=J. O. Wertheim&amp;volume=5&amp;publication_year=2010&amp;pages=2-5&amp;pmid=20567599&amp;doi=10.1371/journal.pone.0011184&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0062"><label>62.</label><mixed-citation id="bies202000240-cit-0062"><named-content content-type="citation-string">
+
+Cyranoski, D.
+ (2019). Chinese institutes investigate pathogen outbreaks in lab workers. Nature, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.nature.com/articles/d41586-019-03863-z" ext-link-type="uri">https://www.nature.com/articles/d41586-019-03863-z</ext-link>
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/d41586-019-03863-z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33323957"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Chinese institutes investigate pathogen outbreaks in lab workers&amp;author=D. Cyranoski&amp;publication_year=2019&amp;pmid=33323957&amp;doi=10.1038/d41586-019-03863-z&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0063"><label>63.</label><mixed-citation id="bies202000240-cit-0063"><named-content content-type="citation-string">
+
+Lim, P. L.
+, 
+Kurup, A.
+, 
+Gopalakrishna, G.
+, 
+Chan, K. P.
+, 
+Wong, C. W.
+, &amp; 
+Leo, Y. S.
+ (2004). Laboratory‐acquired severe acute respiratory syndrome. N. Engl. J. Med., 350, 1740‐1745. 10.1056/NEJMoa032565
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1056/NEJMoa032565"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15103000"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=N. Engl. J. Med.&amp;title=Laboratory‐acquired severe acute respiratory syndrome&amp;author=P. L. Lim&amp;author=A. Kurup&amp;author=G. Gopalakrishna&amp;author=K. P. Chan&amp;author=C. W. Wong&amp;volume=350&amp;publication_year=2004&amp;pages=1740-1745&amp;pmid=15103000&amp;doi=10.1056/NEJMoa032565&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0064"><label>64.</label><mixed-citation id="bies202000240-cit-0064"><named-content content-type="citation-string">
+Cyranoski D. (2017). Inside the Chinese lab poised to study world's most dangerous pathogens. Nature, 542, 399‐401
+10.1038/nature.2017.21487
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nature.2017.21487"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28230144"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Inside the Chinese lab poised to study world's most dangerous pathogens&amp;author=D. Cyranoski&amp;volume=542&amp;publication_year=2017&amp;pages=399-401&amp;pmid=28230144&amp;doi=10.1038/nature.2017.21487&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0065"><label>65.</label><mixed-citation id="bies202000240-cit-0065"><named-content content-type="citation-string">
+
+Totura, A.
+, 
+Livingston, V.
+, 
+Frick, O.
+, 
+Dyer, D.
+, 
+Nichols, D.
+, &amp; 
+Nalca, A.
+ (2020). Small particle aerosol exposure of African Green Monkeys to MERS‐CoV as a model for highly pathogenic coronavirus infection. Emerg. Infect. Dis., 26. 10.3201/eid2612.201664.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3201/eid2612.201664"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7706928"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32744989"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Emerg. Infect. Dis.&amp;title=Small particle aerosol exposure of African Green Monkeys to MERS‐CoV as a model for highly pathogenic coronavirus infection&amp;author=A. Totura&amp;author=V. Livingston&amp;author=O. Frick&amp;author=D. Dyer&amp;author=D. Nichols&amp;volume=26&amp;publication_year=2020&amp;pmid=32744989&amp;doi=10.3201/eid2612.201664&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0066"><label>66.</label><mixed-citation id="bies202000240-cit-0066"><named-content content-type="citation-string">
+
+Calisher, C.
+, 
+Carroll, D.
+, 
+Colwell, R.
+, 
+Corley, R. B.
+, 
+Daszak, P.
+, 
+Drosten, C.
+, … 
+Turner, M.
+ (2019). Statement in support of the scientists, public health professionals, and medical professionals of China combatting COVID‐19. The Lancet, 395, E42‐E43. 10.1016/S0140-6736(20)30418-9
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0140-6736(20)30418-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7159294"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32087122"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=The Lancet&amp;title=Statement in support of the scientists, public health professionals, and medical professionals of China combatting COVID‐19&amp;author=C. Calisher&amp;author=D. Carroll&amp;author=R. Colwell&amp;author=R. B. Corley&amp;author=P. Daszak&amp;volume=395&amp;publication_year=2019&amp;pages=E42-E43&amp;pmid=32087122&amp;doi=10.1016/S0140-6736(20)30418-9&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0067"><label>67.</label><mixed-citation id="bies202000240-cit-0067"><named-content content-type="citation-string">
+
+Cyranoski, D.
+ (2020). The biggest mystery: What it will take to trace the coronavirus source. Nature, 10.1038/d41586-020-01541-z.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/d41586-020-01541-z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32504020"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;author=D. Cyranoski&amp;publication_year=2020&amp;pmid=32504020&amp;doi=10.1038/d41586-020-01541-z&amp;"/></mixed-citation></ref><ref id="bies202000240-bib-0068"><label>68.</label><mixed-citation id="bies202000240-cit-0068"><named-content content-type="citation-string">
+
+Thao, T. T. N.
+, 
+Labroussaa, F.
+, 
+Ebert, N.
+, 
+V'kovski, P.
+, 
+Stalder, H.
+, 
+Portmann, J.
+, … 
+Thiel, V.
+ (2020). Rapid reconstruction of SARS‐CoV‐2 using a synthetic genomics platform. Nature, 582, 561‐565. 10.1038/s41586-020-2294-9
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-020-2294-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32365353"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Rapid reconstruction of SARS‐CoV‐2 using a synthetic genomics platform&amp;author=T. T. N. Thao&amp;author=F. Labroussaa&amp;author=N. Ebert&amp;author=P. V'kovski&amp;author=H. Stalder&amp;volume=582&amp;publication_year=2020&amp;pages=561-565&amp;pmid=32365353&amp;doi=10.1038/s41586-020-2294-9&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adda93_" xml:lang="en" sec-type="data-availability-statement" disp-level="2"><title>Data Availability Statement</title><p>Data sharing not applicable to this article as no datasets were generated or analysed during the current study.</p></sec></sec></body></article>

@@ -24,7 +24,13 @@ Every proposition in this collection must carry, as structure, not prose color:
 1. **An attributed asserter** — who holds this position (a named individual, institution, or paper — e.g. "the WHO-China joint study", "Alina Chan", "the Rootclaim debate position"), kept separate from any judgment about whether the position is correct. Party/position attribution is what lets the map stay neutral: "asserted by [proponent of zoonotic origin]" and "asserted by [proponent of lab origin]" sit side by side without either being the note's own voice.
 2. **A source-span citation** — a pointer at the exact passage the proposition rests on, not just a link to the source file as a whole, so a reader (or a review pass) can verify the cited passage still says what the proposition claims it says.
 
-On citation granularity: this contract requires *some* citation for every attributed proposition, but the mechanism for it is genuinely open. The queued first experiment for this repo runs on the black-hole case first (see the repo's `AGENTS.md`, Kickoff briefing) — whether plain notes with file-level links suffice, or whether a source-span locator type is needed. This case should adopt whatever that experiment concludes once it has run; until then, use file-level links to a source in `../sources/` as the provisional citation mechanism, and be as specific as prose allows about which passage is meant (quote it inline if useful).
+On citation granularity — **adopt the convention proven on the black-hole and egg cases** (see `kb/notes/citation-granularity-is-capped-by-capture-fidelity.md`). Every attributed proposition carries three parts:
+
+1. **File-level link** to the snapshot in `../sources/`, plus
+2. **A prose locator** — the section/heading (or the source's own section number, figure, or paragraph) the proposition rests on, plus
+3. **A grounding-layer marker** — *verbatim* (quote it, only when the snapshot carries it verbatim); *paraphrase layer* (grounded in the snapshot's own-words summary — say so, no quotation marks; the authoritative text is the sibling artifact); or *second-hand* (the captured text is itself another party's restatement — name the intermediary).
+
+This case makes the second-hand and correlated-evidence problems especially acute: an intelligence assessment characterizing classified evidence, a journalist relaying a scientist's private message, or three "independent" analyses reusing the same Huanan-market metagenomic dataset are each a fidelity or independence hazard the citation must expose rather than hide. Capture load-bearing passages into a snapshot's verbatim layer at ingest time; citation granularity downstream is capped by capture fidelity, not link syntax.
 
 ## Maintenance semantics
 
