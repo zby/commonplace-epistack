@@ -1,0 +1,15 @@
+.venv/
+.uv-cache/
+
+# Commonplace generated scaffold / local runtime projection
+.envrc
+AGENTS.md.template
+.agents/skills/
+.claude/skills/
+kb/commonplace/
+kb/types/
+kb/sources/types/
+kb/reports/types/
+
+# Regenerable Commonplace reports
+kb/reports/connect/
