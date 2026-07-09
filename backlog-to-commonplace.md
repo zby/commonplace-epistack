@@ -68,13 +68,13 @@ Nothing here is committed as an action item for the framework repo to execute au
 
 **Classification:** type gap
 
-**Case:** lhc
+**Case:** lhc, eggs (cross-case)
 
-**What we built locally:** Capturing *Sancho v. DOE* (district-court order, Ninth Circuit memorandum) and contemporaneous press coverage forced nearest-fit classifications (`conceptual-essay`, `conversation-thread`) in the shipped `ingest-report` schema's `source_type` enum; each ingest report flags the mismatch in its Classification section.
+**What we built locally:** Capturing *Sancho v. DOE* (district-court order, Ninth Circuit memorandum) and contemporaneous press coverage forced nearest-fit classifications (`conceptual-essay`, `conversation-thread`) in the shipped `ingest-report` schema's `source_type` enum; each ingest report flags the mismatch in its Classification section. **Eggs recurrence (confirming):** every eggs source hit the same wall — guideline documents (DGAC report, final Dietary Guidelines policy) and the AHA science advisory fell back to `official-statement`, and the meta-analyses/systematic reviews (Rong, Drouin-Chartier, Barnard) fell back to `scientific-paper` with a flagged note that no `meta-analysis`/`systematic-review` value exists.
 
-**What it proved:** Legal and journalistic sources are core material for public-controversy casework (all three planned cases have them), and the enum cannot express them. The nearest-fit workaround validates but degrades retrieval — a search for court material has nothing to key on except tags.
+**What it proved:** Legal, journalistic, guideline, and evidence-synthesis sources are core material for public-controversy casework — confirmed now across two differently-shaped cases (a legal/physics case and a nutrition-literature case), not a one-case quirk. The nearest-fit workaround validates but degrades retrieval — a search for court opinions, guideline reports, or meta-analyses has nothing to key on except tags.
 
-**Ask:** Extend the shipped `source_type` enum (or make it open with a guarded default list) to cover at least: court-opinion / legal-filing, news-article, official-statement. Recurred across every source in the legal/press cluster; will recur in the covid case.
+**Ask:** Extend the shipped `source_type` enum (or make it open with a guarded default list) to cover at least: court-opinion / legal-filing, news-article, official-statement / guideline-report, and meta-analysis / systematic-review. The recurrence across two cases strengthens the "make it open with a guarded default list" option over enumerating fixed values — each new controversy brings a source genre the enum didn't anticipate. Will recur again in the covid case.
 
 ## 2026-07-09 — PDF-as-artifact + extraction-layer markdown is the workable capture shape for long documents
 
@@ -87,3 +87,27 @@ Nothing here is committed as an action item for the framework repo to execute au
 **What it proved:** Captures validated clean, casebook notes could cite precisely (via the layer-marked convention above), and unread regions (G&M §§3–8) stayed visible as declared debt rather than silent gaps.
 
 **Ask:** The `snapshot` type currently has no structured way to declare "authoritative sibling artifact + this file is extraction-layer"; agents improvised in `capture_note` prose. Consider a field for it, and framework-level guidance that snapshot fidelity has layers — this couples directly to the layer-aware locator ask above.
+
+## 2026-07-09 — Ingest should explicitly consume connect reports into controlled source notes
+
+**Classification:** instruction gap
+
+**Case:** lhc
+
+**What we built locally:** The LHC source ingests use `Connections Found` sections as durable source-analysis prose: they explain how a source relates to the casebook and link to other durable source or note artifacts. This surfaced while comparing the intended ephemeral role of `cp-skill-connect` reports (`kb/reports/connect/...`) with the durable role of `.ingest.md` files next to source snapshots.
+
+**What it proved:** It is correct for ingest reports to contain links, because an ingest is about the source's relation to the KB and links are relation-bearing prose. The failure mode is narrower: connect reports are ephemeral discovery surfaces, so ingest must selectively distill their useful findings into controlled source-note prose rather than copying raw candidate lists or preserving broad "when notes exist, connect this to..." inventories. Early LHC ingests were useful during bootstrapping, but their prospective connection language can go stale once casebook notes exist.
+
+**Ask:** Clarify `cp-skill-ingest` (and, if needed, `kb/sources/types/ingest-report.md`) so it says: run connect as ephemeral discovery; treat the ingest report as the controlled consumption surface; include links when they express durable source-role judgments; do not cite or name the generated connect report; do not copy candidate lists wholesale; drop weak/speculative/duplicate edges; and write `Connections Found` as compact prose naming the source's role in the current KB (anchor, technical basis, counterpoint, legal disposition, public statement, limitation, etc.).
+
+## 2026-07-09 — Casebook contracts transferred to a second, differently-shaped case without amendment
+
+**Classification:** methodology note
+
+**Case:** eggs (transfer test of lhc-proven contracts)
+
+**What we built locally:** Nothing new — the eggs case was opened by applying the LHC-proven artifacts verbatim: the three-part citation convention, the `capture-long-documents` instruction, and the dialectical `notes/COLLECTION.md` contract shape. 8 sources captured, 4 casebook notes written (root + guideline-reversal + epidemiology-dispute + diabetic-subgroup), all validate clean.
+
+**What it proved:** The contracts held on a controversy with a genuinely different shape — dueling evidence syntheses and a self-revising guideline body, not a single safety-argument dependency chain. Two demands the eggs case placed that LHC did not, both absorbed by the existing contract: (1) **symmetric funding/advocacy disclosure** — the industry-funding critique (Barnard) is itself authored by plant-based advocates (PCRM), so mandatory-evidentiality had to attribute the critique *and* the critic's own interest side by side; the contract required no change to do this. (2) A **source-to-source rebuttal edge** (Drouin-Chartier's discussion explicitly rebutting Zhong by name) — structurally identical to G&M-rebutting-Plaga in LHC, handled the same way (attribute the rebuttal to its holder; do not adopt it as the map's voice). Still no typed link vocabulary needed after two cases — plain prose links plus footer labels sufficed; the `notes/COLLECTION.md` link-grammar section can stay provisional. One provenance limit worth noting: paywalls (JAMA, AHA-in-Circulation) pushed capture to abstract-only for the AHA advisory, leaving its egg-count guidance grounded only second-hand — the layer-marked citation convention surfaced this as declared debt rather than hiding it.
+
+**Ask:** Nothing to promote as machinery. The signal for the framework side is positive evidence: the "report + mandatory evidentiality" collection contract and the citation convention are not LHC-specific — they survived a second case in a different domain unchanged, which is the adoption criterion the fourth-register proposal named. The link-grammar vocabulary remains unbuilt because two worked cases still haven't needed it — evidence for grow-from-need over presupposing an ontology.
