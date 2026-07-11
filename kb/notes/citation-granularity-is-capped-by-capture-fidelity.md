@@ -3,7 +3,6 @@ description: Provenance experiment result — passage-level citation needs no lo
 type: kb/types/note.md
 traits: [title-as-claim]
 tags: [kb-methodology, provenance, casebook]
-status: seedling
 ---
 
 # Citation granularity is capped by capture fidelity, not by link syntax

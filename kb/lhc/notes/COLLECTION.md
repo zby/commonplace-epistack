@@ -1,10 +1,10 @@
 # Writing conventions for kb/lhc/notes/ (dialectical/evidential contract)
 
-## Register and neutrality goal
+## Text contract and neutrality goal
 
 This collection is the casebook for the LHC/black-hole-creation-fears case: public fears that the Large Hadron Collider's high-energy collisions could produce a stable micro black hole (or other catastrophic remnant) that would grow and consume the Earth, set against the physics safety-review response (LSAG and related assessments) to those fears.
 
-This is neither `kb/notes/`'s theoretical register nor `kb/reference/`'s descriptive register: those are first-person-committed collections whose quality bar is "is this claim true?" This collection's quality bar is **does this note faithfully represent the state of contestation, with every position sourced and attributed?** It is not "is this claim true?" and not "do I still believe this?" — it is a stance-neutral map of a live public disagreement, deliberately refusing to average the disagreement away or resolve it inside this collection.
+This collection uses Commonplace's dialectical/evidential text-contract profile. It is neither `kb/notes/`'s theoretical profile nor `kb/reference/`'s descriptive profile: those are first-person-committed collections whose quality bar is "is this claim true?" This collection's quality bar is **does this note faithfully represent the state of contestation, with every position sourced and attributed?** It is not "is this claim true?" and not "do I still believe this?" — it is a stance-neutral map of a live public disagreement, deliberately refusing to average the disagreement away or resolve it inside this collection.
 
 In discourse terms this is *report* mode with **mandatory evidentiality**: every proposition here is an assertion about an assertion (who said what, on what basis), not a first-person argument. If a note starts asserting on its own authority — even implicitly, by omitting who holds a position — it has drifted out of this collection's contract.
 
@@ -34,6 +34,16 @@ On citation granularity — **experiment result (2026-07-09, first five worked n
    - *second-hand*: when the captured text is itself another party's restatement (a court's restatement of a complaint, a press quotation of a court order), name the intermediary.
 
 The load-bearing discovery: citation granularity is capped by capture fidelity, not by link syntax — see the global methodology note on this. A structured source-span locator type remains unadopted; revisit if review tooling ever needs machine-checkable spans (e.g. a staleness gate that re-verifies quotes against snapshots).
+
+## Review
+
+For collection-conformance review, treat the following as the operative test. Structural checks owned by the note type or deterministic validator are out of scope.
+
+- The title is topical or explicitly names a position holder; it does not state a verdict in the collection's own voice.
+- Every substantive proposition names the person, institution, document, or party asserting it. Synthesis and dependency sections receive the same scrutiny as position summaries: uncited reassurance, dismissal, or balancing language is an own-voice claim, not neutral connective prose.
+- Every evidential citation points to a file under this case's `sources/` and carries a prose locator plus an accurate grounding-layer marker (`verbatim`, `paraphrase layer`, or `second-hand`). A casebook note, root note, or workshop artifact may orient navigation but may not enter the evidence chain as a source.
+- Competing positions are represented with comparable interpretive care. Do not demand equal word counts, but flag loaded evaluative vocabulary, asymmetric grouping or heading depth, an objection paraphrased more weakly than its source, or a favored position presented as the unmarked frame.
+- The note preserves uncertainty and provenance boundaries. It does not silently upgrade a paraphrase to a quotation, a second-hand report to a primary assertion, or an attributed confidence judgment to the collection's own confidence.
 
 ## Maintenance semantics
 

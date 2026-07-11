@@ -2,7 +2,6 @@
 description: Root position map for the black-hole branch of the LHC safety controversy — who asserts what about dangerous stable micro black holes, on what basis, and where each contestation attaches
 type: kb/types/note.md
 tags: [lhc-case, position-map, case-root]
-status: seedling
 ---
 
 # Whether the LHC could produce a dangerous stable micro black hole

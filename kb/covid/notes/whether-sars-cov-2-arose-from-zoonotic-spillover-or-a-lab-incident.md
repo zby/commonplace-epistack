@@ -2,7 +2,6 @@
 description: Root position map for the COVID-19 origins case — the zoonotic-spillover vs lab-associated-incident hypotheses, who asserts what on what basis, and where the contestation and the missing data sit
 type: kb/types/note.md
 tags: [covid-case, position-map, case-root]
-status: seedling
 ---
 
 # Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident

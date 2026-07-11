@@ -1,10 +1,10 @@
 # Writing conventions for kb/covid/notes/ (dialectical/evidential contract)
 
-## Register and neutrality goal
+## Text contract and neutrality goal
 
 This collection is the casebook for the COVID-19 origins case: the contested question of whether SARS-CoV-2 originated from a zoonotic spillover (e.g. at the Huanan market) or a laboratory-associated incident (e.g. connected to the Wuhan Institute of Virology), and the dueling lines of genomic, epidemiological, and circumstantial evidence each side marshals.
 
-This is neither `kb/notes/`'s theoretical register nor `kb/reference/`'s descriptive register: those are first-person-committed collections whose quality bar is "is this claim true?" This collection's quality bar is **does this note faithfully represent the state of contestation, with every position sourced and attributed?** It is not "is this claim true?" and not "do I still believe this?" — it is a stance-neutral map of a live public disagreement, deliberately refusing to average the disagreement away or resolve it inside this collection. Few controversies punish averaging as visibly as this one: the same body of evidence has produced confident, opposite public verdicts (e.g. competing structured analyses from Rootclaim-style adversarial collaborations and independent virologists), and the value of a casebook here is keeping that disagreement structurally visible rather than laundered into one confident answer.
+This collection uses Commonplace's dialectical/evidential text-contract profile. It is neither `kb/notes/`'s theoretical profile nor `kb/reference/`'s descriptive profile: those are first-person-committed collections whose quality bar is "is this claim true?" This collection's quality bar is **does this note faithfully represent the state of contestation, with every position sourced and attributed?** It is not "is this claim true?" and not "do I still believe this?" — it is a stance-neutral map of a live public disagreement, deliberately refusing to average the disagreement away or resolve it inside this collection. Few controversies punish averaging as visibly as this one: the same body of evidence has produced confident, opposite public verdicts (e.g. competing structured analyses from Rootclaim-style adversarial collaborations and independent virologists), and the value of a casebook here is keeping that disagreement structurally visible rather than laundered into one confident answer.
 
 In discourse terms this is *report* mode with **mandatory evidentiality**: every proposition here is an assertion about an assertion (who said what, on what basis), not a first-person argument. If a note starts asserting on its own authority — even implicitly, by omitting who holds a position — it has drifted out of this collection's contract.
 
@@ -31,6 +31,16 @@ On citation granularity — **adopt the convention proven on the black-hole and 
 3. **A grounding-layer marker** — *verbatim* (quote it, only when the snapshot carries it verbatim); *paraphrase layer* (grounded in the snapshot's own-words summary — say so, no quotation marks; the authoritative text is the sibling artifact); or *second-hand* (the captured text is itself another party's restatement — name the intermediary).
 
 This case makes the second-hand and correlated-evidence problems especially acute: an intelligence assessment characterizing classified evidence, a journalist relaying a scientist's private message, or three "independent" analyses reusing the same Huanan-market metagenomic dataset are each a fidelity or independence hazard the citation must expose rather than hide. Capture load-bearing passages into a snapshot's verbatim layer at ingest time; citation granularity downstream is capped by capture fidelity, not link syntax.
+
+## Review
+
+For collection-conformance review, treat the following as the operative test. Structural checks owned by the note type or deterministic validator are out of scope.
+
+- The title is topical or explicitly names a position holder; it does not state a verdict in the collection's own voice.
+- Every substantive proposition names the person, institution, document, or party asserting it. Synthesis and dependency sections receive the same scrutiny as position summaries: uncited reassurance, dismissal, or balancing language is an own-voice claim, not neutral connective prose.
+- Every evidential citation points to a file under this case's `sources/` and carries a prose locator plus an accurate grounding-layer marker (`verbatim`, `paraphrase layer`, or `second-hand`). A casebook note, root note, or workshop artifact may orient navigation but may not enter the evidence chain as a source.
+- Competing positions are represented with comparable interpretive care. Do not demand equal word counts, but flag loaded evaluative vocabulary, asymmetric grouping or heading depth, an objection paraphrased more weakly than its source, or a favored position presented as the unmarked frame.
+- The note preserves uncertainty, evidence-independence, and provenance boundaries. It does not silently upgrade a paraphrase to a quotation, a second-hand report to a primary assertion, correlated analyses to independent evidence, or an attributed confidence judgment to the collection's own confidence.
 
 ## Maintenance semantics
 

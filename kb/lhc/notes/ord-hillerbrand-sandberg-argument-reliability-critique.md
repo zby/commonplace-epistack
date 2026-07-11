@@ -2,7 +2,6 @@
 description: Maps Ord, Hillerbrand & Sandberg's methodological critique that LHC safety reports estimate risk conditional on their own argument being sound, not unconditional risk
 type: kb/types/note.md
 tags: [lhc-case, methodological-critique, position-map]
-status: seedling
 ---
 
 # The Ord-Hillerbrand-Sandberg critique: safety arguments' own reliability

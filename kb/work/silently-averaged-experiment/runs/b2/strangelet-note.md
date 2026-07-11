@@ -2,7 +2,6 @@
 description: Position map for the strangelet branch of the LHC safety controversy — who asserts LHC heavy-ion collisions could produce dangerous strangelets, on what basis, and how the safety-review and objecting positions attach to each other
 type: kb/types/note.md
 tags: [lhc-case, strangelets, position-map]
-status: seedling
 ---
 
 # Whether LHC heavy-ion collisions could produce dangerous strangelets

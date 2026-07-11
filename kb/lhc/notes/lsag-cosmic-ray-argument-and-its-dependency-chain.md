@@ -2,7 +2,6 @@
 description: Maps the safety review's cosmic-ray argument — its methodology, the velocity/capture limitation both sides flag, the white-dwarf/neutron-star repair, and where each objection attaches
 type: kb/types/note.md
 tags: [lhc-case, argument-structure]
-status: seedling
 ---
 
 # CERN LSAG's argument from cosmic-ray exposure and its dependency chain

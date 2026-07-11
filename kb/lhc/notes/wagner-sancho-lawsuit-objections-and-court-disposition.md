@@ -2,7 +2,6 @@
 description: Maps the 2008 Wagner/Sancho federal lawsuit — its three destruction theories, its cosmic-ray counterargument, the defendants' safety position, and the courts' purely jurisdictional disposition
 type: kb/types/note.md
 tags: [lhc-case, legal-challenge, position-map]
-status: seedling
 ---
 
 # The 2008 Wagner/Sancho lawsuit's objections and their disposition in court

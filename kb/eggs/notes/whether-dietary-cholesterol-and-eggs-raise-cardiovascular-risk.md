@@ -2,7 +2,6 @@
 description: Root position map for the egg/dietary-cholesterol case — who asserts what about the dietary-cholesterol/egg-to-cardiovascular-risk relationship, on what basis, and where each contestation attaches
 type: kb/types/note.md
 tags: [eggs-case, position-map, case-root]
-status: seedling
 ---
 
 # Whether dietary cholesterol and egg consumption raise cardiovascular risk

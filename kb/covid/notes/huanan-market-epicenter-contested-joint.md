@@ -2,7 +2,6 @@
 description: The Huanan-market epidemiological/spatial argument for a market-centered pandemic origin, its own hedges, and the WHO-China report's non-conclusion — a contested joint in the zoonotic case
 type: kb/types/note.md
 tags: [covid-case, huanan-market, market-epicenter, correlated-evidence]
-status: seedling
 ---
 
 # Whether the Huanan market was the pandemic's epicenter or an amplifier

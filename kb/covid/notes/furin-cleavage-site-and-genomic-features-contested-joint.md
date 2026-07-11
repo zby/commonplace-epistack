@@ -2,7 +2,6 @@
 description: The RBD and furin cleavage site, read by Andersen et al. as consistent with natural selection and by Segreto & Deigin as equally consistent with lab manipulation — the sharpest contested genomic joint
 type: kb/types/note.md
 tags: [covid-case, position-map, genomics]
-status: seedling
 ---
 
 # Whether the furin cleavage site and RBD are evidence of laboratory manipulation

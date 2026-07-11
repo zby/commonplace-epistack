@@ -2,7 +2,6 @@
 description: Maps four institutional COVID-19 origins assessments (WHO-China 2021, the Bloom et al. critique, US ODNI 2021/2023, WHO SAGO 2022) that disagree and are each internally hedged or split
 type: kb/types/note.md
 tags: [covid-case, position-map, official-assessments]
-status: seedling
 ---
 
 # How the official assessments of COVID-19 origins diverge

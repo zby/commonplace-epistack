@@ -2,7 +2,6 @@
 description: Maps Zhong 2019's positive dietary-cholesterol/egg-CVD dose-response finding versus the null results in the Rong 2013 and Drouin-Chartier 2020 BMJ meta-analyses, including the direct rebuttal
 type: kb/types/note.md
 tags: [eggs-case, position-map, epidemiology]
-status: seedling
 ---
 
 # The Zhong-2019 positive finding versus the null-association meta-analyses

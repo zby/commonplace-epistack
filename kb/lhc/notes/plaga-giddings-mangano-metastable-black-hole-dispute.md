@@ -2,7 +2,6 @@
 description: Maps the 2008-2009 Plaga/Giddings-Mangano exchange over a third, microcanonical black-hole scenario Plaga argues evades G&M's astrophysical safety exclusion, and G&M's rebuttal
 type: kb/types/note.md
 tags: [lhc-case, physics-dispute, position-map]
-status: seedling
 ---
 
 # The Plaga/Giddings-Mangano dispute over metastable black-hole risk

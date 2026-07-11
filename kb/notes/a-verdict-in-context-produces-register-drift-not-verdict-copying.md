@@ -3,7 +3,6 @@ description: Silently-averaged experiment result — a bottom-line verdict in co
 type: kb/types/note.md
 traits: [title-as-claim, has-external-sources]
 tags: [kb-methodology, casebook, context-engineering]
-status: seedling
 ---
 
 # A verdict in context produces register drift, not verdict copying; detecting it confers no immunity

@@ -2,7 +2,6 @@
 description: Maps the diabetic subgroup in the egg/cholesterol case — the one place where the null-overall meta-analyses report an elevated CVD signal, of differing and contested strength
 type: kb/types/note.md
 tags: [eggs-case, subgroup, contested-joint]
-status: seedling
 ---
 
 # The diabetic subgroup as a contested joint in the egg/cholesterol evidence

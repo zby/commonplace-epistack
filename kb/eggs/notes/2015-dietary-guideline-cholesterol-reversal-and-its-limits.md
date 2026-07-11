@@ -2,7 +2,6 @@
 description: How far the 2015 DGAC, the final 2015-2020 Dietary Guidelines, and the AHA 2019 advisory each went in dropping the 300 mg/day cholesterol cap — three distinct positions, not one reversal
 type: kb/types/note.md
 tags: [eggs-case, position-map, guidelines]
-status: seedling
 ---
 
 # The 2015 dropping of the dietary-cholesterol limit and how far each body went
