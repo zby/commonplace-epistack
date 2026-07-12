@@ -11,7 +11,7 @@ Turn the useful parts of the July 2026 Commonplace upgrade into tested casebook 
 | Track | Focus | Primary output | Can finish independently? |
 |---|---|---|---|
 | [A — neutrality instrument and factorial preparation](./track-a-neutrality-instrument.md) | Control-plane accuracy, backlog reconciliation, collection-conformance calibration, frozen 2×2 protocol | A calibrated secondary assay and launch-ready factorial package | Yes |
-| [B — source metadata and ingest compatibility](./track-b-source-metadata.md) | Ingest-report reclassification and compatibility with current ingest guidance | Corrected source genres and a bounded ingest-compatibility report | Yes |
+| [B — source metadata and ingest compatibility](./track-b-source-metadata.md) | The attribution layer: genre, a piloted standing block, and durable source-role judgments | Corrected source genres, standing legible without being asserted, a bounded ingest-compatibility report, and two upstream findings | Yes |
 
 The tracks share the current casebook corpus but have disjoint write surfaces. Track A owns `AGENTS.md`, `backlog-to-commonplace.md`, the case `notes/COLLECTION.md` files, review outputs, and the new factorial materials. Track B owns case `.ingest.md` metadata and its compatibility report. Changes to source snapshots or live casebook note bodies are outside both tracks unless a new finding makes them necessary and the workshop records the scope change.
 
@@ -30,7 +30,7 @@ The tracks share the current casebook corpus but have disjoint write surfaces. T
 The tracks run concurrently and converge only at workshop closure:
 
 1. Track A must show that collection-conformance is usable as a secondary assay and freeze the primary rubric.
-2. Track B must reconcile supported source genres, identify still-missing genres without inventing local enum values, and verify that the upgraded ingest guidance does not leave stale prospective-connection prose unnoticed.
+2. Track B must reconcile supported source genres, characterize the still-missing genres that are load-bearing for a dispute without forking the enum locally, pilot a descriptive standing block so that source weight is legible to a reader without being asserted by the KB, and verify that no stale prospective-connection prose is left standing in place of a durable source-role judgment.
 3. Track A may reach its launch-ready gate without waiting for Track B because ingest reports are not writer inputs in the factorial. Launching model runs remains a separate decision, not automatic workshop execution.
 4. Close the workshop only after both track reports are stable and any remaining upstream gaps are recorded.
 
