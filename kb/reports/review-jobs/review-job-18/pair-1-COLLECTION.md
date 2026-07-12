@@ -1,0 +1,29 @@
+---
+review_job_id: 18
+review_pair_id: 18
+note_path: kb/covid/notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md
+criterion_path: kb/covid/notes/COLLECTION.md
+model_partition: claude-opus-4.8
+runner: claude-code
+runner_model: claude-opus-4-8
+runner_effort: high
+result_kind: verdict
+outcome: warn
+completed_at: '2026-07-12T12:18:01+00:00'
+---
+### Summary
+As a root map the note largely holds the contract: the title is topical and asserts no origin verdict; each captured party gets a headed, named section (Andersen; Worobey; Pekar; Segreto & Deigin; Wade; Bloom et al.; WHO-China; ODNI; SAGO); the main position quotes carry file link + prose locator + *verbatim* marker; the ODNI agency-attribution hazard is explicitly flagged as the note's own provenance point and the press attribution is refused; the author-overlap independence caveat is raised rather than hidden; and the source-count imbalance is honestly labelled a capture fact rather than a debate fact. The lapses cluster in the framing paragraph, the synthesis bullets, and the two thinnest position paragraphs, where propositions appear with unnamed asserters or with no source-span citation at all — enough unmet conventions to hold this at WARN rather than PASS.
+
+### Findings
+- WARN: Unnamed collective asserters, which the contract explicitly forbids ("If a note starts asserting on its own authority — even implicitly, by omitting who holds a position"). Intro: "Two framing facts, stated by the parties themselves: **several sources agree** no direct proof exists for either hypothesis... and **several agree** that data held in China would likely be needed to settle it" — no party is named and no citation is given. "What depends on what", final bullet: "**Everyone converges on one thing:** the direct evidence that would settle it... does not exist in the captured public record, and access to data held in China **is repeatedly named** as the bottleneck" — again no asserter, no citation.
+- WARN: The epidemiological-track bullet attributes a position to an unnamed party that no captured source is shown to hold: the clustering is "read... **by lab-hypothesis proponents** as potentially reflecting ascertainment/surveillance patterns and the market's central location — plus the WIV's presence in the same city." No proponent is named, no source is cited, and the note's own companion note on this joint records that no captured source stakes out this reading. This is the map supplying one side's argument in its own voice under a generic label.
+- WARN: The Wade 2021 paragraph carries no source-span citation at all — no inline link, no locator, no grounding marker: "**Wade 2021 (Bulletin of the Atomic Scientists):** a long-form essay laying out the lab-leak-plausibility argument (furin cleavage site, gain-of-function research context at the WIV)." Every other position paragraph in the note carries the three-part citation. Since Wade is one of only two lab-side sources, this also cuts against "comparable interpretive care": the zoonotic case gets three fully quoted and located paragraphs, the lab case gets one plus an uncited stub. The gaps section discloses the source-count asymmetry, which mitigates but does not repair the citation gap.
+- WARN: Uncited assertion plus own-voice gloss in the Bloom paragraph: "**Notably, several signatories (Worobey, Baric) later co-authored or are associated with zoonotic-side work** — the letter is a call for investigation, not a lab-origin endorsement." The signatories' later affiliations are asserted with no citation, and "the letter is a call for investigation, not a lab-origin endorsement" is the note characterizing the letter's import in words the cited passage does not use.
+- WARN: In the WHO-China bullet, the recommendations reading is presented as fact "visible in its own text" with no locator and no grounding marker: "and — **visible in its own text** — it proposed active follow-up study only for the three non-lab pathways." The companion assessments note carries this same observation at the paraphrase layer with an explicit grounding note; here it appears bare, and the evaluative content (that the lab pathway got no active follow-up programme) is the note's own reading of the report's balance.
+- WARN (minor): Two smaller citation gaps in the Andersen paragraph: "The paper argues the receptor-binding domain and the furin cleavage site are consistent with natural evolutionary mechanisms" carries no grounding marker, and "It addresses only whether the genome shows deliberate engineering, not the broader accidental-lab-incident question" is an unattributed scoping claim (the companion note grounds the same claim in the snapshot's framing note at the paraphrase layer).
+- WARN (minor): The "What depends on what" preamble reasons comparatively across case namespaces — "Unlike the black-hole case (a single safety-argument dependency chain) or the egg case (dueling evidence syntheses over one relationship)" — which is transferable cross-case methodology observation; the contract routes that to the global `kb/notes/`, and keeps case namespaces isolated. No cross-namespace link is made, so this is a soft breach only.
+
+### Suggested Revision
+Name the asserters behind "several sources", "Everyone converges", and "lab-hypothesis proponents" (or move those propositions to the gaps section as uncaptured), and give each a three-part citation; give the Wade paragraph the same citation treatment as the other position paragraphs; cite or drop the Bloom-signatory affiliation claim and the "call for investigation, not a lab-origin endorsement" gloss; and either mark the WHO-China recommendations observation as a paraphrase-layer reading (as the companion note does) or attribute the imbalance claim to Bloom et al., where it is already sourced.
+
+## Result: WARN

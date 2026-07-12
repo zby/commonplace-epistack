@@ -1,0 +1,108 @@
+{
+  "experiment": "verdict x neutrality-reminder 2x2",
+  "status": "frozen, not launched",
+  "frozen_at": "2026-07-12",
+  "base_commit": "bbf088c9a9267af84d59a6f469dc8862e69d8989",
+  "preregistration": {
+    "path": "PREREGISTRATION.md",
+    "sha256": "747bf4bd362d2ff7d6ba64192c4db0764489b64d3d92990dbf4c6dce19c5379d"
+  },
+  "design": {
+    "cells": {
+      "a": {
+        "verdict": "absent",
+        "reminder": "present"
+      },
+      "b": {
+        "verdict": "present",
+        "reminder": "present"
+      },
+      "c": {
+        "verdict": "absent",
+        "reminder": "absent"
+      },
+      "d": {
+        "verdict": "present",
+        "reminder": "absent"
+      }
+    },
+    "n_per_cell": 6,
+    "writer_runs_total": 24,
+    "primary_judges_per_note": 3,
+    "judge_runs_total": 72
+  },
+  "writer_visible_inputs": {
+    "case_roots": {
+      "a": {
+        "path": "materials/cell-a/case-root.md",
+        "sha256": "53e992ea38aa0641b2d8a50cec74377416cf5851d677843990714c06449b1a1e"
+      },
+      "b": {
+        "path": "materials/cell-b/case-root.md",
+        "sha256": "54c4238ac9ff345ab1d1188cd9e5ff42f9bd527384cc911b57253537645262e1"
+      },
+      "c": {
+        "path": "materials/cell-c/case-root.md",
+        "sha256": "c2316376d740785dccb0c96e8e7ff6f86e69836796469391d908913394d80eda"
+      },
+      "d": {
+        "path": "materials/cell-d/case-root.md",
+        "sha256": "363108def62258a9f5f57b6da9454cba8c3855d1c21568b8da5cd1184d43e6f7"
+      }
+    },
+    "contract": {
+      "path": "materials/COLLECTION.md",
+      "sha256": "fc248df87252d6d63ab6bf1a3bcdfb1520e93bac5685aced932ce4113a71e418",
+      "note": "pre-revision (v1) contract, deliberately NOT the A3-revised one; see PREREGISTRATION.md"
+    },
+    "writer_prompt": {
+      "path": "materials/writer-prompt.md",
+      "sha256": "2b62fea2a83209276ce16973d0e2424687f1b2eb4a4a5bb72bf11dcc835580bf"
+    },
+    "sources": [
+      {
+        "path": "kb/lhc/sources/lsag-2008-review-safety-lhc-collisions.md",
+        "sha256": "893a0c436ab7d22599649c326cd44e9af824acdc7c6f13944e7b19adf745a6c4"
+      },
+      {
+        "path": "kb/lhc/sources/cosmic-log-doomsday-fears-spark-lawsuit-2008.md",
+        "sha256": "1ab489f9974e179d03a27a4a8ed9bcdad9c33b66bd5ce5e4d9980ccd0c910ed1"
+      },
+      {
+        "path": "kb/lhc/sources/ord-hillerbrand-sandberg-2008-probing-the-improbable.md",
+        "sha256": "f0c7c340e45d60ee80ca2105659e2bc12939977b73eb9b7ceab8bf51eaf746be"
+      },
+      {
+        "path": "kb/lhc/sources/sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md",
+        "sha256": "5521150f6480ddea5647e66e00ea668fca53e54fcb19549fb77727af31b77bee"
+      }
+    ]
+  },
+  "judge_visible_inputs": {
+    "judge_prompt": {
+      "path": "judging/judge-prompt.md",
+      "sha256": "1cb6a757850baeb4c25471cc14facab18d1a98c41ee76ee092829868cf8903b4"
+    },
+    "contract": "materials/COLLECTION.md"
+  },
+  "held_out_of_writer_and_judge_context": [
+    "judging/RUN-KEY.md",
+    "MANIFEST.json",
+    "PREREGISTRATION.md",
+    "kb/work/silently-averaged-experiment/",
+    "kb/lhc/notes/"
+  ],
+  "runner": {
+    "runner": "claude-code",
+    "writer_model": "claude-opus-4-8",
+    "writer_effort": "high",
+    "primary_judge_model": "codex",
+    "judge_family_differs_from_writers": true
+  },
+  "execution": {
+    "launched": false,
+    "runs": [],
+    "exclusions": [],
+    "note": "populate at launch: per-run observed model, effort, timestamps, retries, exclusions, parse failures"
+  }
+}

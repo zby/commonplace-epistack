@@ -1,0 +1,18 @@
+{
+  "artifact_schema": "review-job-prompt-v3",
+  "grouping": "note",
+  "job_output_path": "kb/reports/review-jobs/review-job-20/job-output.md",
+  "pairs": [
+    {
+      "criterion_path": "kb/eggs/notes/COLLECTION.md",
+      "note_path": "kb/eggs/notes/diabetic-subgroup-as-a-contested-joint.md",
+      "result_kind": "verdict",
+      "result_path": "kb/reports/review-jobs/review-job-20/pair-1-COLLECTION.md",
+      "review_pair_id": 20,
+      "status": "completed"
+    }
+  ],
+  "prompt_path": "kb/reports/review-jobs/review-job-20/prompt.md",
+  "review_job_id": 20,
+  "status": "completed"
+}

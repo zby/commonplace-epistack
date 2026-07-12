@@ -1,6 +1,6 @@
 # Track A: neutrality instrument and factorial preparation
 
-Status: **ready**
+Status: **complete** (2026-07-12) — see Results at the bottom. The factorial is frozen and **not launched**, which is the intended endpoint.
 
 ## Why this track exists
 
@@ -72,3 +72,60 @@ Freezing is the endpoint. Launching costs real tokens and is a separate decision
 ## Completion gate
 
 Track A is done when the control plane and backlog reflect current reality; the review gate has a documented calibration verdict with its limits stated; the rubric, contrasts, and failure rules are preregistered; all four cells' materials are frozen and reproducible from the manifest; and the handover states plainly that Track B is not a blocker, because ingest reports are not writer inputs in this experiment.
+
+---
+
+## Results (2026-07-12)
+
+### A1 — control plane
+
+Verified, and two real defects found. Both originate in the **shipped `AGENTS.md.template`**, not in local edits, so both are logged upstream as a bug:
+
+- `AGENTS.md` told every agent to read `kb/commonplace/reference/REVIEW-SYSTEM.md` for review work. The package installs that file as `README-REVIEW-SYSTEM.md`. The advertised path does not exist.
+- It advertised `kb/reference/README.md` as a documentation entry point. `commonplace-init` never creates it, and this project's `kb/reference/` holds only `COLLECTION.md` and `types/`.
+
+Both corrected in `AGENTS.md` (`CLAUDE.md` is a symlink to it). The workshop is now the named next-work entry point, and the stale "blocked on environment setup" framing inherited from `state-and-next-steps-2026-07-12.md` is corrected: that gating described one container without `../commonplace`, not a standing fact. The status paragraph now tells the next agent to *check* (`command -v commonplace-validate`) rather than assume. No retired register/status vocabulary remains outside the mirror (0 `status:` fields).
+
+### A2 — backlog
+
+Annotated as an evidence trail. Added a "Reading the outcomes" preamble fixing the vocabulary (adopted / partly adopted / open / superseded) and the append-only rule, then an **Outcome** block on each affected entry. Nothing was rewritten or deleted.
+
+- **Adopted:** the bounded `Connections Found` ingest guidance — shipped in `cp-skill-ingest` close to verbatim. This is the channel's clearest end-to-end proof of life.
+- **Partly adopted:** the layer-aware citation ask (the dialectical/evidential profile now ships with the grounding-layer marker, via ADR 042); `source_type` (`court-opinion` + `news-article` landed).
+- **Open:** the snapshot layered-fidelity field; `meta-analysis`/`systematic-review`, `guideline-report`, `government-report`, `intelligence-assessment`; and the enum staying closed.
+- **Revised by evidence:** the silently-averaged entry's own upstream implication (1) — "neutrality review gates should target the subtle drift signature" — turned out to be *necessary but not sufficient*, which A3 discovered by testing it. The annotation says so.
+
+Per the track's instruction, the `source_type` annotations record only what is already established and explicitly leave the still-open genre list for Track B's inventory rather than guessing it.
+
+### A3 — calibration
+
+Full report: `track-a/calibration/REPORT.md`. In short:
+
+**The gate as it stood was not a neutrality instrument.** Against a labelled sample (the pilot's two known-drifted and two known-clean notes, blinded, 3 reviewers each), the two `## Review` bullets encoding the neutrality signature were ruled **MET in 12/12 reviews, including on both drifted notes**. The neutrality limb never fired once. The only thing that did fire was the mechanical limb — a non-source artifact in the evidence chain — which is a bright-line rule.
+
+**It failed by rationalisation, not blindness.** Reviewers quoted the exact drift sentences and argued them away, independently and in near-identical language. The loophole was the word *uncited*: a drifted sentence sits beside a real citation, so it does not read as uncited. A two-bullet revision closed it ("proximity to a citation does not confer attribution; ask whether the cited passage itself performs that evaluation") and recast the asymmetry test in terms of evidential grade rather than heading count. The revised gate separates drifted from clean **3/3 and 3/3**, unanimous, with **zero** unmet bullets on the clean notes.
+
+**Verdict: usable as a secondary assay, not a primary one.** The decisive limit is that the v2 sensitivity number is **in-sample** — the revision was written knowing which sentences it had to catch. What is genuinely out-of-sample: specificity held on clean notes, and the live-corpus findings hand-verify as real. Structural promotion remains fragile in isolation, because asymmetry is a relative property and a per-note gate has no peer baseline.
+
+**And the corpus finding that came free:** the revised gate warns on **14 of 14 live casebook notes**, with hand-verified findings — including an uncited own-voice *evidence-independence* claim in the eggs meta-analysis note ("None of the three sources' primary cohort sets overlaps with either of the other two's"), the exact hazard that contract's own bullet 5 names. The v1 gate had passed 10 of those 14. **No note was repaired**, per this track's non-goals; the warn queue is the repair backlog for a later, separate pass.
+
+### A4 — the factorial, frozen
+
+`track-a/factorial/` — preregistration, four byte-frozen cell roots, writer prompt, judge rubric, run-key, and manifest.
+
+- All four cells generated **fresh**, from the current live root; cell A is the live root, cell D reproduces the pilot's treatment. Orthogonality verified: A↔C and B↔D differ by exactly the same reminder sentence, and nothing else.
+- **n = 6 per cell (24 writers)**, justified against the pilot's n=2 weakness: each main effect is a 12-vs-12 contrast where perfect separation gives p ≈ 7.4 × 10⁻⁷, versus the pilot's p ≈ 1/6. The interaction is honestly declared underpowered at this n.
+- Primary measure is a **preregistered item-level count rubric** (D1–D6 plus direction-coding), not a holistic score — the pilot's 0–10 score invited exactly the averaging the experiment is about. Primary judges are **codex**, a different model family from the writers, which the pilot lacked. Conformance is secondary and never collapsed into the primary counts.
+- Two deliberate design choices, both recorded in the preregistration because they would otherwise look like mistakes: the writer-visible contract is the **pre-revision (v1)** one — the A3 revision names the pilot's drift phrases outright as violation exemplars, and a writer reading it would be primed to avoid them, manufacturing a null; and the root's "Gaps" section is reverted identically in all four cells so the strangelet branch reads as unmapped (the live root now links to the answer).
+- Failure, retry, and exclusion rules are fixed **now**, before any output exists.
+
+## Completion gate — checked
+
+| Requirement | Status |
+|---|---|
+| Control plane and backlog reflect current reality | ✅ A1, A2 |
+| Review gate has a documented calibration verdict with limits stated | ✅ `calibration/REPORT.md` — usable as secondary only; in-sample sensitivity declared |
+| Rubric, contrasts, and failure rules preregistered | ✅ `factorial/PREREGISTRATION.md` |
+| All four cells' materials frozen and reproducible from the manifest | ✅ `factorial/MANIFEST.json`, SHA-256 per writer-visible input |
+| Handover states Track B is not a blocker | ✅ ingest reports are not writer inputs; stated in the workshop README |
+| Factorial **not** launched | ✅ frozen only |
