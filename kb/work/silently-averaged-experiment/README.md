@@ -1,6 +1,6 @@
 # Workshop: the "silently averaged" experiment
 
-Status: **runs in flight** (2026-07-09). Results section to be filled when judging completes.
+Status: **complete** (2026-07-09) — outcome "drift confirmed, in a refined form". See the Results section below.
 
 ## What is being tested
 
