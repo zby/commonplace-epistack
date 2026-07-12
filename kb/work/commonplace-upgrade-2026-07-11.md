@@ -1,5 +1,7 @@
 # Commonplace upgrade assessment (2026-07-11)
 
+Execution of the next work is split into two parallel tracks in [`post-commonplace-upgrade/`](./post-commonplace-upgrade/README.md).
+
 ## Decision
 
 Upgrade now, but treat it as a schema-and-scaffold migration rather than a blind reinstall. The editable package already points at `../commonplace`, so Python imports see the new implementation; the stale surfaces are the copied `kb/commonplace/` library, shared type scaffolds, promoted runtime skills, and command entry points.
@@ -46,16 +48,9 @@ Protocol improvements:
 
 Trajectory-aware judging is not indicated for this experiment's primary question. The treatment concerns contamination visible in the final artifact; exposing trajectories adds a second treatment and risks unblinding the judge. Trajectories may be retained privately for execution-integrity auditing, with missing events reported as unknown rather than compliant.
 
-## Separate provenance experiment
+## Verifiable quote checking is upstream-owned
 
-Commonplace's new verifiable-quotes proposal explicitly names this repo's existing LHC corpus as the prototype target. This is the best next provenance experiment because it tests a deterministic claim already made by the citation convention:
-
-1. Detect a quoted span paired with a `verbatim`-marked source link.
-2. Normalize quote marks and whitespace.
-3. Report `match`, `mismatch`, or `unresolved` against the linked markdown snapshot.
-4. Measure unresolved rate and manually classify every mismatch before deciding severity or upstreaming a command.
-
-Start as a project-local script only after the reinstall. It is independent of the neutrality factorial and should not be bundled into its judge protocol.
+Commonplace's verifiable-quotes work explicitly targets this repo's citation convention, but the checker will be implemented directly in Commonplace. This project should supply corpus examples or validation feedback when requested; it should not build a competing local prototype or include quote-check implementation in its workshop plan.
 
 ## Upstream changes that improve casework without changing experiments
 
