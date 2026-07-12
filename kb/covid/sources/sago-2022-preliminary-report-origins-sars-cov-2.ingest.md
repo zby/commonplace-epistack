@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: official-statement
 domains: [covid-origins, who-international-body, government-report]
+standing:
+  evidential_role: synthesis + adjudicative
+  review_process: internal — a WHO advisory body's report to the organization; not peer-reviewed
+  mandate: WHO Scientific Advisory Group for the Origins of Novel Pathogens (SAGO), a standing multidisciplinary advisory body established October 2021 — distinct in mandate and membership from the 2021 joint mission, and constituted to review evidence rather than to conduct fieldwork
+  evidentiary_access: no fieldwork of its own; it reviews data provided by Chinese scientists and national laboratories. Its text records that it has "requested further information" not yet received or fully evaluated, so its most consequential passages describe unresolved review rather than settled findings
+  disclosed_interests: unknown — no member conflict disclosures captured
+  uncertainty_convention: explicitly self-labelled "preliminary" and "not conclusive"; records a named three-member dissent in a footnote, but states the majority position without the majority's countervailing reasoning in comparable detail — an asymmetry the casebook must not silently resolve
+  independence: reviews, and partly revisits, who-2021 — not an independent second look at the primary evidence. This is SAGO's first report; no later SAGO output is captured, so it cannot be treated as SAGO's current position
 ---
 
 # Ingest: Scientific Advisory Group for the Origins of Novel Pathogens (SAGO): Preliminary Report
@@ -25,7 +33,11 @@ SAGO's first preliminary report (June 2022) reviews evidence accumulated since t
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this report explicitly builds on and revisits `who-2021-global-study-origins-sars-cov-2-china-part.md` (also in this collection) -- SAGO's text directly names the March 2021 report and records that three of its own members considered that report's conclusion still standing absent new evidence. This creates a three-way institutional relationship worth representing precisely in a future casebook note: WHO-China (2021, "extremely unlikely") -> SAGO majority (2022, still open, more access needed) with SAGO minority (2022, no reason to revisit) -- a genuine internal disagreement inside the same WHO advisory apparatus, distinct from and in addition to the WHO-vs-US-intelligence-community disagreement visible against the two ODNI documents also captured in this collection.
+SAGO's role in the casebook is to show that "the WHO position" is not one thing. SAGO is a *different body* from the 2021 joint mission — a standing advisory group with different membership and a review rather than fieldwork mandate — and it revisits the joint mission's conclusion without settling it: the majority holds the question open and calls for further data, while three members are recorded as seeing no new evidence warranting revisiting the 2021 report's "extremely unlikely" finding. That is an internal disagreement inside the WHO apparatus itself, distinct from and additional to the WHO-versus-US-intelligence disagreement. The report is self-labelled preliminary and explicitly not conclusive; the map holds it that way.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the SAGO majority/minority split and its distance from the 2021 joint mission's verdict
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: WHO's later, deliberately unresolved posture
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the report SAGO revisits, and whose conclusion three SAGO members would leave standing
 
 ## Extractable Value
 
@@ -41,4 +53,6 @@ As with the WHO-China report, this document's central limitation for casebook pu
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, write a stance-neutral note representing the state of the missing-data question and the SAGO internal split (working title candidate: "What does WHO's SAGO say is still missing to determine SARS-CoV-2's origin, and where does its own membership disagree?"), attributing the data-gap finding and the named three-member dissent to this source with an evidence link to this snapshot, and a compares-with link to `who-2021-global-study-origins-sars-cov-2-china-part.md` for the report SAGO is explicitly revisiting. That note should also flag, per this ingest's Limitations section, that no later SAGO report has been captured in this KB, so any claim about SAGO's "current" position needs a follow-up capture check before being treated as up to date.
+The casebook notes this ingest proposed now exist and attribute both the data-gap finding and the named three-member dissent to this source.
+
+Outstanding: no later SAGO output is captured. Any claim about SAGO's *current* position rests on a June 2022 document that calls itself preliminary, so the casebook's institutional layer is, on the WHO side, deliberately out of date rather than accidentally so. A capture check for subsequent SAGO reports is the cheapest way to confirm or correct that.

@@ -60,6 +60,28 @@ This case does not define its own source types — it reuses the global `kb/sour
 | `source-review` | `../../sources/types/source-review.md` | structured extraction + relevance review |
 | `text` (implicit) | no frontmatter | raw captures awaiting classification |
 
+## The `standing` block (collection-local, COVID only)
+
+Ingest reports in this collection carry an additional `standing` block in frontmatter. It is a **collection-local experiment**, piloted here under the backlog protocol (build local → prove on a worked case → log the upstream ask); the other two cases do not carry it yet. The shipped `ingest-report` schema permits it — frontmatter is `additionalProperties: true` — so no fork of the shipped type was needed.
+
+**What it is for.** `source_type` records the genre; it cannot tell a reader that a mission's site access was negotiated with the state under investigation, or that an assessment's confidence levels are element-by-element votes. That material used to sit scattered in Classification and Limitations prose, where nothing could find it and nothing checked it. The block gives it a fixed home.
+
+**The constraint that governs it — read this before writing one.** The block records the *material* from which a reader could build a weighting. It never records a weighting. Authority in a live controversy is domain-indexed and claim-relative (ODNI is authoritative about what the intelligence community concluded, not about coronavirus phylogenetics), and in this case the authority ranking is *itself* what the parties are fighting over. A KB-voice credibility ordering across those parties would pre-decide the case. So every field below is descriptive and defensible from the document; where parties dispute each other's standing, that dispute belongs in `../notes/` as a sub-question, attributed to whoever holds it.
+
+The operative test for any value: **it must be defensible from the document itself.** If a value can only be justified by an argument about how much the source should be believed, it is the wrong value.
+
+| field | records | allowed values |
+|---|---|---|
+| `evidential_role` | distance from the evidence — not quality | `primary-evidence`, `synthesis`, `commentary`, `adjudicative`, `relay`; combine with ` + ` when a document genuinely does two (WHO-China both gathered evidence and ranked pathways) |
+| `review_process` | what filter the document passed | `peer-reviewed`, `editorial`, `internal`, `none` (name the venue) |
+| `mandate` | under what authority and remit it was produced | prose, or `none` for authors writing in their own capacity |
+| `evidentiary_access` | what data, sites, or records the authors could and could not reach — **including access negotiated or denied, and access a reader cannot check** | prose |
+| `disclosed_interests` | funding, affiliation, advocacy commitments, stated conflicts | prose, or `unknown` |
+| `uncertainty_convention` | how the document expresses confidence | prose (IC confidence levels, statistical CIs, qualitative ranking, hedged prose, `none`) |
+| `independence` | shared cohorts, shared authorship, derivation from another captured source, or being the same product twice | prose |
+
+**`unknown` is a real value and must not be guessed.** An unmarked gap is worse than a declared one. But note the defect this pilot surfaced and did not fix: `unknown` currently conflates "the document discloses nothing" with "our ingest did not record it." Four of the ten blocks here say `disclosed_interests: unknown` for journal papers that almost certainly carry ICMJE disclosures — that is a fact about our capture, not about the source. Splitting the value into `not-disclosed-in-document` versus `not-captured` is the obvious repair; see `kb/work/post-commonplace-upgrade/track-b/source-type-inventory.md`.
+
 ## What does NOT belong here
 
 - The casebook itself (position maps, attributed claims) → `../notes/`

@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: official-statement
 domains: [covid-origins, intelligence-assessment, government-report]
+standing:
+  evidential_role: adjudicative
+  review_process: internal — intelligence-community coordination via ODNI
+  mandate: US intelligence community assessment released by ODNI; the underlying review was undertaken at presidential request
+  evidentiary_access: classified intelligence reporting, not disclosable and therefore not independently checkable by any reader — a reader cannot verify the stated confidence levels against source reporting the way they can, in principle, check a scientific paper's citations
+  disclosed_interests: a body with an acknowledged political stake — produced at presidential request, released amid sustained congressional and public pressure
+  uncertainty_convention: IC confidence levels (low/moderate) attached to element-level judgments
+  independence: NOT an independent assessment from odni-2023 — this ingest established by direct verbatim comparison that this document's full text reproduces the 2023 assessment's Key Takeaways section. The two are one analytic product at two declassification depths, and counting them as two converging institutional judgments would inflate the evidence base
 ---
 
 # Ingest: Unclassified Summary of Assessment on COVID-19 Origins (ODNI, Oct 2021)
@@ -25,7 +33,10 @@ This 2-page document, released October 2021, is the earliest public disclosure o
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to. Within kb/covid/sources/, this document's sole substantive relationship is to `odni-2023-updated-assessment-covid-19-origins.md` (also in this collection): it is not an independent, earlier assessment but a subset-release of the same underlying product, a fact this ingest establishes by direct verbatim comparison rather than by title similarity alone. It carries the same tension relative to `who-2021-global-study-origins-sars-cov-2-china-part.md` (WHO-China "extremely unlikely" on lab incident vs. IC "plausible, one element moderate confidence") as its 2023 companion document, released roughly seven months after the WHO-China report.
+This document's dialectical role is almost entirely a warning about double-counting: it is **not an independent earlier assessment**, but a shallower declassification of the same underlying intelligence product released more fully in 2023 — a fact this ingest established by direct verbatim text comparison, not by title similarity. A casebook that treated ODNI 2021 and ODNI 2023 as two converging institutional judgments would be inflating the evidence base by one. The official-assessments note counts them as one product at two declassification depths.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — evidence: the 2021 release, and the fact that it is not independent of the 2023 assessment
+- [odni-2023-updated-assessment-covid-19-origins.md](./odni-2023-updated-assessment-covid-19-origins.md) — compares-with: the fuller declassification of the same product, whose Key Takeaways section this document's text reproduces verbatim
 
 ## Extractable Value
 
@@ -39,4 +50,6 @@ This document has no substantive content beyond what the 2023 declassification a
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, this source's primary use is as the timeline citation for "when did the divided US IC assessment first become public" in a note about institutional-assessment history (working title candidate could be part of the same note recommended in the 2023 ODNI ingest, e.g. as a dated milestone), with a compares-with link to `odni-2023-updated-assessment-covid-19-origins.md` documenting the textual-identity finding so a future note author does not need to re-derive it.
+The casebook's official-assessments note now exists and records the textual-identity finding, so a future note author does not need to re-derive it: this document and the 2023 assessment are one product at two declassification depths, not two independent assessments.
+
+Nothing outstanding for this source.

@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: official-statement
 domains: [covid-origins, who-international-body, government-report, risk-assessment]
+standing:
+  evidential_role: primary-evidence + adjudicative
+  review_process: internal — a joint WHO/China mission report; not peer-reviewed
+  mandate: convened under WHO authority per World Health Assembly resolution WHA73.1; a joint international mission of 17 Chinese and 17 international experts from 10 countries plus OIE and WHO
+  evidentiary_access: the ONLY origins investigation in this collection with in-country access to Wuhan — and that access, along with team composition, was negotiated with the government whose territory, records and personnel were under investigation. Its "extremely unlikely" lab conclusion rests substantially on cooperation-dependent inputs (lab records, staff serology, self-reported absence of pre-outbreak work) supplied by the institutions under investigation. The report does not disclose the negotiation terms and does not flag this as a limit on its own reasoning
+  disclosed_interests: unknown as disclosed in the document; the structural interest is the joint-mission arrangement itself, described above rather than declared by the report
+  uncertainty_convention: a qualitative Likert-style ranking of four pathways ("likely to very likely" … "extremely unlikely"), without numeric probabilities or per-member vote counts
+  independence: self-described "phase 1" preliminary work proposing phase-2 studies. WHO's own Director-General publicly expressed reservations about the report — a fact NOT captured in this collection and not assertable from this source
 ---
 
 # Ingest: WHO-convened Global Study of Origins of SARS-CoV-2: China Part
@@ -25,7 +33,16 @@ The joint WHO-China report is the earliest and most access-privileged formal ori
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this report is the anchor document of the official/institutional-assessment cluster captured alongside it: the SAGO 2022 report (`sago-2022-preliminary-report-origins-sars-cov-2.md`, also in this collection) directly references and builds on this report's conclusions -- including a footnoted internal SAGO dissent from three members who argued no new evidence existed to revisit this report's "extremely unlikely" lab-incident conclusion. The two ODNI documents (`odni-2023-updated-assessment-covid-19-origins.md`, `odni-2021-unclassified-summary-covid-19-origins.md`) sit in structural tension with this report: where WHO-China rates the lab-incident pathway "extremely unlikely," the US intelligence community's 2021-2023 declassified assessments describe an internally divided IC unable to converge on either pathway, with one IC element favoring lab-associated origin at moderate confidence. A future casebook note mapping the origins-assessment landscape would need to hold both institutional verdicts side by side without resolving the disagreement.
+The WHO-China joint study is the case's most consequential and most attacked institutional document, and every one of the casebook's four notes touches it. It is the only origins investigation with in-country access — and that access, along with the team's composition, was negotiated with the government whose territory was under investigation, which is the structural fact its critics build on and which the map records as descriptive rather than as an accusation. Its four-pathway ranking, and specifically its "extremely unlikely" rating for a laboratory incident, is the verdict the ODNI assessment contradicts, the Bloom letter criticises as imbalanced, and SAGO's majority declines to endorse while three SAGO members would leave it standing.
+
+Its own hedges are load-bearing too: on the Huanan market it reaches no firm conclusion about the market's role, a question Worobey 2022 later answers with data that did not exist when this report was written.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the four-pathway ranking, the "extremely unlikely" wording, and the access constraints under which it was produced
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the anchoring institutional verdict, and the disputed conditions of its production
+- [Whether the Huanan market was the pandemic's epicenter or an amplifier](../notes/huanan-market-epicenter-contested-joint.md) — evidence: the report's explicit non-conclusion on the market's role
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — evidence: the institutional reading of the genomic evidence
+- [odni-2023-updated-assessment-covid-19-origins.md](./odni-2023-updated-assessment-covid-19-origins.md) — compares-with: the assessment that contradicts this report's lab-pathway verdict under a different mandate and access
+- [sago-2022-preliminary-report-origins-sars-cov-2.md](./sago-2022-preliminary-report-origins-sars-cov-2.md) — compares-with: the later WHO advisory body that revisits this report without settling it
 
 ## Extractable Value
 
@@ -41,4 +58,6 @@ As an official-institutional document, its central limitation for casebook purpo
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, write a stance-neutral note establishing what the earliest formal institutional investigation (this report) concluded and on what basis (working title candidate: "What did the March 2021 WHO-China joint report conclude about SARS-CoV-2's pathway of emergence, and what did it acknowledge it could not settle?"), attributing the four-pathway ranking to the joint team with an evidence link to this snapshot, and a compares-with link to the SAGO 2022 report (already captured) for how WHO's own advisory apparatus later revisited (and internally disagreed about revisiting) the lab-pathway question. That note is also the natural anchor point for cross-linking to the ODNI assessments (also captured in this collection) to represent the divided-US-intelligence-community position, once the casebook is far enough along to hold multiple institutional verdicts in the same map without adjudicating between them.
+The casebook notes this ingest proposed now exist. All four covid notes touch this report; the official-assessments note holds its four-pathway ranking beside the ODNI split and the SAGO revisit without adjudicating between them.
+
+Nothing outstanding for this source itself. The report's own unresolved questions — above all the market's role — are answered, or contested, by later sources already captured here.

@@ -25,7 +25,11 @@ This is CERN's general public-facing technical overview of the LHC (specificatio
 
 ## Connections Found
 
-kb/lhc/notes/ is empty (no casebook notes exist yet in any case namespace, per this repo's kickoff briefing). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/lhc/sources/, this page is the direct link-origin for lsag-2008-review-safety-lhc-collisions.md (already captured): the FAQ's "you can read the full report here" link points to https://cds.cern.ch/record/1111112, which is the LSAG report captured in this collection -- making this source the natural entry point a casebook note would use to establish that CERN's public safety claim explicitly delegates its technical justification to the LSAG report, rather than restating the underlying physics itself.
+CERN's own public page is this case's first-person operator statement, and its load-bearing role is delegation: it states CERN's safety position in lay terms and then hands the technical justification to the LSAG report rather than restating the physics. The FAQ's "you can read the full report here" link points to https://cds.cern.ch/record/1111112 — the LSAG report captured in this collection — which makes this page the documented hinge between CERN's public assurance and the underlying literature. It also asserts an independent-endorsement chain (American Physical Society, UK Institute of Physics, German Physical Society) that is not itself captured here; the casebook carries that as a declared gap rather than as an established fact.
+
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: CERN's own public safety assurance, and the fact that its authority rests on LSAG rather than on the page's own reasoning
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the lay restatement of the cosmic-ray argument, and the uncaptured endorsement chain
+- [lsag-2008-review-safety-lhc-collisions.md](./lsag-2008-review-safety-lhc-collisions.md) — compares-with: the report this page names as its authority
 
 ## Extractable Value
 
@@ -41,4 +45,6 @@ As an institutional public-communication page, its clearest limitation is that i
 
 ## Recommended Next Action
 
-When kb/lhc/notes/ casebook work begins, use this source alongside lsag-2008-review-safety-lhc-collisions.md as evidence for the institutional/official position in a stance-neutral note on the LHC black-hole safety debate (see the LSAG ingest's recommended next action for the suggested note), explicitly distinguishing "CERN's public claim" from "LSAG's expert report" as two related but distinct attribution points. Separately, consider filing the JS-rendered-accordion capture-methodology lesson (see Extractable Value item 5) as a short entry in kb/log.md or, if it recurs, a transferable global kb/notes/ methodology note about snapshot tooling and JS-rendered content -- it is not specific to this case.
+The casebook notes this ingest proposed now exist, and both use this source as intended — as CERN's own public claim, kept distinct from LSAG's expert report.
+
+Outstanding: the independent-endorsement chain this page asserts (American Physical Society, UK Institute of Physics, German Physical Society) is not captured, and the black-hole root note carries it as a gap. Capturing those endorsements is the highest-value next capture for this cluster, because the endorsement chain is what converts CERN's self-assessment into an externally-reviewed one — precisely the step the Ord-Hillerbrand-Sandberg critique presses on.

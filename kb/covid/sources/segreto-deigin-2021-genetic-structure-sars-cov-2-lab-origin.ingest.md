@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: scientific-paper
 domains: [covid-origins, lab-leak, molecular-virology, furin-cleavage-site]
+standing:
+  evidential_role: primary-evidence
+  review_process: peer-reviewed research article (BioEssays, Wiley)
+  mandate: none — authors writing in their own capacity
+  evidentiary_access: published genome sequences (SARS-CoV-2, RaTG13, MP789) and the published methods literature; the paper acknowledges it cannot access WIV's unpublished research records, so its manipulation account is a plausibility argument from published methods precedent, not a demonstration
+  disclosed_interests: unknown — no funding or conflict disclosure captured. One author (Deigin) is a biotech entrepreneur rather than an academic virologist; the acknowledgments credit the DRASTIC citizen-investigation group for underlying findings the paper builds on
+  uncertainty_convention: qualitative argument from "no known precedent" and codon rarity; the paper computes no probability and claims none — it argues lab origin cannot be ruled out, not that it is likelier
+  independence: downstream of DRASTIC's non-institutional research, which it credits. Its codon-usage argument has a published rebuttal (Tyshkovskiy & Panchin, same journal) that is NOT captured in this collection
 ---
 
 # Ingest: The genetic structure of SARS-CoV-2 does not rule out a laboratory origin
@@ -25,7 +33,13 @@ This is the central peer-reviewed paper making the case that SARS-CoV-2's geneti
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections. Within kb/covid/sources/, this paper's entire seventh section is a direct, structured rebuttal of Andersen et al. 2020's "Proximal Origin" paper (not separately captured in this collection as of this ingest, but the concurrent zoonotic-side capture pass may add it) -- making Segreto & Deigin the natural counterpoint source if/when Andersen et al. is captured. It also directly engages the WHO-China joint report's search-for-natural-origin narrative implicitly (via its "thorough investigation... in all laboratories" call), and shares subject matter (furin cleavage site, codon bias, RaTG13/pangolin comparison) with Wade's Bulletin essay (also captured in this pass) -- indeed the essay's own furin-cleavage-site and codon arguments substantially parallel this paper's, and Wade's essay separately credits Yuri Deigin's earlier (April 2020) independent essay as the originating analysis this peer-reviewed paper builds on.
+This is the lab-leak side's peer-reviewed technical anchor, and the casebook's furin note is built on the confrontation between its seventh section — a structured, point-by-point rebuttal of Andersen et al.'s "Proximal Origin," which is captured in this collection — and that paper's own reading of the same genomic features. The two sources read the same evidence (furin cleavage site, RBD, codon usage, RaTG13 comparison) to opposite conclusions, which is what makes this a contested joint rather than a settled question with a dissent.
+
+Its provenance is itself a feature of the case the map records: the paper's acknowledgments credit the DRASTIC citizen-investigation group for underlying findings (the BtCoV/4991-RaTG13 identity, the WIV database-renaming timeline), so a peer-reviewed source here is downstream of non-institutional research — and one co-author is a biotech entrepreneur rather than an academic virologist.
+
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — derived-from: the lab-manipulation reading of the genomic features, and the rebuttal of Proximal Origin
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the lab-hypothesis pole's strongest peer-reviewed technical statement
+- [andersen-2020-proximal-origin-sars-cov-2.md](./andersen-2020-proximal-origin-sars-cov-2.md) — compares-with: the paper this one rebuts section by section
 
 ## Extractable Value
 
@@ -41,4 +55,6 @@ As a scientific paper making an evidentiary argument primarily from sequence-com
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, this paper is the natural primary source for a stance-neutral note on "does SARS-CoV-2's furin cleavage site and genomic structure favor natural or laboratory origin?" -- attributing the manipulation-consistent-with-evidence position to Segreto & Deigin (this source, evidence link) and explicitly cross-linking (compares-with) to Andersen et al. 2020 once/if captured, and to the published rebuttal by Tyshkovskiy & Panchin if that is captured in a future pass, so the note can represent the full published back-and-forth rather than only one side. This paper and Wade's essay (also in this capture batch) should probably be cited together in that note as the two most load-bearing sources for the furin-cleavage-site argument, with clear attribution distinguishing the peer-reviewed technical paper from the journalistic synthesis.
+The casebook's furin note now exists, and Andersen et al. 2020 — the paper this one rebuts section by section — is captured, so the note represents the exchange from both primary sources rather than from one side.
+
+Outstanding: the published rebuttal by Tyshkovskiy & Panchin is uncaptured. The exchange as captured therefore runs Andersen → Segreto & Deigin and stops; capturing the reply would make the back-and-forth symmetrical, which matters here because the asymmetry currently leaves the lab-side paper with the last word in the captured record — an artifact of what was captured, not of the literature.

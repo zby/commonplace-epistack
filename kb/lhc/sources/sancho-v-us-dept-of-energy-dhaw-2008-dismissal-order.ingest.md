@@ -3,7 +3,7 @@ description: "The 2008 Hawaii dismissal order anchors the LHC legal cluster: it 
 source_snapshot: "sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md"
 ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
-source_type: conceptual-essay
+source_type: court-opinion
 domains: [lhc-black-hole-fears, legal-process, nepa-jurisdiction]
 ---
 
@@ -15,7 +15,7 @@ From: https://www.govinfo.gov/content/pkg/USCOURTS-hid-1_08-cv-00136/pdf/USCOURT
 
 ## Classification
 
-Type: conceptual-essay -- nearest available enum value; the source is actually a federal district court opinion (an argued, precedent-citing ruling), a source family the current `source_type` enum does not cover.
+Type: court-opinion -- a federal district court opinion (an argued, precedent-citing ruling on a motion to dismiss). Reclassified 2026-07-12 from the nearest-fit `conceptual-essay` this ingest originally recorded: the shipped `source_type` enum now carries `court-opinion`, so the workaround this ingest flagged is retired and the legal cluster is retrievable by genre.
 Domains: lhc-black-hole-fears, legal-process, nepa-jurisdiction
 Author: Chief Judge Helen Gillmor, U.S. District Court for the District of Hawaii — an official public-domain court document from the GPO's govinfo repository; highest-provenance capture available for this filing.
 
@@ -25,10 +25,12 @@ Wagner and Sancho sued DOE, Fermilab, NSF, and CERN in March 2008 to enjoin LHC 
 
 ## Connections Found
 
-The casebook (`../notes/`) is still empty, so all connections are prospective. This order is the primary legal-cluster anchor: it is the authoritative record of (a) what the complaint actually alleged (the three catastrophe theories, at Compl. ¶ 13, recited in the order's BACKGROUND section), (b) the federal government's factual position on US involvement in the LHC, and (c) the fact that dismissal rested on jurisdiction, not physics. It pairs with the Ninth Circuit affirmance and the contemporaneous press coverage:
+This order is the legal cluster's primary anchor and the authoritative record of three things the casebook leans on: what the complaint actually alleged (the three catastrophe theories, at Compl. ¶ 13, recited in the order's BACKGROUND section), the federal government's factual position on US involvement in the LHC, and the fact that the dismissal rested on jurisdiction rather than on the physics. As with the appellate memorandum, its role in the map is to keep the legal outcome from being read as a scientific verdict.
 
-- [sancho-v-doe-ninth-circuit-2010-memorandum.md](./sancho-v-doe-ninth-circuit-2010-memorandum.md) — compares-with: the appeal that affirmed this dismissal on standing grounds rather than the district court's major-federal-action/limitations grounds
-- [cosmic-log-doomsday-fears-spark-lawsuit-2008.md](./cosmic-log-doomsday-fears-spark-lawsuit-2008.md) — compares-with: press account of the same complaint at filing time, with Wagner's own framing of what the suit sought
+- [The 2008 Wagner/Sancho lawsuit's objections and their disposition in court](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) — derived-from: the pleaded theories, the government's position, and the jurisdictional ground of dismissal
+- [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md) — evidence: the strangelet theory as pleaded in the complaint
+- [sancho-v-doe-ninth-circuit-2010-memorandum.md](./sancho-v-doe-ninth-circuit-2010-memorandum.md) — compares-with: the appeal that affirmed this dismissal on standing grounds rather than the district court's major-federal-action and limitations grounds
+- [cosmic-log-doomsday-fears-spark-lawsuit-2008.md](./cosmic-log-doomsday-fears-spark-lawsuit-2008.md) — compares-with: the press account of the same complaint at filing time, with Wagner's own framing of what the suit sought
 
 ## Extractable Value
 
@@ -44,4 +46,6 @@ The order's factual statements about US involvement and LHC cost come from the d
 
 ## Recommended Next Action
 
-Write the casebook note "The 2008 Wagner/Sancho lawsuit's core objection" in `../notes/`, attributing the three catastrophe theories to the complaint (via this order's BACKGROUND recitation) and the no-concern conclusion to CERN LSAG (via the Strauss declaration quote), and stating that both courts dismissed on jurisdiction/standing without adjudicating the physics.
+The casebook note this ingest proposed now exists. It attributes the three catastrophe theories to the complaint via this order's BACKGROUND recitation, attributes the no-concern conclusion to CERN LSAG via the Strauss declaration, and states that both courts dismissed without adjudicating the physics.
+
+Nothing outstanding: this is the highest-provenance capture available for the filing (GPO govinfo).

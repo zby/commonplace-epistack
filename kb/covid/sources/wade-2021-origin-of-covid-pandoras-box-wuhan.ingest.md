@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: news-article
 domains: [covid-origins, lab-leak, gain-of-function-research, science-journalism]
+standing:
+  evidential_role: relay
+  review_process: editorial (magazine — Bulletin of the Atomic Scientists); not peer-reviewed
+  mandate: none — a single journalist writing in his own capacity
+  evidentiary_access: no original access; the essay synthesises published sources (grant documents, papers, interviews). Its technical claims derive from named others — Segreto & Deigin (furin/codon), Chan (pre-adaptation), Ebright (biosafety). It predates the September 2021 DEFUSE disclosure and cannot be cited for it
+  disclosed_interests: none disclosed in the essay; Wade is a science journalist and former New York Times science editor, not a credentialed virologist
+  uncertainty_convention: argued prose reaching an explicit directional conclusion ("the available evidence leans more strongly" toward lab escape) — a personal assessment, not a confidence-graded or statistical claim
+  independence: derivative by construction — its argument's technical anchor is segreto-deigin-2021, whose codon argument has an uncaptured published rebuttal that this essay does not engage
 ---
 
 # Ingest: The origin of COVID: Did people or nature open Pandora's box at Wuhan?
@@ -25,7 +33,13 @@ Published in the Bulletin of the Atomic Scientists on 5 May 2021, this essay is 
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections. Within kb/covid/sources/, this essay's furin-cleavage-site and codon arguments substantially parallel Segreto & Deigin's peer-reviewed BioEssays paper (also captured in this pass) -- indeed Wade's acknowledgments explicitly credit Yuri Deigin's earlier (April 2020) independent essay as the foundational analysis, positioning this Bulletin essay as a later, broader-audience synthesis of an argument whose technical anchor is that peer-reviewed paper. The essay also directly critiques the Andersen et al. "Proximal Origin" paper by name (not separately captured in this collection as of this ingest), in parallel with -- though independent of -- Segreto & Deigin's own structured rebuttal of the same paper. It is chronologically close to and shares subject matter with the Bloom et al. Science letter (also captured in this pass, published nine days later), though the two sources differ sharply in register: the letter is a moderate process appeal from 18 credentialed scientists taking no position on which hypothesis is correct, while this essay is a single journalist's explicit argued conclusion favoring one hypothesis.
+Wade's essay is the case's public-transmission artifact: the piece that carried the lab-leak argument to a broad, non-specialist audience in spring 2021. The casebook's use of it is deliberately restricted. It is an argued synthesis by a science journalist, not original research and not first-hand reporting; its technical claims are drawn from others (Segreto & Deigin, Chan, Ebright, Quay, Relman), and its acknowledgments credit Deigin's earlier independent essay as the originating analysis. So the map cites Wade for *what became publicly arguable and when*, and cites the technical sources for the technical claims themselves.
+
+Held against the Bloom letter, published nine days earlier, it marks the two distinct registers the lab hypothesis entered the mainstream in: eighteen scientists asking for investigation while taking no position, and one journalist reaching an explicit conclusion. Conflating them would misattribute a verdict to the scientists.
+
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the argued journalistic synthesis that moved the lab hypothesis into mainstream public debate
+- [segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md](./segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md) — compares-with: the peer-reviewed source whose furin-cleavage-site and codon arguments this essay restates for a general audience
+- [bloom-et-al-2021-investigate-origins-of-covid-19-letter.md](./bloom-et-al-2021-investigate-origins-of-covid-19-letter.md) — compares-with: the contemporaneous process appeal, which reaches no conclusion where this essay does
 
 ## Extractable Value
 
@@ -41,4 +55,6 @@ As a journalistic long-form essay by a non-virologist synthesizing others' techn
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, this essay is the natural primary source for a stance-neutral note on "what is the synthesized case for treating lab origin as more likely than natural spillover, and who makes each part of that case?" -- attributing the position to Wade (this source, evidence link) while cross-linking (derived-from or compares-with) to the underlying primary sources this essay itself cites and credits, especially Segreto & Deigin's BioEssays paper (also in this capture batch) for the furin-cleavage-site/codon argument's peer-reviewed anchor. A separate future capture pass should consider adding the DEFUSE grant-proposal disclosure (September 2021, postdates this essay) and the Andersen et al. "Proximal Origin" paper (predates this essay, and is the single most-cited rebuttal target across both this essay and the Segreto & Deigin paper) as high-priority additions to round out this cluster.
+The casebook root note now exists and cites this essay for what became publicly arguable and when, attributing its technical claims to the primary sources it draws on rather than to Wade.
+
+Outstanding: the DEFUSE grant proposal (disclosed September 2021, postdating this essay) is uncaptured, and it is the strongest documentary source the lab-hypothesis side rests on that this KB does not hold. Its absence is the largest single gap in the covid source layer.

@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: scientific-paper
 domains: [covid-origins, zoonotic-hypothesis, huanan-market, spatial-epidemiology]
+standing:
+  evidential_role: primary-evidence
+  review_process: peer-reviewed research article (Science); received an erratum (2024-03-14) that is not captured or read here
+  mandate: none — academic research team
+  evidentiary_access: CDC environmental-sample and vendor-location data, plus early case locations. The authors state they lack live-animal samples, so the paper cannot establish a virological chain of custody from animal to human. Its case-location dataset originates from the WHO-China 2021 report and inherits that report's data-access constraints
+  disclosed_interests: unknown — not captured in this ingest
+  uncertainty_convention: statistical/spatial inference with stated significance; the paper concedes it alone cannot rule out that the market was a site of early human superspreading rather than the site of the animal-to-human jump
+  independence: not independent of pekar-2022 (coordinated package, overlapping authors) or andersen-2020 (Garry, Holmes, Rambaut, Andersen). Also not data-independent of who-2021, whose case data it uses
 ---
 
 # Ingest: The Huanan Seafood Wholesale Market was the early epicenter of COVID-19
@@ -25,7 +33,14 @@ Worobey et al. argue, using kernel-density spatial analysis of the 174 December-
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this paper is the spatial-epidemiological half of a two-paper Science package published simultaneously with Pekar et al. 2022 (also captured in this ingest task) -- the two papers explicitly cross-reference each other ("In a related study, we infer separate introductions of SARS-CoV-2 lineages A and B..."), and a casebook note should represent them as a coordinated pair rather than fully independent lines of evidence, given the substantially overlapping author list. It also extends the 2020 Andersen et al. genomic argument (also captured in this collection) with evidence that postdates it (market-specific spatial data was not available in March 2020). It bears directly on the WHO-China 2021 report's unresolved "no firm conclusion... about the role of the Huanan Market" caveat (already captured and ingested in this collection, per `who-2021-global-study-origins-sars-cov-2-china-part.ingest.md`) -- this 2022 paper is best read as a later, more resolved answer to a question the 2021 WHO-China report explicitly left open, using data (the CDC environmental-sample and vendor-sales dataset) that postdates that report. A future casebook note on the market's evidentiary role should sequence these three documents chronologically (WHO-China 2021 -> Worobey/Pekar 2022) to show how the evidence base changed, not just what each concluded.
+Worobey 2022 is the spatial-epidemiological case for the Huanan market as the pandemic's epicenter, and the casebook's market note is organised around what it can and cannot establish: it is best read as a later, better-evidenced answer to a question the WHO-China report explicitly left open, using the CDC environmental-sample and vendor-location data that postdates that report. The contested joint the note maps is whether the market's early-case clustering identifies an *origin* or an *amplification event* — a distinction the paper argues for and its critics dispute on ascertainment-bias grounds.
+
+It is the spatial half of a coordinated two-paper package with Pekar 2022, and its author list overlaps substantially with both that paper and Andersen 2020, so the casebook treats the zoonotic pole as one extended research programme rather than as independent replication.
+
+- [Whether the Huanan market was the pandemic's epicenter or an amplifier](../notes/huanan-market-epicenter-contested-joint.md) — derived-from: the spatial clustering argument and the ascertainment-bias objection to it
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the zoonotic pole's strongest epidemiological argument
+- [pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.md](./pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.md) — compares-with: the molecular-clock half of the same coordinated package
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the report whose open question on the market's role this paper addresses with later data
 
 ## Extractable Value
 
@@ -41,4 +56,6 @@ As a scientific paper, what was not tested or is methodologically bounded: the p
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, write a stance-neutral note on the spatial-epidemiological evidence for the Huanan market's role (working title candidate: "What spatial evidence does the Worobey et al. 2022 paper offer for the Huanan market's role in SARS-CoV-2's emergence, and what does it not establish?"), attributing the market-unlinked-cases-cluster-too finding and the within-market spatial association with an evidence link to this snapshot, cross-linked (compares-with) to the companion Pekar et al. 2022 paper for the genomic side of the same two-paper argument, and (rationale) to the WHO-China 2021 report's unresolved market-role caveat to show how this paper is best read as a later answer to a question that report explicitly left open. The note should also state the shared-authorship relationship to the 2020 Andersen et al. paper plainly, per the Limitations above.
+The casebook notes this ingest proposed now exist, state the shared-authorship relationship to Andersen 2020 plainly, and read this paper as a later answer to a question the WHO-China report explicitly left open.
+
+Outstanding: the paper's erratum (Science, 2024-03-14) is neither captured nor read, so casebook claims resting on its specific spatial estimates are uncorrected against it — the same bounded debt the companion Pekar ingest carries.

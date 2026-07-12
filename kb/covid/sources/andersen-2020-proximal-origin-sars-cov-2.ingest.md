@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: scientific-paper
 domains: [covid-origins, zoonotic-hypothesis, genomics, furin-cleavage-site]
+standing:
+  evidential_role: primary-evidence
+  review_process: peer-reviewed correspondence (Nature Medicine)
+  mandate: none — five academic virologists writing in their own scientific capacity, under no commissioning authority
+  evidentiary_access: published SARS-CoV-2 and related coronavirus genome sequences available as of March 2020; no access to WIV records, and no animal-source sampling (the paper names obtaining related viral sequences from animals as "the most definitive way of revealing viral origins" and states this was not available)
+  disclosed_interests: one co-author (Garry) discloses co-founding a biotechnology countermeasures company, disclosed in the paper itself
+  uncertainty_convention: hedged prose; the paper explicitly states it cannot prove or disprove alternative theories on the evidence then available
+  independence: not independent of worobey-2022 and pekar-2022 — Andersen, Rambaut, Holmes and Garry co-author all three. Separately, the paper's authors are the subject of a live dispute about whether their private early-2020 communications match the published text; no source for that dispute is captured here, so the KB cannot characterise it
 ---
 
 # Ingest: The proximal origin of SARS-CoV-2
@@ -25,7 +33,14 @@ Andersen, Rambaut, Lipkin, Holmes, and Garry's March 2020 Nature Medicine corres
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this paper is the natural-origin-side counterpart to the lab-leak-side scientific literature already captured in this collection (`segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md`, which directly disputes some of this paper's furin-cleavage-site reasoning) -- a future casebook note on the furin cleavage site's evidential weight would need to hold both papers' arguments side by side without adjudicating. It also sits upstream of the two other zoonotic-cluster papers captured alongside it in this same ingest task (Worobey et al. 2022 and Pekar et al. 2022, both in this collection): those later papers cite this paper's genomic argument as established background and extend the case with spatial-epidemiological and molecular-clock evidence this 2020 paper did not have access to (the market was not yet linked to specific animal species or dated introduction events in March 2020). It also connects to the WHO-China 2021 report and ODNI assessments already captured (both flagged in this ingest task as also relevant): those institutional documents cite genomic arguments of this type when assessing the "direct zoonotic transmission" and "laboratory incident" pathways.
+"Proximal Origin" is the zoonotic side's foundational genomic argument and the single most contested document in the case. Its casebook role is twofold: it supplies the natural-selection reading of the RBD and furin cleavage site that the furin note holds against Segreto & Deigin's lab-manipulation reading, and it is the paper the later zoonotic literature (Worobey 2022, Pekar 2022) treats as established background while extending it with evidence unavailable in March 2020.
+
+Two facts the casebook keeps attached to it. Its author set is not independent of the later zoonotic papers — Andersen, Rambaut, Holmes and Garry appear on Worobey and Pekar too — so the zoonotic pole is substantially one extended research programme, not three convergent ones. And the paper is separately contested over whether its authors' private early-2020 communications expressed more lab-origin uncertainty than the published text conveys; that controversy is *not* captured in this collection and the casebook must not assert it from this source.
+
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — derived-from: the natural-selection reading of the genomic features
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the zoonotic pole's founding scientific statement
+- [segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md](./segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md) — compares-with: the peer-reviewed paper whose seventh section is a structured rebuttal of this one
+- [worobey-2022-huanan-market-early-epicenter-covid19.md](./worobey-2022-huanan-market-early-epicenter-covid19.md) — compares-with: the later, substantially same-author extension of this argument
 
 ## Extractable Value
 
@@ -41,4 +56,6 @@ As a peer-reviewed scientific paper, its most significant limitation for caseboo
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, write a stance-neutral note establishing the core genomic argument for zoonotic (non-engineered) origin as of the earliest published scientific literature (working title candidate: "What genomic argument did the March 2020 Andersen et al. paper make against a laboratory-engineered origin, and what did it leave open?"), attributing the two-scenario framing and the furin-cleavage-site/RBD reasoning to this paper with an evidence link to this snapshot, cross-linked (compares-with) to the lab-leak-side furin-cleavage-site dispute already captured (`segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md`) and (derived-from/evidence) to the two later 2022 Science papers captured alongside it for how the argument was subsequently extended. That note is also a natural place to flag, without adjudicating, the separate and publicly contested question of author-communication consistency, once a source for that specific controversy is captured.
+The casebook notes this ingest proposed now exist; the furin note holds this paper's natural-selection reading against Segreto & Deigin's without adjudicating.
+
+Outstanding, and material: the publicly contested question of whether this paper's authors' private early-2020 communications expressed more lab-origin uncertainty than the published text conveys has **no captured source** in this collection. The casebook therefore cannot represent it at all — not even as a contested sub-question — which is a real hole in the map, since that controversy is a live part of how the paper's standing is disputed. Capturing the congressional correspondence or testimony record would close it. Until then the omission should be read as an uncaptured gap, not as a judgment that the controversy lacks substance.

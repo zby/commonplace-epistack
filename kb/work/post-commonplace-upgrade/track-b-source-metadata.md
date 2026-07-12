@@ -1,6 +1,26 @@
 # Track B: source metadata and ingest compatibility
 
-Status: **ready** (revised 2026-07-12 to state the casebook purpose the work serves)
+Status: **complete** (2026-07-12)
+
+## Results
+
+All seven completion-gate conditions are met. Evidence: `track-b/source-type-inventory.md` (B1 + the B3 verdict), `track-b/ingest-compatibility-report.md` (B4), the `standing` blocks and field spec in `kb/covid/sources/`, four new/updated `backlog-to-commonplace.md` entries (B5), and `kb/notes/standing-is-recorded-by-its-constituents-not-by-a-ranking.md` (the durable note).
+
+**B2 was the easy part, and the track was right that it would be.** Three reclassifications: both *Sancho* documents `conceptual-essay` → `court-opinion`, the Cosmic Log piece `conversation-thread` → `news-article`, with the now-false workaround prose retired in each Classification section. Nothing else in the corpus had a supported target — every other nearest-fit is still nearest-fit.
+
+**B1's finding sharpened the upstream ask beyond a recurrence count.** A closed enum's failure mode is not an absent value; it is a *wrong* value asserted with type-level confidence. `conversation-thread` on a bylined news article and `conceptual-essay` on a federal court order were false statements the type system made about those documents, and they validated clean the whole time. That argues for an open enum *even for genres already met*, which the recurrence argument alone does not. The still-unhoused list is now definitive per case, and includes one gap no ingest had flagged: **lhc needs a commissioned-safety-review genre** — `scientific-paper` is not *wrong* for the LSAG report, merely blind to the commissioning relationship that the Ord-Hillerbrand-Sandberg critique attacks.
+
+**B3 returned yes, with the credit going to an unexpected field.** The `standing` block earned its keep on the COVID cluster, tested against claims live notes make. `independence` was the highest-value field — it converts "three papers agree on zoonotic origin" into "one extended research programme with four shared authors, one of them not even data-independent of the WHO report." `evidentiary_access` + `uncertainty_convention` together make WHO-China's and ODNI's verdicts visibly *incommensurable* rather than rankable. And the block can state a neutrality property of the map about itself: an uncaptured published rebuttal means one side currently holds the last word as an artifact of our capture, not of the literature. Negative results reported rather than buried: `mandate` is vacuous on the five academic papers, `review_process` mostly restates genre + venue, and `disclosed_interests: unknown` conflates "the document discloses nothing" with "our ingest did not record it" — capture debt laundering itself into source description.
+
+**B4 found the corpus disowning its own casebooks.** 26 of 26 `Connections Found` sections opened by declaring their target notes collection empty and their connections "prospective." All 26 sources are cited by live notes. Two sections carried real defects rather than staleness — an asserted citation edge the ingest itself had flagged as unverified (and which does not exist), and a speculative edge conditioned on a fact never checked — both now withdrawn explicitly rather than quietly deleted. The 26 `Recommended Next Action` sections had the identical defect and were rewritten to state live capture debt instead of completed to-dos; that debt list is now the clearest inventory of what the source layer is missing (DEFUSE, the Andersen author-communications record, the Tyshkovskiy & Panchin rebuttal, the APS/IoP/DPG endorsement chain, two unread errata, an abstract-only AHA advisory).
+
+The class of defect is the durable point: **a bootstrapping artifact does not announce that it has expired.** Nothing decayed, nothing broke, nothing failed validation — the prose simply went on describing a repository that had ceased to exist around it. That produced the new **validator-gap** backlog entry, since the condition is trivially checkable and a human reviewer will reliably miss it (each file looks fine in isolation).
+
+**Scope held.** No snapshot, no casebook note body, and no Track A material was touched. The shipped `source_type` enum was not forked; the standing block is additive frontmatter that the shipped schema already permits (`additionalProperties: true`), which is exactly the shape the backlog protocol prescribes.
+
+---
+
+*Original track plan follows, unchanged.*
 
 ## Objective
 

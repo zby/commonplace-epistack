@@ -25,7 +25,14 @@ Giddings & Mangano grant, purely as a hypothesis for the sake of rigorous analys
 
 ## Connections Found
 
-kb/lhc/notes/ is empty (no casebook notes exist yet in any case namespace, per this repo's kickoff briefing). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/lhc/sources/, this paper is the technical hub the LSAG report (lsag-2008-review-safety-lhc-collisions.md, already captured) cites by reference [2] for its black-hole accretion-bound claim -- meaning any casebook claim about the detailed mathematics of "why a stable black hole wouldn't destroy Earth" should be attributed here, not to the shorter LSAG report. It is also the paper Plaga (arXiv:0808.1415, already captured) argues leaves a residual, unexamined parameter regime uncovered (Plaga's "scenario 3"), and the paper whose short reply (arXiv:0808.4087, already captured as giddings-mangano-2008-comments-metastable-black-holes.md) directly responds to Plaga -- this source, the Plaga paper, and the short reply form a three-document technical-exchange cluster already fully present in kb/lhc/sources/.
+This paper is the technical basis of the safety case, not merely one source among several: the LSAG report cites it (reference [2]) for the stopped-black-hole accretion bound rather than re-deriving it, so any casebook claim about the detailed physics of why a stable micro black hole would not consume the Earth attributes here, and any claim about the *official* position attributes to LSAG. Within this collection it is also the target of Plaga's dissent and the parent of the short Giddings-Mangano reply, making the three papers a single technical-exchange cluster.
+
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the accretion/stopping physics the safety argument's black-hole limb rests on
+- [The Plaga/Giddings-Mangano dispute over metastable black-hole risk](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) — evidence: the astrophysical exclusion argument Plaga contends leaves a parameter regime unexamined
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the white-dwarf/neutron-star repair of the cosmic-ray argument's velocity/capture gap
+- [The Ord-Hillerbrand-Sandberg critique: safety arguments' own reliability](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) — evidence: the multi-sub-argument structure OHS praise as good practice while still arguing it cannot bound the probability that the argument itself errs
+- [plaga-2008-metastable-quantum-black-holes-catastrophic-risk.md](./plaga-2008-metastable-quantum-black-holes-catastrophic-risk.md) — compares-with: the dissent aimed at this paper's assumptions rather than its calculations
+- [lsag-2008-review-safety-lhc-collisions.md](./lsag-2008-review-safety-lhc-collisions.md) — compares-with: the official report that adopts this paper's result by citation
 
 ## Extractable Value
 
@@ -41,4 +48,6 @@ The most significant limitation for casebook purposes is one this ingest itself 
 
 ## Recommended Next Action
 
-When kb/lhc/notes/ casebook work begins, write or extend a stance-neutral note on the technical basis of the LHC black-hole safety argument (working title candidate: "What is the accretion-physics argument behind the LHC's black-hole safety claim, and what does it assume?" or similar), using this source as the derived-from/rationale link for the detailed accretion-bound mathematics, cross-linked to lsag-2008-review-safety-lhc-collisions.md (the official statement this paper backs) and to the Plaga/Giddings-Mangano-reply pair (already captured) for the dissent side. Given the paper's length and the partial-read status of this ingest, flag in that note (or in a follow-up ingest task) that a deeper read of sections 3-8 may be warranted if the casebook later needs the specific D-by-D quantitative derivations rather than just the stated conclusions.
+The casebook notes this ingest proposed now exist and attribute the accretion-bound physics here rather than to LSAG.
+
+Outstanding, and carried as declared debt in the casebook: this ingest read the paper partially. Sections 3-8 hold the D-by-D quantitative derivations; a deeper read is warranted if the casebook ever needs the derivations themselves rather than the stated conclusions. Until then, claims resting on those sections are paraphrase-layer at best.

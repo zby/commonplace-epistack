@@ -25,7 +25,17 @@ Pooling individual-level diet and outcome data across six long-running US cohort
 
 ## Connections Found
 
-kb/eggs/notes/ contains no casebook notes yet (only COLLECTION.md) -- this case's casebook has not started, so no connect discovery was run against notes; this ingest instead records prospective connections for when casebook notes are written. Within kb/eggs/sources/, two other captured sources are directly relevant as the "reassuring meta-analysis" pole this paper explicitly positions itself against: Rong et al. 2013 (BMJ, `rong-2013-egg-consumption-chd-stroke-dose-response-meta-analysis.md`, finding no overall CHD/stroke association) and Drouin-Chartier et al. 2020 (BMJ, `drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md`, finding no overall CVD association across three large cohorts plus an updated meta-analysis). Zhong 2019's own Discussion explicitly engages this literature, attributing prior null/heterogeneous findings partly to residual confounding and shorter follow-up -- a direct, citable methodological disagreement between this paper and the reassuring-meta-analysis cluster, useful for a casebook note mapping *why* these studies disagree (design/follow-up/confounding-adjustment differences), not just *that* they disagree. No connection to the industry-funding-critique source (Barnard 2019, also captured in this run) is drawn here since Zhong 2019 discloses no industry funding and is not itself a subject of that critique -- the two sources instead sit as parallel, independent poles in the casebook (positive-association evidence; industry-funding-pattern critique of a different swath of the literature), not as directly rebutting each other.
+Zhong 2019 is the source that reopened the case: an individual-participant-data pooled analysis of six US cohorts reporting a positive dose-response association after a decade of reassuring syntheses. It is the positive pole of the epidemiological dispute, and its own Discussion supplies the attributable *reason* for the disagreement — it ascribes prior null findings partly to residual confounding and shorter follow-up. The casebook's dispute note is built from that exchange: Zhong's stated grounds on one side, Drouin-Chartier's named rebuttal on the other, with the map itself not adjudicating.
+
+The genre distinction the shipped type system cannot express sits exactly on the axis of this dispute: this is a pooled analysis of primary cohort data, while Rong 2013 and Drouin-Chartier 2020 are syntheses of the published literature. All three carry `source_type: scientific-paper`.
+
+No connection is drawn to Barnard 2019's industry-funding critique: Zhong discloses no industry funding and is not among the studies that analysis characterises.
+
+- [The Zhong-2019 positive finding versus the null-association meta-analyses](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md) — derived-from: the positive dose-response finding and Zhong's own account of why the prior literature differs
+- [The diabetic subgroup as a contested joint in the egg/cholesterol evidence](../notes/diabetic-subgroup-as-a-contested-joint.md) — evidence: the positive-pole reading of the diabetic signal
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the principal positive-association finding in the case
+- [rong-2013-egg-chd-stroke-dose-response-meta-analysis.md](./rong-2013-egg-chd-stroke-dose-response-meta-analysis.md) — compares-with: the null meta-analysis pole this paper positions itself against
+- [drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md](./drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md) — compares-with: the null synthesis that rebuts this paper by name
 
 ## Extractable Value
 
@@ -41,4 +51,6 @@ As an observational pooled-cohort study, its central limitation is the one the p
 
 ## Recommended Next Action
 
-When kb/eggs/notes/ casebook work begins, write a stance-neutral note on the case's central contested question (working title candidate: "Whether dietary cholesterol or egg consumption is associated with incident cardiovascular disease" or similar topical framing per this collection's title convention), attributing the positive dose-response finding to Zhong et al. 2019 (this source, with an evidence link and source-span citations to the Abstract/Key-Points/Conclusions passages captured verbatim here), placed dialectically alongside the null-association findings attributed to Rong et al. 2013 and Drouin-Chartier et al. 2020 (both already captured in this collection) -- and structured, per this paper's own Discussion, around the specific methodological cruxes (follow-up length, confounding adjustment, cohort composition) the sources themselves cite as reasons for disagreement, rather than presenting the disagreement as unexplained.
+The casebook notes this ingest proposed now exist. The dispute note is structured, as this ingest recommended, around the methodological cruxes the sources themselves name (follow-up length, confounding adjustment, cohort composition) rather than presenting the disagreement as unexplained.
+
+Nothing outstanding for this source.

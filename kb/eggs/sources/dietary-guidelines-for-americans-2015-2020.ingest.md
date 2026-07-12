@@ -25,7 +25,13 @@ The 2015-2020 Dietary Guidelines' final policy text is where the DGAC's 2015 "ch
 
 ## Connections Found
 
-kb/eggs/notes/ is empty -- no casebook notes exist yet, so no connect discovery was run. This ingest instead records prospective connections. This document is the direct downstream companion to `dgac-2015-scientific-report.md` (also in this collection): a casebook note comparing the two is now fully supportable with both snapshots in hand, and should represent the DGAC-to-final-policy step as a *narrowing*, not a simple adoption, of the "not a nutrient of concern" conclusion -- the final policy is measurably more cautious than the DGAC report's own headline language. It also connects to `zhong-2019-dietary-cholesterol-egg-cvd-mortality-jama.ingest.md`, whose 2019 JAMA finding of a positive dose-response cholesterol/CVD association explicitly recommends being "considered in the development of dietary guidelines and updates" -- i.e. it directly addresses itself to a document like this one, published four years earlier, giving a casebook note a clean "does the evidence outrun the policy" framing. It also connects prospectively to the AHA 2019/2020 science advisory (Carson et al., being captured concurrently in this same run), which is understood to revisit this same cap-removal decision from a cardiology-society perspective closer to, but still distinct from, both the DGAC's and this document's framing.
+This is the binding federal policy text, and the casebook pairs it with the DGAC report to show a *narrowing*, not an adoption: the final Guidelines drop the 300 mg/day numeric cap while retaining cautionary language ("eat as little dietary cholesterol as possible") that the DGAC's own "not a nutrient of concern" framing had arguably superseded. The gap between advisory science and adopted policy is one of the case's three distinct institutional positions, and this document is one end of it.
+
+Zhong 2019 addresses itself to exactly this kind of document, recommending its finding "be considered in the development of dietary guidelines and updates" — which gives the casebook a clean, attributable "does the evidence outrun the policy" framing without the map having to assert that it does.
+
+- [The 2015 dropping of the dietary-cholesterol limit and how far each body went](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md) — derived-from: the policy text's retained caution, and how far it fell short of the DGAC's conclusion
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the operative federal position on dietary cholesterol
+- [dgac-2015-scientific-report.md](./dgac-2015-scientific-report.md) — compares-with: the advisory report this policy narrows
 
 ## Extractable Value
 
@@ -42,4 +48,6 @@ As a policy document (not itself a research contribution), the load-bearing limi
 
 ## Recommended Next Action
 
-Write (or extend the DGAC-recommended) stance-neutral casebook note mapping the institutional/guideline cluster's chronology on dietary cholesterol, with this document positioned as the step where the DGAC's science-review conclusion was only partially carried into binding policy -- give the cap-removal and the retained-caution language their own clearly attributed sub-claims (both sourced to this document, distinct from the DGAC's own "not a nutrient of concern" language), and cross-link to `zhong-2019-dietary-cholesterol-egg-cvd-mortality-jama.md` as the source that most directly argues this policy gap should be revisited.
+The casebook notes this ingest proposed now exist. The guideline-reversal note gives the cap-removal and the retained-caution language separately attributed sub-claims, and positions this document as the step where the DGAC's conclusion was only partially carried into binding policy.
+
+Nothing outstanding for this source.

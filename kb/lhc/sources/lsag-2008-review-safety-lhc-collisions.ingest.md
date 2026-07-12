@@ -25,7 +25,15 @@ LSAG's 2008 report updates CERN's 2003 safety review in light of new RHIC heavy-
 
 ## Connections Found
 
-kb/lhc/notes/ is empty (no casebook notes exist yet in any case namespace, per this repo's kickoff briefing). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/lhc/sources/, this report is the hub of the official-safety-review cluster: it directly cites and summarizes Giddings & Mangano's arXiv:0806.3381 (the companion technical paper, also captured in this collection under giddings-mangano-2008-astrophysical-implications-black-holes.md) as its bibliography reference [2] for the stopped-black-hole accretion argument, and it shares the same underlying safety logic (cosmic-ray-survival + accretion-bound reasoning) that Plaga (arXiv:0808.1415, already captured) and the Giddings-Mangano short reply (arXiv:0808.4087, already captured) later dispute the completeness of. It is also the report that CERN's public FAQ (cern-lhc-overview.md, already captured) links to directly as "the full report" backing CERN's public safety claim -- making this LSAG report the load-bearing citation between CERN's lay-audience safety statement and the underlying physics literature.
+The LSAG report is the case's institutional verdict and the hub of its dependency chain: it is the document CERN points to as its safety justification, the document three national physics societies are said to have endorsed, and the document whose *argument structure* — not whose physics — Ord, Hillerbrand & Sandberg attack. Every branch of the casebook runs through it. It adopts Giddings & Mangano's accretion bound by citation rather than derivation, which is why the map distinguishes what LSAG asserts from what LSAG demonstrates.
+
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — derived-from: the cosmic-ray argument, its velocity/capture limitation, and the white-dwarf repair
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the official safety position on the black-hole branch
+- [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md) — evidence: the official safety position on the strangelet branch
+- [The Ord-Hillerbrand-Sandberg critique: safety arguments' own reliability](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) — evidence: the report whose reliability, as an argument, is the object of that critique
+- [The Plaga/Giddings-Mangano dispute over metastable black-hole risk](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) — evidence: the safety logic Plaga argues is incomplete
+- [cern-lhc-overview.md](./cern-lhc-overview.md) — compares-with: the lay-audience statement that delegates its authority to this report
+- [giddings-mangano-2008-astrophysical-implications-black-holes.md](./giddings-mangano-2008-astrophysical-implications-black-holes.md) — compares-with: the technical paper this report cites as reference [2] rather than re-deriving
 
 ## Extractable Value
 
@@ -41,4 +49,6 @@ As an official-institutional safety statement functioning also as a scientific r
 
 ## Recommended Next Action
 
-When kb/lhc/notes/ casebook work begins, write a stance-neutral note establishing the official/institutional safety position (working title candidate: "What did CERN's official safety review conclude, and on what basis?" or similar), attributing the institutional "no danger" conclusion to LSAG (this source) with an evidence link to this snapshot, and a derived-from or rationale link to Giddings & Mangano's arXiv:0806.3381 (giddings-mangano-2008-astrophysical-implications-black-holes.md, also in this collection) for the underlying accretion-bound mathematics this report cites but does not itself derive. That note is also the natural place to first cross-link to the later Plaga/Giddings-Mangano exchange (also captured in this collection) to represent the dissent side, once the casebook is far enough along to hold both positions in the same note.
+The casebook notes this ingest proposed now exist. All five LHC notes attribute the institutional "no danger" conclusion to LSAG and the underlying accretion mathematics to Giddings & Mangano, keeping the report's assertions distinct from its demonstrations.
+
+Outstanding: the report's claimed endorsement by the American Physical Society, the UK Institute of Physics, and the German Physical Society is asserted in CERN's FAQ but not captured from the endorsing bodies themselves. That chain is what the argument-reliability critique bears on most directly, so it is the cluster's most load-bearing uncaptured source.

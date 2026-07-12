@@ -25,7 +25,14 @@ Plaga proposes a third theoretical framework ("scenario 3") for the behavior of 
 
 ## Connections Found
 
-kb/lhc/notes/ is empty (per the task's kickoff briefing, no casebook notes exist yet in any case namespace). No connect discovery was run against casebook notes because there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/lhc/sources/, this source is one leg of a three-paper direct-exchange cluster: it is the paper that arXiv:0806.3381 (Giddings & Mangano's original "Astrophysical implications" paper, already captured in this collection under a distinct slug) implicitly targets in its own later-version updates, and it is the explicit target of arXiv:0808.4087 (Giddings & Mangano's short reply, also captured in this collection), which this paper's Section 7 appendix in turn rebuts. It is cited approvingly-but-critically by Ord, Hillerbrand & Sandberg (arXiv:0810.5515, also captured in this collection) as part of the broader methodological point that collider safety arguments rest on multiple independently fallible sub-arguments rather than being infallible per se, though ohs does not cite Plaga by name in the body text captured here -- that connection is inferential, based on shared subject matter and timing, not a direct citation, and should be verified against the ohs bibliography before being asserted as a citation relationship in casebook prose.
+Plaga is the case's canonical published physics dissent: a quantitatively argued paper accepting that Giddings & Mangano's calculations are correct while denying that their parameter-range assumptions are compelled, and proposing a microcanonical scenario he argues their astrophysical exclusion does not cover. Its role in the casebook is precisely that narrowness — the dispute it opens is about the *completeness* of the safety argument, not its arithmetic, and it is answered on the record by the Giddings-Mangano comment, which Plaga's own Section 7 appendix answers in turn.
+
+An earlier version of this ingest asserted that Ord, Hillerbrand & Sandberg cite this paper approvingly-but-critically. That edge is withdrawn as unverified: the OHS capture in this collection contains no citation of Plaga, and the casebook's OHS note relates the two only as adjacent branches of the map, not as a citation relationship. The two sources are related in kind (both dispute the safety case without disputing its physics), not by citation.
+
+- [The Plaga/Giddings-Mangano dispute over metastable black-hole risk](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) — derived-from: the microcanonical scenario and the exchange it provoked
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the principal published objection on the black-hole branch
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: where this objection attaches to the safety argument's dependency chain
+- [giddings-mangano-2008-comments-metastable-black-holes.md](./giddings-mangano-2008-comments-metastable-black-holes.md) — compares-with: the direct reply this paper's appendix rebuts
 
 ## Extractable Value
 
@@ -41,4 +48,6 @@ As a scientific paper, its most significant limitation is unreplicated status: I
 
 ## Recommended Next Action
 
-When kb/lhc/notes/ casebook work begins, write a stance-neutral note mapping the Plaga-vs-Giddings/Mangano exchange (working title candidate: "Is Giddings-Mangano's astrophysical exclusion of collider black-hole risk complete?" or similar), attributing the "residual risk from an unexamined parameter regime" position to Plaga (this source) and the "inconsistent formula application, conclusions remain robust" position to Giddings & Mangano (arXiv:0808.4087, also in this collection), each evidence-linked to its respective snapshot; consider deferring exact-passage attribution until the queued source-span-locator-type experiment (noted in the kickoff briefing) is run, since this is exactly the kind of technical back-and-forth where claim-to-passage precision would matter most.
+The casebook note mapping the Plaga/Giddings-Mangano exchange now exists, and it attributes each position to its holder as this ingest recommended. The source-span-locator experiment this ingest deferred to has since run: its result was the three-part citation convention (file link + prose locator + grounding-layer marker) now mandatory in `../notes/COLLECTION.md`, and the note's citations follow it.
+
+Nothing outstanding for this source.

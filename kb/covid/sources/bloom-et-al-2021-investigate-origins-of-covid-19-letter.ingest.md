@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: official-statement
 domains: [covid-origins, lab-leak, scientific-consensus, institutional-advocacy]
+standing:
+  evidential_role: commentary
+  review_process: editorial (Science correspondence); not peer-reviewed research
+  mandate: none — 18 scientists co-signing in their individual capacities, not speaking for their institutions
+  evidentiary_access: none of its own; the letter carries no new data or analysis. Its two load-bearing empirical claims (the "4 of 313 pages" figure; the characterisation of Tedros's remarks) are single-sourced to the WHO report and a WHO speech transcript
+  disclosed_interests: unknown — no conflict disclosures captured
+  uncertainty_convention: none in the technical sense; the letter makes a process claim ("hypotheses must be taken seriously until sufficient data") and deliberately takes no position on which origin hypothesis is correct
+  independence: signatories are self-selected — the letter does not say how they were recruited or whether others declined — so it is not a survey of virologist opinion and must not be read as one
 ---
 
 # Ingest: Investigate the origins of COVID-19
@@ -25,7 +33,11 @@ Published in Science on 14 May 2021, this short (~700-word) letter argues that b
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this letter is a natural hub-and-counterweight source: it directly cites and critiques the WHO-China joint report (already captured in this collection as who-2021-global-study-origins-sars-cov-2-china-part.md, per the concurrent zoonotic-side capture pass) by name and page count, making it the clearest available source for the specific "the report gave the lab hypothesis only 4 of 313 pages" claim. It is chronologically and argumentatively adjacent to Segreto & Deigin's BioEssays paper and Wade's Bulletin essay (both also captured in this pass) -- all three appeared within roughly the same six-week window in spring 2021 and jointly mark the period when lab-origin concern moved from fringe/independent-researcher territory into mainstream scientific and journalistic visibility. Unlike those two sources, however, this letter does not argue for lab origin -- it argues only for balanced investigation -- so a casebook note should not cite it as evidence "for" the lab hypothesis, only as evidence that credentialed mainstream scientists judged the question open.
+The Bloom letter is the case's standing-shift artifact: eighteen credentialed mainstream scientists, at Stanford, Harvard, MIT-adjacent and Fred Hutch institutions, publicly stating in Science that the lab hypothesis was not yet excludable and deserved investigation. Its casebook role is precisely bounded, and the boundary matters: **it does not argue for lab origin.** It argues that the question is open, and it does so partly by criticising the WHO-China report's imbalance — the source of the "4 of 313 pages" claim the official-assessments note attributes to it. A casebook note that cited this letter as evidence *for* the lab hypothesis would misread it.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the named critique of the WHO-China report's allocation of investigative attention
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: that mainstream scientists judged the question open in May 2021, distinct from any position on the answer
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the report this letter names and criticises
 
 ## Extractable Value
 
@@ -41,4 +53,6 @@ As an official/collective statement rather than a scientific paper, this letter'
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, this letter is a strong candidate primary source for a stance-neutral note on "was the origins investigation adequately balanced between hypotheses?" (a process question distinct from "which hypothesis is correct?") -- attributing the "4 of 313 pages" and investigation-fairness claims to these 18 named signatories with an evidence link to this snapshot, and a compares-with link to the WHO-China report snapshot (who-2021-global-study-origins-sars-cov-2-china-part.md) so a reader can check the page-count claim against the primary document. Also flag, per the Classification section above, whether this repo's `kb/sources/types/ingest-report.md` `source_type` enum should eventually add an `open-letter` or `scientific-appeal` value distinct from `official-statement` -- this is a candidate backlog item (type gap) for `backlog-to-commonplace.md` if more collectively-signed-appeal sources turn up in this or other cases.
+The casebook notes this ingest proposed now exist, and both respect the letter's boundary: it is cited for the claim that the question was open, never as evidence for lab origin.
+
+Outstanding: the `open-letter` / `scientific-appeal` genre this ingest flagged is still not in the shipped `source_type` enum, and this letter still sits under a nearest-fit `official-statement` — a value whose own Classification prose here says it does not describe the document. The ask is recorded in `backlog-to-commonplace.md`; the workaround stays visible in prose rather than being papered over.

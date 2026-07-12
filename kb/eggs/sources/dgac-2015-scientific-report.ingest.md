@@ -25,7 +25,11 @@ The 2015 DGAC's evidence-review report is the origin point of the "cholesterol i
 
 ## Connections Found
 
-kb/eggs/notes/ is empty -- no casebook notes exist yet in this case namespace, so no connect discovery was run. This ingest instead records prospective connections. This report is the necessary upstream companion to the sibling capture of the *2015-2020 Dietary Guidelines for Americans* (the final policy document, `dietary-guidelines-for-americans-2015-2020.md` in this same collection): the casebook's natural first institutional-cluster note is a direct before/after comparison of what the DGAC recommended on cholesterol versus what the final policy actually adopted, since the two diverge (the final policy retains cautionary language the DGAC's own "not a nutrient of concern" framing arguably supersedes). It also relates to the epidemiological evidentiary cluster already captured (Rong 2013, Drouin-Chartier 2020, Zhong 2019, Barnard 2019): the DGAC's cited rationale (no appreciable dietary-cholesterol-to-serum-cholesterol relationship, consistency with the 2013 AHA/ACC report) predates and is later complicated by Zhong 2019's 2019 JAMA finding of a positive dose-response association, and is later revisited more cautiously by the AHA's own 2019 science advisory (Carson et al., captured separately in this collection) -- a casebook note on the institutional cluster should track this chronology (2013 AHA/ACC -> 2015 DGAC -> 2015-2020 final policy -> 2019 Zhong -> 2019/2020 AHA advisory) rather than presenting the sources as simultaneous or mutually unaware.
+The DGAC report is where the cholesterol cap was actually abandoned on the evidence — "cholesterol is not a nutrient of concern for overconsumption" — and it is an advisory evidence review, not binding policy. That distinction is the casebook's load-bearing use of this source: the Secretaries were free not to adopt it verbatim, and did not. Reading the DGAC's headline and the final Dietary Guidelines' text as one event is the single most common way this episode is misdescribed, and the guideline note exists to keep them apart.
+
+- [The 2015 dropping of the dietary-cholesterol limit and how far each body went](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md) — derived-from: the DGAC's own framing, and its distance from the policy text that followed
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the institutional position that the dietary-cholesterol limit was not evidence-supported
+- [dietary-guidelines-for-americans-2015-2020.md](./dietary-guidelines-for-americans-2015-2020.md) — compares-with: the final policy text, which narrows this report's conclusion rather than adopting it
 
 ## Extractable Value
 
@@ -41,4 +45,6 @@ As an official-statement-classified evidence report (with the classification cav
 
 ## Recommended Next Action
 
-Write a stance-neutral casebook note mapping the institutional/guideline cluster's chronology on dietary cholesterol (2013 AHA/ACC -> this 2015 DGAC reversal -> the 2015-2020 final policy's partial retention of caution -> the 2019 Zhong JAMA finding -> the 2019/2020 AHA science advisory's more measured restatement), with an evidence link to this snapshot for the DGAC-stage claim and its exact rationale, and an explicit sub-claim documenting the Executive-Summary placement asymmetry as a fact about how the finding was communicated, separate from whether the finding itself was later borne out.
+The casebook notes this ingest proposed now exist. The guideline-reversal note maps the chronology and keeps the DGAC's advisory conclusion distinct from the policy text that followed it, including the Executive-Summary placement asymmetry as a fact about communication rather than about evidence.
+
+Nothing outstanding for this source.

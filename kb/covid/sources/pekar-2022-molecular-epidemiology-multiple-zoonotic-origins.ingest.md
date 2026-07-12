@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: scientific-paper
 domains: [covid-origins, zoonotic-hypothesis, molecular-clock, phylodynamics]
+standing:
+  evidential_role: primary-evidence
+  review_process: peer-reviewed research article (Science); received an erratum (2023-10-13) that is not captured or read here
+  mandate: none — academic research team
+  evidentiary_access: published early-pandemic genomic sequences; no direct sampling of an intermediate host. The paper's inference assumes the released early-sequence record is representative — an assumption complicated by Chinese control over what was released, which the paper's own text does not address as a limit on its inference
+  disclosed_interests: unknown — not captured in this ingest
+  uncertainty_convention: statistical confidence intervals and simulation-based inference; date estimates depend on the chosen phylodynamic rooting and simulation methods
+  independence: not independent of worobey-2022 (coordinated two-paper Science package, cross-referencing, overlapping authors) or of andersen-2020 (Garry, Holmes, Rambaut, Andersen on all three)
 ---
 
 # Ingest: The molecular epidemiology of multiple zoonotic origins of SARS-CoV-2
@@ -25,7 +33,13 @@ Pekar et al. use phylodynamic rooting methods combined with epidemic simulation 
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this paper is the molecular-clock/phylodynamic half of the coordinated two-paper Science package published alongside Worobey et al. 2022 (also captured in this ingest task) -- the papers explicitly cross-reference each other, and a casebook note should represent them as a coordinated pair. It extends the 2020 Andersen et al. genomic argument (also captured in this collection) with a specific, dated two-introduction model that postdates and refines that paper's more general "natural selection in an animal host or in early humans" framing. It also bears on the lab-leak-side dating arguments already captured in this collection (e.g., `bloom-et-al-2021-investigate-origins-of-covid-19-letter.md`, if that source discusses timing/molecular-clock questions) -- a future casebook note on when SARS-CoV-2 first emerged in humans should hold this paper's November 2019 two-introduction dating alongside any competing dating arguments from the lab-leak-side literature without adjudicating between them.
+Pekar 2022 is the molecular-clock half of a coordinated two-paper Science package with Worobey 2022; the papers cross-reference each other and share much of their author list, so the casebook represents them as a coordinated pair rather than as two independent lines of evidence. Its specific contribution to the map is a *dated* two-introduction model (lineages A and B, November 2019) that sharpens Andersen 2020's general "natural selection in an animal host or in early humans" framing into a testable timeline — and thereby also sharpens what the lab-leak side would have to displace.
+
+An earlier version of this ingest speculated that this paper bears on the Bloom letter's dating arguments, hedged with "if that source discusses timing" — it does not; the letter takes no position on molecular-clock dating. That edge is withdrawn as speculative.
+
+- [Whether the Huanan market was the pandemic's epicenter or an amplifier](../notes/huanan-market-epicenter-contested-joint.md) — evidence: the two-introduction molecular-clock dating that constrains when and how often the virus entered humans
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the zoonotic pole's phylodynamic argument
+- [worobey-2022-huanan-market-early-epicenter-covid19.md](./worobey-2022-huanan-market-early-epicenter-covid19.md) — compares-with: the spatial-epidemiological half of the same coordinated package, with a substantially overlapping author list
 
 ## Extractable Value
 
@@ -41,4 +55,6 @@ As a scientific paper making a phylodynamic/statistical inference, what was not 
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, write a stance-neutral note on the molecular-clock/phylodynamic case for (at least) two separate zoonotic introductions (working title candidate: "What does the Pekar et al. 2022 molecular-clock analysis conclude about the number and timing of SARS-CoV-2's zoonotic introductions, and what does that inference depend on?"), attributing the two-introductions dating and the paradox-resolution argument with an evidence link to this snapshot, cross-linked (compares-with) to the companion Worobey et al. 2022 paper for the spatial side of the same two-paper argument, and (rationale) to the 2020 Andersen et al. paper as the genomic-argument precursor this paper refines. The note should also state the shared-authorship relationship across all three zoonotic-cluster papers plainly, per the Limitations above, and should be positioned to later cross-link (compares-with, without adjudicating) against any lab-leak-side dating arguments once those are captured or connected.
+The casebook notes this ingest proposed now exist, state the shared-authorship relationship across the zoonotic cluster plainly, and treat this paper and Worobey 2022 as a coordinated pair rather than as independent evidence.
+
+Outstanding: the paper's erratum (Science, 2023-10-13) is neither captured nor read. Any claim in the casebook resting on this paper's specific numeric estimates is therefore uncorrected against it — a bounded but real provenance debt, since the erratum's scope is unknown to this KB.

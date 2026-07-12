@@ -25,7 +25,14 @@ Ord, Hillerbrand & Sandberg argue that scientific risk reports systematically co
 
 ## Connections Found
 
-kb/lhc/notes/ is empty (no casebook notes exist yet in this case namespace, per the kickoff briefing). No connect discovery was run against casebook notes for the same reason noted in the sibling Plaga and Giddings-Mangano ingests. Within kb/lhc/sources/, this paper is distinct in kind from the direct Plaga/Giddings-Mangano physics exchange: it does not dispute any specific calculation in either paper, and in fact praises Giddings & Mangano's (arXiv:0806.3381, already captured in this collection) multi-sub-argument structure as "a good example of how risks can be more effectively bounded through multiple sub-arguments." Its dissent is one level up -- about how confident anyone should be in *any* safety report's bottom-line probability claim, however well-constructed. This makes it a natural anchor for a separate casebook note about risk-communication and epistemic-humility methodology in the LHC case, distinct from (but cross-referenceable with) a note about the specific Plaga/Giddings-Mangano physics dispute. It cites Tegmark & Bostrom (2005) on anthropic corrections to the RHIC cosmic-ray safety argument, a citation that could itself become a future source-capture candidate if the casebook wants to cover the strangelet/vacuum-decay side of the LHC fears case in addition to the black-hole side.
+This paper is the case's second-order objection, and the casebook treats it as a distinct branch rather than as one more entry in the physics dispute: it does not contest any calculation in LSAG or Giddings & Mangano — it praises the latter's multi-sub-argument structure — but argues that a safety report's bottom-line probability is conditional on the report's own argument being sound, so that the probability of an error in the argument dominates the stated risk bound. That is an attack on the *reliability of the safety argument*, which is why it attaches to every branch of the map at once and not to any single physical claim.
+
+Its citation of Tegmark & Bostrom (2005) on anthropic corrections to the cosmic-ray argument remains an uncaptured source in this collection; the casebook carries it as a declared gap.
+
+- [The Ord-Hillerbrand-Sandberg critique: safety arguments' own reliability](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) — derived-from: the argument-reliability critique in full
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the objection that attaches to the safety case as a whole rather than to a physical claim within it
+- [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md) — evidence: the same second-order objection as it bears on the strangelet branch
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the critique of what a dependency chain's bottom-line number can be taken to mean
 
 ## Extractable Value
 
@@ -41,4 +48,8 @@ As a conceptual essay applying a formal probabilistic framework to a case study,
 
 ## Recommended Next Action
 
-When kb/lhc/notes/ casebook work begins, write a separate stance-neutral note on risk-communication/epistemic-humility methodology in the LHC case (working title candidate: "How much should the LHC safety reports' stated probabilities be trusted?"), distinct from the direct Plaga-vs-Giddings/Mangano physics-dispute note proposed in the sibling ingests, evidence-linking this source as the "argument-soundness discount" position and cross-referencing (not merging) it with the physics-dispute note once both exist. Consider also whether this paper's theory/model/calculation framework is worth a transferable methodology note in the global kb/notes/ layer for how this KB itself represents confidence in contested quantitative claims across all three cases -- flag as a candidate for the backlog protocol if it proves useful beyond this one source.
+The casebook note this ingest proposed now exists as a separate branch of the map, cross-referenced with — not merged into — the physics dispute, as recommended.
+
+Outstanding: this paper's citation of Tegmark & Bostrom (2005) on anthropic corrections to the cosmic-ray safety argument is an uncaptured source, and it matters more than a routine reference would: an anthropic-selection objection bears on the cosmic-ray argument's evidential force in a way none of the captured physics sources address.
+
+The paper's theory/model/calculation framework was separately considered as a candidate transferable methodology note for the global `kb/notes/` layer; it has not been written, and remains a live candidate rather than a settled decline.

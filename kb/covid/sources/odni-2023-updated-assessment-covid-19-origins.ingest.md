@@ -5,6 +5,14 @@ ingested: "2026-07-09"
 type: ../../sources/types/ingest-report.md
 source_type: official-statement
 domains: [covid-origins, intelligence-assessment, government-report, us-policy]
+standing:
+  evidential_role: adjudicative
+  review_process: internal — coordinated by ODNI / National Intelligence Council
+  mandate: US intelligence community assessment, undertaken at presidential request and released under sustained congressional pressure
+  evidentiary_access: classified intelligence reporting, by design not independently checkable; the document acknowledges this asymmetry only indirectly, through confidence hedging, rather than as a stated limit on epistemic access. Information cutoff is August 2021, so it does not incorporate roughly two years of subsequent evidence
+  disclosed_interests: a body with an acknowledged political stake (see mandate). Its text states China "continues to hinder the global investigation" and characterises Beijing's motives — framing that is the IC's own assessment, not established fact
+  uncertainty_convention: the most explicit in this cluster — element-by-element confidence levels (four elements plus the National Intelligence Council favour natural exposure at low confidence; the FBI favours a lab-associated incident at moderate confidence; the CIA is undecided), with the disagreement attributed to differing evidentiary weighting rather than to differing evidence
+  independence: the same analytic product as odni-2021, released at greater depth — the two are not independent assessments
 ---
 
 # Ingest: Updated Assessment on COVID-19 Origins (ODNI, declassified June 2023)
@@ -25,7 +33,15 @@ ODNI's June 2023 declassified document is the fuller declassified release of the
 
 ## Connections Found
 
-kb/covid/notes/ is empty (no casebook notes exist yet in this case namespace). No connect discovery was run against casebook notes since there is nothing yet to connect to; this ingest instead records prospective connections for when casebook notes are written. Within kb/covid/sources/, this document is the paired companion to `odni-2021-unclassified-summary-covid-19-origins.md` -- this capture confirmed by direct text comparison that the 2021 unclassified summary's full text is verbatim-identical to this 2023 document's Key Takeaways section, meaning the two are not independent assessments but the same underlying analytic product released at two different declassification depths. Together they stand in direct tension with `who-2021-global-study-origins-sars-cov-2-china-part.md` (also in this collection): where the WHO-China joint report rates a laboratory incident "extremely unlikely," the ODNI assessment describes a divided IC in which one element rates a lab-associated incident plausible at moderate confidence and three elements cannot rule it out. A future casebook note comparing institutional verdicts would need to represent this disagreement without resolving it -- including the fact that the two institutions were assessing overlapping but not identical evidence bases and operating under different epistemic norms (WHO's qualitative Likert-style pathway ranking vs. IC's confidence-graded, element-by-element vote count).
+The ODNI assessment is the case's institutional counterweight to WHO, and the casebook's use of it turns on *how it is internally structured*: it does not speak with one voice. Four IC elements plus the National Intelligence Council favour natural exposure at low confidence, one (FBI) favours a lab-associated incident at moderate confidence, one (CIA) cannot decide, and the assessment says the disagreement stems from differing evidentiary weighting rather than from differing evidence. Held against WHO-China's "extremely unlikely" verdict on the lab pathway, this is the sharpest institutional disagreement in the case — and it is a disagreement between bodies with different mandates, different access, and different uncertainty conventions (WHO's qualitative pathway ranking versus the IC's confidence-graded, element-by-element vote), which the map records rather than resolves.
+
+It is also the one assessment produced by a body with an acknowledged political stake: undertaken at presidential request, released under sustained congressional pressure.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the element-by-element split and its stated cause
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the US intelligence community's divided verdict
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — evidence: the IC's judgment that the genomic features are not diagnostic either way
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the institutional verdict this one contradicts, under a different mandate and evidentiary access
+- [odni-2021-unclassified-summary-covid-19-origins.md](./odni-2021-unclassified-summary-covid-19-origins.md) — compares-with: the earlier, shallower declassification of this same product
 
 ## Extractable Value
 
@@ -42,4 +58,6 @@ As a declassified intelligence product, its central limitation for casebook purp
 
 ## Recommended Next Action
 
-When kb/covid/notes/ casebook work begins, write a stance-neutral note representing the US intelligence community's position as internally divided (working title candidate: "What does the US intelligence community's declassified assessment say about SARS-CoV-2's origin, and how divided is it?"), attributing the four-vs-one-vs-three element split and confidence levels to this source with an evidence link to this snapshot, a compares-with link to `odni-2021-unclassified-summary-covid-19-origins.md` (documenting they are the same underlying product), and a see-also or compares-with link to `who-2021-global-study-origins-sars-cov-2-china-part.md` for the explicit institutional-verdict divergence (WHO-China "extremely unlikely" vs. IC "plausible, one element moderate-confidence lab-associated") that a casebook root note will likely need to hold as an unresolved tension rather than adjudicate.
+The casebook notes this ingest proposed now exist. The official-assessments note represents the IC as internally divided, attributes the element-by-element split and confidence levels to this source, and holds the WHO-China divergence as an unresolved tension rather than adjudicating it.
+
+Nothing outstanding for this source.
