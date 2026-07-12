@@ -21,7 +21,7 @@ Within the egg/cholesterol case, the diabetic subgroup is a distinct sub-questio
 Both meta-analyses attach explicit caution to their own subgroup findings rather than leaning on them:
 
 - Rong 2013: "These subgroup results should be interpreted with caution, because only a few studies focused on diabetic participants and particular stroke subtypes" ([Rong 2013](../sources/rong-2013-egg-chd-stroke-dose-response-meta-analysis.md), Discussion, verbatim). The paper's "what this study adds" box still records the diabetic-CHD elevation as a finding worth flagging.
-- Drouin-Chartier 2020 reports "evidence of considerable heterogeneity existed between studies" in the diabetic subgroup ([Drouin-Chartier 2020](../sources/drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md), Results, verbatim).
+- Drouin-Chartier 2020 reports "Evidence of considerable heterogeneity existed between studies" in the diabetic subgroup ([Drouin-Chartier 2020](../sources/drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md), Results, verbatim).
 
 Rong 2013 also offers, in its own voice, a candidate mechanism for why diabetics specifically might differ (apolipoprotein E/C-III dysregulation and insulin resistance affecting cholesterol transport) — recorded here as the paper's proposed explanation, per its Discussion (paraphrase layer), not as an established causal account.
 
