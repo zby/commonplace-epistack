@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (dgac-2015-scientific-report.pdf, 436pp) is the authoritative capture. It was not read page-by-page via the Read tool (436pp exceeds sensible context use per kb/instructions/capture-long-documents.md); instead it was extracted mechanically with `pdftotext -layout` to a scratch text file, then the extracted text was grepped for every 'cholesterol' occurrence (84 hits) and the surrounding text around each was read to locate and verify the load-bearing passage. This markdown file quotes verbatim the single passage that matters for this case (Part D, Chapter 1, Question 2's cholesterol conclusion, report pp.57-58 / PDF page ~71) plus its immediate before/after context (the saturated fat conclusion that precedes it and the question framing), gives the report's own table-of-contents structure, and gives an own-words summary of where else 'cholesterol' appears (all biomarker-table/appendix references, not additional conclusions). The Executive Summary (report pp.1-7) and the remaining ~350 pages covering other topics (sodium, added sugars, dietary patterns, physical activity, sustainability, etc.) were not read in full; they are out of scope for this ingest, which targets only the cholesterol conclusion and its context. For the full report, read the PDF or the full extracted text (not committed to the KB)."
 type: ../../sources/types/snapshot.md
-tags: [official-statement, guideline-report, government-report]
+genre: advisory-committee-report
+tags: [eggs, guidelines, guideline-report, government-report]
 ---
 
 # Scientific Report of the 2015 Dietary Guidelines Advisory Committee

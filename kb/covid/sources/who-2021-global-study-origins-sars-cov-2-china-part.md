@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (who-2021-global-study-origins-sars-cov-2-china-part.pdf, 120pp, downloaded from who.int) is the authoritative capture. Mechanical extraction via pdftotext -layout, then targeted reading of the extracted text file (not the raw PDF) to locate load-bearing passages, per kb/instructions/capture-long-documents.md. This markdown file is a structured summary, not a verbatim transcript: it quotes the four-pathway likelihood ranking and the laboratory-incident and intermediate-host conclusions verbatim (short passages), gives brief own-words summaries per section, and preserves the full section/heading structure. Figures, tables, and most of the underlying epidemiological/genomic data annexes (pp. 21-110 approx., including Annexes A-E) were not read in detail -- see the PDF for exact content there. The document's own executive-summary caveats (28-day on-the-ground mission period, limited time for full review of the 174 case dataset, no firm conclusion on the Huanan market's role) are captured; a separate, well-known caveat -- WHO Director-General Tedros Ghebreyesus's own public reservations about the report's data access and lab-hypothesis coverage -- is NOT in this PDF (it was a separate press statement) and is not captured here."
 type: ../../sources/types/snapshot.md
-tags: [official-statement, government-report, who-international-body]
+genre: government-report
+tags: [covid, origins-debate, government-report, who-international-body]
 ---
 
 # WHO-convened Global Study of Origins of SARS-CoV-2: China Part

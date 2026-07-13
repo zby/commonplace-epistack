@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Captured as arXiv:0808.4087v1 (sole version, 29 Aug 2008; 3 pages of body text). The PDF (sibling file, same slug) is the verbatim, authoritative capture of the full paper; this markdown file is a structural/navigational companion -- bibliographic metadata, the abstract quoted verbatim, section structure, and paraphrase, not a substitute for the PDF."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper, arxiv-preprint, physics-preprint]
+genre: scientific-paper
+tags: [arxiv-preprint, physics-preprint]
 ---
 
 # Comments on claimed risk from metastable black holes

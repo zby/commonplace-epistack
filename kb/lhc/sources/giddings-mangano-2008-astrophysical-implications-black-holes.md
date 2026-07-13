@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (giddings-mangano-2008-astrophysical-implications-black-holes.pdf, 97pp, arXiv:0806.3381v2) is the authoritative capture. Given the paper's length, per capture-strategy guidance only a subset was read via the Read tool: pages 1-10 (title/abstract/table of contents/introduction/start of section 2) and pages 50-53 (section 9, summary and conclusions, in full) — roughly 14 of 97 pages. Sections 3-8 and the appendices (technical derivations of accretion physics, stopping physics, and production-rate calculations) were NOT read and are represented here only by their table-of-contents headings, not summarized in prose. This markdown file quotes the abstract and headline conclusion verbatim and gives an own-words summary of what was read; it is not a full transcript or a complete section-by-section summary. For the full technical argument, read the PDF."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper]
+genre: scientific-paper
+tags: [arxiv-preprint, physics-preprint]
 ---
 
 # Astrophysical Implications of Hypothetical Stable TeV-Scale Black Holes

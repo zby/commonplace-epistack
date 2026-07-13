@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "bmj.com blocks automated fetches with a Cloudflare JS challenge (curl to https://www.bmj.com/content/346/bmj.e8539 and its full.pdf variant both returned HTTP 403 'Just a moment...' pages). Retrieved the identical open-access full text instead via PubMed Central (PMCID PMC3538567, confirmed by NCBI ID-converter against DOI 10.1136/bmj.e8539; oa.fcgi records this article as CC BY-NC) using Europe PMC's PDF render endpoint (https://europepmc.org/articles/PMC3538567?pdf=render). The sibling PDF (rong-2013-egg-chd-stroke-dose-response-meta-analysis.pdf, 13pp) is the authoritative capture; it was converted to plain text with pdftotext -layout and read in full via the Read tool (two passes covering all 13 pages, including both data tables). This markdown file quotes the abstract, the headline results paragraph, the 'what this study adds' box, and the conclusions verbatim (wording and the effect-size figures are load-bearing), gives the full section structure, and summarizes the rest in the capturing agent's own words. Table 2 (per-study relative risks) and the bibliography are not reproduced here -- see the PDF for the full per-cohort detail."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper, meta-analysis, open-access]
+genre: meta-analysis
+tags: [eggs, epidemiology, meta-analysis, open-access]
 ---
 
 # Egg consumption and CHD/stroke: dose-response meta-analysis (Rong 2013)

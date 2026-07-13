@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Captured as arXiv:0810.5515v1 (sole version, 30 Oct 2008; 18-page PDF). The PDF (sibling file, same slug) is the verbatim, authoritative capture of the full paper; this markdown file is a structural/navigational companion -- bibliographic metadata, the abstract quoted verbatim, full section structure, and per-section paraphrase, not a substitute for the PDF."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper, arxiv-preprint, philosophy-of-science-preprint]
+genre: conceptual-essay
+tags: [arxiv-preprint, risk-methodology, philosophy-of-science-preprint]
 ---
 
 # Probing the Improbable: Methodological Challenges for Risks with Low Probabilities and High Stakes

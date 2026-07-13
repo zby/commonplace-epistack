@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: web-fetch
 capture_note: "Original target URL https://home.cern/science/accelerators/large-hadron-collider/safety-lhc returns HTTP 404; CERN's safety/black-hole content now lives as two FAQ accordion entries on this general LHC overview page (verified against raw HTML, since the default WebFetch summarization pass silently dropped the JS-rendered accordion panels on first capture). This snapshot captures those two safety-relevant FAQ entries verbatim, plus the general page's narrative/spec sections. It does NOT capture the other ~14 non-safety FAQ accordion items on the same page (naming, goals, design history, cost, power, luminosity, etc.) — omitted as out of scope for this case."
 type: ../../sources/types/snapshot.md
-tags: [web-page]
+genre: practitioner-report
+tags: [web-page, lhc]
 ---
 
 # The Large Hadron Collider

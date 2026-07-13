@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: web-fetch
 capture_note: "PDF download blocked in this environment: pmc.ncbi.nlm.nih.gov serves a proof-of-work interstitial (1.8KB HTML stub) and onlinelibrary.wiley.com (both the abstract-page epdf link and the Semantic-Scholar-resolved pdfdirect link) return a Cloudflare challenge page (403) to non-browser clients; the NCBI OA web service confirms the article is CC BY licensed (PMC7744920) but its FTP open-access package was not reachable over HTTPS from this environment either. Substituted authoritative artifact: the sibling file segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.xml is the NLM/JATS full-text XML fetched from the Europe PMC REST API (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7744920/fullTextXML), which is the publisher-supplied open-access full text (Wiley, CC BY 4.0). This markdown file follows the extraction-layer procedure in kb/instructions/capture-long-documents.md rather than reproducing the paper's full body verbatim: it quotes the abstract verbatim, preserves the full section-heading structure, gives own-words summaries per section, and promotes only a handful of short passages to verbatim quotation where the exact wording is load-bearing (the paper's central thesis sentence, its key disputed claims about the furin cleavage site and codon usage, and its direct quotes from and rebuttals of Andersen et al. 2020's 'Proximal Origin' paper). The references list (~68 numbered citations plus ~24 lettered footnotes) and three figure images (sequence-alignment diagrams) were not reproduced -- see the XML sibling for the full reference list and figure captions."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper]
+genre: scientific-paper
+tags: [covid, lab-origin]
 ---
 
 # The genetic structure of SARS-CoV-2 does not rule out a laboratory origin

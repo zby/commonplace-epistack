@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (odni-2023-updated-assessment-covid-19-origins.pdf, 18pp, downloaded from dni.gov) is the authoritative capture. Mechanical extraction via pdftotext -layout, then targeted reading of the extracted text file to locate load-bearing passages, per kb/instructions/capture-long-documents.md. This markdown file quotes the full 'Key Takeaways' section verbatim (short, ~500-word passage -- it is the document's own headline summary) and gives own-words summaries of the body sections (the case-for-natural-origin and case-for-lab-incident arguments, pp.5-9 approx.) with a few short additional verbatim quotes. Appendices (lexicon, methodology detail, outside-expert comments, ~pp.10-18) were scanned for named-agency attribution but not otherwise read in full -- see the PDF."
 type: ../../sources/types/snapshot.md
-tags: [official-statement, government-report, intelligence-assessment]
+genre: intelligence-assessment
+tags: [covid, origins-debate, government-report, intelligence-assessment]
 ---
 
 # Updated Assessment on COVID-19 Origins

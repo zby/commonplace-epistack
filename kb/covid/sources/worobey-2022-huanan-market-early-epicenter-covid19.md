@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Sibling PDF (worobey-2022-huanan-market-early-epicenter-covid19.pdf, 17pp, downloaded from the PMC Open Access Subset via the AWS-hosted PMC OA dataset, PMCID PMC9348750) is the authoritative capture. The PDF's text layer is not machine-extractable -- pdftotext (both -layout and raw modes) returns almost no body text, only page-furniture strings (\"First release\", page numbers), apparently a font-encoding issue specific to this Science 'first release' typeset PDF. Body text for this snapshot was instead extracted from the PMC HTML article page (https://pmc.ncbi.nlm.nih.gov/articles/PMC9348750/), which renders the full text server-side and was mechanically stripped of HTML tags before reading (tags stripped, HTML entities decoded, output read via the Read tool in offset chunks -- never the raw HTML). The PDF remains the authoritative artifact for figures, tables, and page-precise citation; the HTML-derived text is the source for all verbatim quotes and section content below. Licensing: Copyright 2022 The Authors, distributed under a Creative Commons Attribution License 4.0 (CC BY) -- open access, exclusive licensee AAAS. Note: this article received a correction (Science 2024 Mar 14;383(6688):eadp1133); the correction itself was not captured or read for this snapshot."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper]
+genre: scientific-paper
+tags: [covid, zoonosis]
 ---
 
 # The Huanan Seafood Wholesale Market in Wuhan was the early epicenter of the COVID-19 pandemic

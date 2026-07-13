@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Short document (2 pages); the sibling PDF (odni-2021-unclassified-summary-covid-19-origins.pdf, downloaded from dni.gov) is the authoritative capture. Extracted via pdftotext, then read in full via the Read tool (no chunking needed at this length). Given the document's brevity and that it is a US government public-domain unclassified release, the body below reproduces its full text verbatim rather than paraphrasing, consistent with the capture-long-documents.md public-domain exception for texts this short and non-copyrighted; it is still marked here as a full verbatim capture rather than an extraction-layer summary."
 type: ../../sources/types/snapshot.md
-tags: [official-statement, government-report, intelligence-assessment]
+genre: intelligence-assessment
+tags: [covid, origins-debate, government-report, intelligence-assessment]
 ---
 
 # Unclassified Summary of Assessment on COVID-19 Origins

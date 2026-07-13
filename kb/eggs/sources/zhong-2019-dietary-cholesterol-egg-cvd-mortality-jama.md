@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: web-fetch
 capture_note: "JAMA's own article page and PDF (jamanetwork.com/journals/jama/fullarticle/2728487 and its /articlepdf/ variant) both returned HTTP 403 to automated fetch -- paywalled/bot-blocked, consistent with the task brief's expectation that only the abstract is free there. Europe PMC's OA-status API confirms PMC6439941 is NOT Open Access (idIsNotOpenAccess) and its metadata records hasPDF:N -- no downloadable PDF exists for this article anywhere in PMC or Europe PMC, so no sibling PDF is captured (contrast the PDF-first pattern used elsewhere in this collection). The PMC HTML full-text page (https://pmc.ncbi.nlm.nih.gov/articles/PMC6439941/, 200 OK, ~245KB) is the fullest publicly viewable copy and is the basis for this capture: it was stripped of markup and read as plain text, not loaded into context as raw HTML. This file quotes verbatim the Abstract, Key Points box, the paper's final Conclusions section, the Funding/Role-of-Funder statement, and the Conflict of Interest disclosure -- all short, load-bearing, and copyright-sensitive passages -- and gives own-words summaries of Methods, Results structure, Discussion, and Limitations rather than reproducing them verbatim (this is a copyrighted AMA/JAMA publication, so full-verbatim reproduction is deliberately avoided per the copyrighted-press-content treatment in the capture procedure, even though this is a scientific paper not press content). Figures, tables, and the eAppendix/eTables in the online Supplement were not read."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper, paywalled-partial]
+genre: scientific-paper
+tags: [eggs, epidemiology, paywalled-partial]
 ---
 
 # Dietary Cholesterol or Egg Consumption and Incident Cardiovascular Disease and Mortality

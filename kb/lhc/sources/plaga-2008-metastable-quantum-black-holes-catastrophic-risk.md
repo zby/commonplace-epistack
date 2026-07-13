@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Captured as arXiv:0808.1415v3 (the final revision, 9 Aug 2009), which is what the arXiv abstract page now serves and what Giddings-Mangano's reply (arXiv:0808.4087) responds to in substance. v3 folds in Plaga's reply to that Giddings-Mangano comment as an appendix (Section 7) and a further appendix responding to a related Casadio-Fabi-Harms preprint (Section 8); the original v1 (10 Aug 2008) lacked both appendices. The PDF (sibling file, same slug) is the verbatim, authoritative capture of the full 19-page paper; this markdown file is a structural/navigational companion -- bibliographic metadata, the abstract quoted verbatim, the section/subsection structure, and brief per-section paraphrase, not a substitute for the PDF. Do not treat this markdown file's summaries as citable in place of the PDF text."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper, arxiv-preprint, physics-preprint]
+genre: scientific-paper
+tags: [arxiv-preprint, physics-preprint]
 ---
 
 # On the potential catastrophic risk from metastable quantum-black holes at particle colliders

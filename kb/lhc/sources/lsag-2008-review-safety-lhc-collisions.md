@@ -5,7 +5,8 @@ captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (lsag-2008-review-safety-lhc-collisions.pdf, 22pp, arXiv:0806.3414v1) is the authoritative capture, read in full via the Read tool in two passes (pages 1-20, then 21-22). This markdown file is a structured summary, not a verbatim transcript: it quotes the abstract verbatim and the headline safety conclusions/cosmic-ray comparison figures exactly where wording is load-bearing, and gives brief own-words summaries per section plus the full section/appendix heading structure and bibliography count. For the full argument and figures, read the PDF."
 type: ../../sources/types/snapshot.md
-tags: [academic-paper, official-statement]
+genre: commissioned-safety-review
+tags: [lhc, lsag]
 ---
 
 # Review of the Safety of LHC Collisions
