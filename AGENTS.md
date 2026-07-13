@@ -62,7 +62,7 @@ Each has its own `sources/` (captured material) and `notes/` (the casebook) coll
 
 **Status as of this writing (2026-07-12).** All three cases have been sourced and mapped, and the repo has been migrated onto the current Commonplace release. LHC has full coverage (9 sources, 6 casebook notes + root); COVID (10 sources, 4 notes) and eggs (8 sources, 4 notes + root) are mapped but COVID has the most room to grow relative to its richness. Both queued first experiments have run and are logged in `backlog-to-commonplace.md`: the provenance/source-span test produced the three-part citation convention now in each case's `notes/COLLECTION.md`, and the silently-averaged experiment (`kb/work/silently-averaged-experiment/`) returned "drift confirmed, in a refined form" (register drift, not verdict-copying).
 
-**Current work — start at `kb/work/post-commonplace-upgrade/README.md`.** That open workshop is the live next-work entry point and supersedes `kb/work/state-and-next-steps-2026-07-12.md` as a to-do list (the older note remains valid as a standing analysis, but its "blocked on environment setup" gating reflects one container that lacked `../commonplace`, not a standing fact). It splits post-upgrade work into Track A (the neutrality instrument and the frozen 2×2 factorial) and Track B (source metadata and ingest compatibility).
+**Current work — start at `kb/work/rebuild-from-scratch/README.md`.** Phase 0 (2026-07-13) refreshed the install surface: `commonplace-init`, ADR 045 source types synced, ADR 052 freshness commands confirmed. Next: Phase 1 archive downstream artifacts, then Phase 2 source `genre` migration. The superseded `kb/work/post-commonplace-upgrade/` workshop remains as historical evidence (Track B inventory, Track A factorial failure record).
 
 **Environment.** The Commonplace tooling (`kb/commonplace/`, `kb/types/`, the `commonplace-*` CLI, `cp-skill-*`) is gitignored and regenerable — a freshly cloned container has none of it until `../commonplace` is present and init is rerun. **Check before concluding you are blocked**: `command -v commonplace-validate` and `ls kb/types/` settle it in one call. When the tooling is present, validation, the review system, and the shipped type/enum surface are all available.
 
@@ -95,7 +95,7 @@ For the full model, read `kb/commonplace/reference/navigation.md`. In short: use
 
 Entry points:
 
-- `kb/work/post-commonplace-upgrade/README.md` — **the current next-work entry point.** The open workshop; start here to find what is in flight and what is done.
+- `kb/work/rebuild-from-scratch/README.md` — **the current next-work entry point.** From-scratch casebook rebuild on current Commonplace (Phase 0 complete).
 - Each case's `notes/COLLECTION.md` — the dialectical contract governing that casebook, including the `## Review` section used as its collection-conformance gate
 - `kb/commonplace/reference/README.md` — shipped Commonplace documentation entry point
 
