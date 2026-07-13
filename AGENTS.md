@@ -95,7 +95,7 @@ For the full model, read `kb/commonplace/reference/navigation.md`. In short: use
 
 Entry points:
 
-- `kb/work/rebuild-from-scratch/README.md` — **the current next-work entry point.** From-scratch casebook rebuild on current Commonplace (Phase 0 complete).
+- `kb/work/rebuild-from-scratch/README.md` — **the current next-work entry point.** From-scratch casebook rebuild (Phases 0–2 complete; Phase 3 casebook rebuild). Execution authority: `kb/work/rebuild-from-scratch/plan.md`.
 - Each case's `notes/COLLECTION.md` — the dialectical contract governing that casebook, including the `## Review` section used as its collection-conformance gate
 - `kb/commonplace/reference/README.md` — shipped Commonplace documentation entry point
 
