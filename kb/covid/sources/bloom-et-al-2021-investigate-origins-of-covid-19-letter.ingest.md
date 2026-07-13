@@ -32,7 +32,7 @@ Published in Science on 14 May 2021, this short (~700-word) letter argues that b
 
 ## Connections Found
 
-The "investigate both, adjudicate neither" process letter — both hypotheses viable, WHO report page-count imbalance critique. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) and [Official assessments disagree on COVID origins](../notes/official-assessments-disagree-on-covid-origins.md). Its durable role is source-to-source critique of WHO-China scrutiny balance, not substantive lab-origin evidence.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -47,6 +47,8 @@ The "investigate both, adjudicate neither" process letter — both hypotheses vi
 As an official/collective statement rather than a scientific paper, this letter's clearest limitation for casebook purposes is that it contains no new evidence, data, or argument about which origin hypothesis is more likely -- it is entirely a process claim, and a casebook note should not cite it as supporting the substantive lab-origin case (that role belongs to Segreto & Deigin or Wade, also in this capture batch). Second, the letter's own citations for its two most load-bearing empirical claims -- the "4 of 313 pages" figure and the characterization of Tedros's remarks -- are single-source (the WHO report itself, and an untitled WHO speech transcript respectively); this ingest has not independently verified either citation's accuracy against the primary documents beyond noting the WHO report is separately captured in this collection for cross-checking. Third, this is a self-selected group of signatories (the letter does not describe how signatories were recruited or whether others were approached and declined), so it should not be read as representing a survey or poll of virologist opinion generally -- a casebook note asserting broader "many mainstream scientists agreed" should look for corroborating evidence beyond this one letter's signatory count.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: the `open-letter` / `scientific-appeal` genre this ingest flagged is still not in the shipped `source_type` enum, and this letter still sits under a nearest-fit `official-statement` — a value whose own Classification prose here says it does not describe the document. The ask is recorded in `backlog-to-commonplace.md`; the workaround stays visible in prose rather than being papered over.

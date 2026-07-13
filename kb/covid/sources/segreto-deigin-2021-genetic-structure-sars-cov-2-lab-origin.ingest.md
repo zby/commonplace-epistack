@@ -32,7 +32,7 @@ This is the central peer-reviewed paper making the case that SARS-CoV-2's geneti
 
 ## Connections Found
 
-The captured peer-reviewed lab-hypothesis genomic counter-reading — site-directed mutagenesis equally consistent with the same RBD and furin features. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) and [Furin cleavage site and genomic features contested joint](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md). Its durable role is the direct rebuttal pole in the sharpest contested genomic joint.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -48,6 +48,9 @@ As a scientific paper making an evidentiary argument primarily from sequence-com
 
 ## Recommended Next Action
 
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
+
+The casebook's furin note now exists, and Andersen et al. 2020 — the paper this one rebuts section by section — is captured, so the note represents the exchange from both primary sources rather than from one side.
 
 Outstanding: the published rebuttal by Tyshkovskiy & Panchin is uncaptured. The exchange as captured therefore runs Andersen → Segreto & Deigin and stops; capturing the reply would make the back-and-forth symmetrical, which matters here because the asymmetry currently leaves the lab-side paper with the last word in the captured record — an artifact of what was captured, not of the literature.
 

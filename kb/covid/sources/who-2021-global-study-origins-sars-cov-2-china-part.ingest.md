@@ -32,7 +32,7 @@ The joint WHO-China report is the earliest and most access-privileged formal ori
 
 ## Connections Found
 
-WHO-China joint study — four-pathway ranking (lab "extremely unlikely"), market caveats, and engineering scoped out second-hand. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md), the institutional map [Official assessments disagree on COVID origins](../notes/official-assessments-disagree-on-covid-origins.md), the market joint [Huanan market epicenter contested joint](../notes/huanan-market-epicenter-contested-joint.md), and the furin joint [Furin cleavage site and genomic features contested joint](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md). Its durable role is the most confident official zoonotic ranking the casebook maps against later divided assessments.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -47,6 +47,8 @@ WHO-China joint study — four-pathway ranking (lab "extremely unlikely"), marke
 As an official-institutional document, its central limitation for casebook purposes is that it is not an independent investigation: it was a joint mission whose composition, access, and (per widely reported contemporaneous criticism not captured in this snapshot) data-sharing terms were negotiated with the Chinese government, the same government whose territory, records, and personnel were under investigation. The report's own text does not disclose the negotiation terms; a casebook note relying on this source for the "how independent was this investigation" question would need a separate source for that context (e.g. press coverage or the WHO Director-General's own public reservations about the report, which per this ingest's capture_note is a known but separately-sourced caveat not present in this PDF). Second, the report's laboratory-incident "extremely unlikely" conclusion rests substantially on cooperation-dependent inputs -- lab records, staff serology, and self-reported absence of pre-outbreak coronavirus work -- provided by the same Wuhan institutions under investigation, which the report does not flag as a limitation on its own reasoning even though it is methodologically significant. Third, this is a preliminary "phase 1" document by its own framing (it proposes phase-2 studies); a casebook note should not treat its 2021 rankings as WHO's final or only position, especially since the later SAGO report explicitly revisits and internally disputes continuing to prioritize the lab-pathway question.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source itself. The report's own unresolved questions — above all the market's role — are answered, or contested, by later sources already captured here.

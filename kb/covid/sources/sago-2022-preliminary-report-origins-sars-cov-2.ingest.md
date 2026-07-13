@@ -32,7 +32,7 @@ SAGO's first preliminary report (June 2022) reviews evidence accumulated since t
 
 ## Connections Found
 
-WHO SAGO preliminary report — lab pathway unevaluated for lack of new data, with named three-member dissent from reopening. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) and [Official assessments disagree on COVID origins](../notes/official-assessments-disagree-on-covid-origins.md). Its durable role is a third official posture — neither WHO-China's "extremely unlikely" nor ODNI's divided IC — plus internal WHO disagreement on record.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -47,6 +47,8 @@ WHO SAGO preliminary report — lab pathway unevaluated for lack of new data, wi
 As with the WHO-China report, this document's central limitation for casebook purposes is that it reviews rather than independently generates most of its evidence -- the new serology and environmental-detection data it discusses were provided by Chinese scientists and various national laboratories, and SAGO's text notes it has "requested further information" without yet receiving or fully evaluating it, meaning the report's own most consequential passages describe unresolved evidentiary review rather than settled findings. Second, though the report's dissent footnote is a valuable transparency artifact, it recording only three named members' reasoning against continued lab-pathway study does not tell a reader anything about how the remaining SAGO majority weighed the same evidence -- the report states the majority position and the minority's stated reason but not the majority's countervailing reasoning in comparable named detail, an asymmetry a casebook note should not silently resolve in favor of the majority. Third, this is SAGO's first report (June 2022); this KB has not captured any later SAGO report, so this snapshot should not be treated as SAGO's current or final position without checking for subsequent releases -- flagged here as an explicit uncaptured gap per this ingest task's scope.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: no later SAGO output is captured. Any claim about SAGO's *current* position rests on a June 2022 document that calls itself preliminary, so the casebook's institutional layer is, on the WHO side, deliberately out of date rather than accidentally so. A capture check for subsequent SAGO reports is the cheapest way to confirm or correct that.

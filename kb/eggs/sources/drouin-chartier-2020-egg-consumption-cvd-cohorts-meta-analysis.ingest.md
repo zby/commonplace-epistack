@@ -24,7 +24,7 @@ This 2020 BMJ paper combines (a) a primary analysis of three large US prospectiv
 
 ## Connections Found
 
-Updated null-overall cohort-plus-meta-analysis — and the only captured source that directly names and rebuts Zhong 2019 on confounding grounds. Cited in the root [Whether dietary cholesterol and eggs raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md), [Zhong vs null meta-analyses epidemiological dispute](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md), and [Diabetic subgroup as a contested joint](../notes/diabetic-subgroup-as-a-contested-joint.md). Its durable role is null pole plus source-to-source rebuttal edge against Zhong.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -40,6 +40,8 @@ Updated null-overall cohort-plus-meta-analysis — and the only captured source 
 As a scientific paper (hybrid primary cohort analysis plus meta-analysis), the load-bearing limitation for casebook purposes is what the cohort component's own population represents: NHS, NHS II, and HPFS are composed of US health professionals (nurses and other health professionals), a population the authors themselves flag as possibly non-generalizable, and one with generally low observed egg intake (means of 0.18-0.42 egg/day at baseline; only 1.24% of participants consumed at least one egg/day at the 1998-99 midpoint) -- meaning even a robust null finding in this cohort component says relatively little about higher-intake populations or diets, a scope limitation a casebook note should preserve rather than generalize past. Second, the meta-analysis component inherits the same observational-epidemiology confounding-cannot-be-ruled-out limitation flagged in the Rong 2013 ingest, and this paper is more explicit than Rong 2013 about applying that critique symmetrically -- it turns essentially the same confounding argument it uses against Zhong et al. 2019's positive finding onto the China Kadoorie Biobank's inverse finding (residual socioeconomic confounding), but notably does not apply equivalent scrutiny to its own US/European null findings, which a stance-neutral casebook note should flag as an asymmetry in how the source treats confounding-based critique of studies that disagree with its own conclusion versus studies that agree with it. Third, both the diabetic-subgroup and Asian-cohort findings rest on considerable between-study heterogeneity (I2 up to 71.5% for stroke overall, "considerable heterogeneity" explicitly noted for the diabetic subgroup) -- a casebook note should not treat either subgroup point estimate as a settled, low-uncertainty finding on the same footing as the low-heterogeneity US/low-risk-of-bias headline results.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source. One standing caution the casebook records: the cohorts pooled here overlap with those Rong 2013 pooled, and the two papers share a senior author, so the null pole is not an independent convergence of three studies.

@@ -1,8 +1,20 @@
 # Workshop: rebuild casebooks from scratch
 
-Status: **ready to execute** (2026-07-13; freshness section updated 2026-07-13)
+Status: **in progress** — Phases 0–2.0 complete; **start at Phase 3** (2026-07-13)
 
-> **Origin:** This file is maintained in the Commonplace framework repo at `kb/work/epistack-examples-rebuild/epistack-rebuild-plan.md` and copied here to drive casework. Edit the copy in this repo during execution; promote durable changes back through `backlog-to-commonplace.md`, not by editing `kb/commonplace/`.
+> **Origin:** Framework canonical: `../commonplace/kb/work/epistack-examples-rebuild/epistack-rebuild-plan.md`. Session handoff: [README.md](./README.md).
+
+## Current repo state (agent entry)
+
+| Layer | State |
+|---|---|
+| Source snapshots (26) | Migrated: `genre`, `capture_fidelity`, `authoritative_artifact`; type `epistack-snapshot` (`a1e0af8`) |
+| Ingest reports (26) | Placeholder `Connections Found` (empty casebook); type `epistack-ingest-report`; COVID `standing` blocks present |
+| Casebook notes | **Empty** — only each `notes/COLLECTION.md`; Phase 3 not yet committed |
+| Review / freshness | **Cleared** — no `commonplace-store.sqlite`, no `review-jobs/` |
+| Local types | `kb/lhc/sources/types/` — tracked; all three cases reference them |
+
+**Next action:** [Phase 3 — Casebook rebuild](#phase-3--casebook-rebuild). After each case, refresh that case's ingest `Connections Found` prose against the live notes collection.
 
 Rebuild the three FLF casebook demonstrations from **retained sources upward** on the current Commonplace surface — not patch the first build.
 
@@ -37,16 +49,16 @@ Keep captured sources (markdown snapshots, PDF siblings, methodology notes). Del
 - **Do not infer `user-verified: true`** from validation or review results.
 - Log framework gaps in `backlog-to-commonplace.md`; do not edit `../commonplace` directly.
 
-## Current-state audit
+## Historical audit (pre-rebuild — superseded)
 
-| Layer | Count | Problem |
+The table below described the repo **before** Phases 0–2.0. As of `a1e0af8`, sources validate clean with local types; notes and review artifacts await Phase 3–4.
+
+| Layer | Was | Now |
 |---|---|---|
-| Source snapshots | 26 | No `genre`; family duplicated in `tags` |
-| Ingest reports | 26 | Still carry `source_type` (rejected by current schema) |
-| Casebook notes | 14 | Quote verification failures on every collection |
-| Review / freshness store | `kb/reports/review-jobs/`, `review-store.sqlite`, `commonplace-store.sqlite` | Tied to old note bodies; pre-ADR-052 layout if only `review-store.sqlite` exists |
-
-Sources validate clean today only because the scaffolded schema is stale. After `commonplace-init`, the source layer will fail until migrated.
+| Source snapshots | No `genre`; stale tags | 26 migrated + typed fidelity fields |
+| Ingest reports | `source_type` on old schema | `epistack-ingest-report`; placeholders until Phase 3 per case |
+| Casebook notes | 14 first-build notes with quote failures | Cleared; contracts frozen in `COLLECTION.md` |
+| Review store | Tied to old bodies | Cleared for fresh Phase 4 run |
 
 ## Phase 0 — Refresh install surface
 

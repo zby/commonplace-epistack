@@ -24,7 +24,7 @@ The 2015 DGAC's evidence-review report is the origin point of the "cholesterol i
 
 ## Connections Found
 
-The 2015 DGAC evidence-chapter reversal — "cholesterol is not a nutrient of concern for overconsumption," advisory not final policy. Cited in the root [Whether dietary cholesterol and eggs raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) and the guideline-arc companion [2015 dietary guideline cholesterol reversal and its limits](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md). Its durable role is the committee's strongest pro-relaxation position, distinct from what the final 2015-2020 policy adopted.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -39,6 +39,8 @@ The 2015 DGAC evidence-chapter reversal — "cholesterol is not a nutrient of co
 As an official-statement-classified evidence report (with the classification caveat noted above), the load-bearing limitation for casebook purposes is that this source is a review-and-synthesis document, not a primary evidentiary contribution -- its cholesterol conclusion rests on a "no appreciable relationship" claim about *dietary* cholesterol and *serum* cholesterol, which is a narrower claim than "dietary cholesterol does not affect CVD risk," and a casebook note should not silently widen the scope of what this source asserts. Second, the report's own citation trail (2013 AHA/ACC) predates it by two years and the report does not appear (per this ingest's captured passage) to independently re-derive the serum-cholesterol-relationship claim so much as adopt a prior body's conclusion -- a casebook note mapping institutional consensus should track this citation lineage rather than treating each subsequent document as an independent confirmation. Third, this is an advisory document with no binding force: the Secretaries of USDA/HHS were not required to adopt DGAC recommendations verbatim, and per the sibling final-policy capture in this collection, on cholesterol specifically they did not fully adopt the DGAC's "not a nutrient of concern" framing -- a casebook note should not treat this report's conclusion as equivalent to what US policy actually said.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source.

@@ -24,7 +24,7 @@ Pooling individual-level diet and outcome data across six long-running US cohort
 
 ## Connections Found
 
-The positive-association pole — dose-response HRs for dietary cholesterol and eggs that reopened the guideline debate. Cited in the root [Whether dietary cholesterol and eggs raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md), the epidemiological dispute note [Zhong vs null meta-analyses epidemiological dispute](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md), and named as a gap reference in [Diabetic subgroup as a contested joint](../notes/diabetic-subgroup-as-a-contested-joint.md) (whole-population finding; diabetic breakdown uncaptured). Its durable role is the canonical positive cohort evidence Drouin-Chartier 2020 directly rebuts.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -39,6 +39,8 @@ The positive-association pole — dose-response HRs for dietary cholesterol and 
 As an observational pooled-cohort study, its central limitation is the one the paper's own Limitations section already names last and most importantly: it "cannot establish causality" -- egg/cholesterol consumers in these cohorts likely differ from non-consumers on unmeasured or imperfectly-measured lifestyle and dietary confounders, and the paper's claim to have addressed this via "comprehensive assessment" of covariates is a comparative, not absolute, claim -- prior meta-analyses (Rong 2013, Drouin-Chartier 2020) used comparable adjustment strategies and reached different conclusions, so the confounding-control explanation this paper offers for the discrepancy is the authors' own interpretation, not an independently adjudicated finding, and a casebook note should attribute it as such rather than repeat it as settled. Second, self-reported diet data (food-frequency-questionnaire-style instruments, measured only once per participant across up to several decades of follow-up in some cohorts) carry substantial, and differential, measurement error across the six harmonized cohorts -- the paper's own sensitivity analyses (censoring at different follow-up points) only partially address this, and do not address systematic misreporting bias. Third, the study is not designed to, and does not, adjudicate between the competing positions this casebook needs to map neutrally -- it is one data point (a strong one, given its sample size and follow-up length) in an active methodological disagreement about how to correctly control confounding in cholesterol/CVD cohort research, not a resolution of that disagreement.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source.

@@ -24,7 +24,7 @@ Plaga proposes a third theoretical framework ("scenario 3") for the behavior of 
 
 ## Connections Found
 
-The dissenting physics position — scenario 3 (microcanonical/quantum treatment) leaving metastable black holes outside G&M's astrophysical exclusion. Mapped in [Plaga/Giddings-Mangano metastable black-hole dispute](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md), with repair objections also in [LSAG's cosmic-ray argument and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) and the black-hole root [Whether LHC collisions could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md). Its durable role is the uncollapsed technical objection the safety-review side answers but does not adjudicate.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -40,6 +40,9 @@ As a scientific paper, its most significant limitation is unreplicated status: I
 
 ## Recommended Next Action
 
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
+
+The casebook note mapping the Plaga/Giddings-Mangano exchange now exists, and it attributes each position to its holder as this ingest recommended. The source-span-locator experiment this ingest deferred to has since run: its result was the three-part citation convention (file link + prose locator + grounding-layer marker) now mandatory in `../notes/COLLECTION.md`, and the note's citations follow it.
 
 Nothing outstanding for this source.
 

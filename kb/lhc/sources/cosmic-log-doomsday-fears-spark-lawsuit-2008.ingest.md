@@ -24,7 +24,7 @@ Written within a week of the March 21, 2008 filing, this is the load-bearing con
 
 ## Connections Found
 
-Contemporaneous press second-hand for the 2008 filing week — Wagner/Sancho's capture-theory framing, cosmic-ray timing objection, and direct quotes. Cited in [Wagner/Sancho lawsuit objections and court disposition](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) and [LSAG's cosmic-ray argument and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) (objectors' low-velocity capture argument). Also second-hand in [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md). Its durable role is filing-week public narrative, not court-authenticated record.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -39,6 +39,8 @@ Contemporaneous press second-hand for the 2008 filing week — Wagner/Sancho's c
 This is journalism, not a court record: the three scenarios are Boyle's restatement, not the complaint's text (the district-court order's BACKGROUND recitation is the better citation for what the complaint alleged). The physicist rebuttals are single-quote soundbites, not the safety analyses themselves — cite LSAG/Kaku positions from primary documents when those are captured. The snapshot is deliberately trimmed for copyright, so the bracketed summaries are our condensation, not Boyle's words; anyone quoting from the trimmed regions must go back to the live article. Boyle is sympathetic to the scientific mainstream, and the framing ("doomsday," "outside the scientific mainstream") is not stance-neutral.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: the paywalled NYT piece (Overbye, "Asking a Judge to Save the World, and Maybe a Whole Lot More," 2008-03-29) covering the same filing remains uncaptured — a second contemporaneous press account would let the map distinguish Boyle's framing choices from the reporting record.

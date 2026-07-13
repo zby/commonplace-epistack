@@ -24,7 +24,7 @@ This is CERN's general public-facing technical overview of the LHC (specificatio
 
 ## Connections Found
 
-CERN's own institutional public voice — distinct from LSAG's commissioned review or independent physics literature. The casebook uses this snapshot for CERN-attributed safety claims in lay language: the FAQ compression of the cosmic-ray argument in [LSAG's cosmic-ray argument and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md), and the black-hole FAQ plus claimed three-society endorsement chain in [Whether LHC collisions could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md). Its durable role is operator self-statement with a direct citation link to LSAG, not independent safety adjudication.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -39,6 +39,8 @@ CERN's own institutional public voice — distinct from LSAG's commissioned revi
 As an institutional public-communication page, its clearest limitation is that it is not an independent or neutral source on the safety question it answers: CERN is the operator of the facility whose safety it is asserting, so a casebook note should attribute claims here to "CERN states" rather than treating this page as equivalent evidentiary weight to the LSAG report it cites or to independent physics literature. Second, the safety FAQ entries are necessarily compressed for a lay audience (a few sentences each) and omit essentially all of the quantitative and mechanistic detail present in the LSAG report and the Giddings-Mangano paper (both already captured in this collection) -- a casebook note should not treat this page's brief claims ("it is impossible for LHC to produce black holes," "these particles would disintegrate immediately") as a complete statement of the technical argument, only as the public-facing headline of it. Third, the claim of independent endorsement by three physics societies is sourced here only to CERN's own restatement, not verified in this ingest against the societies' own original statements -- a casebook note relying on this specific claim should flag it as CERN-attributed pending independent verification, or seek out the primary endorsement statements if they exist.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: the independent-endorsement chain this page asserts (American Physical Society, UK Institute of Physics, German Physical Society) is not captured, and the black-hole root note carries it as a gap. Capturing those endorsements is the highest-value next capture for this cluster, because the endorsement chain is what converts CERN's self-assessment into an externally-reviewed one — precisely the step the Ord-Hillerbrand-Sandberg critique presses on.

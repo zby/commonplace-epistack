@@ -32,7 +32,7 @@ Worobey et al. argue, using kernel-density spatial analysis of the 174 December-
 
 ## Connections Found
 
-Market-epicenter spatial epidemiology — early cases and environmental samples centered on Huanan, with explicit no-animal-sample limitation. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) and [Huanan market epicenter contested joint](../notes/huanan-market-epicenter-contested-joint.md). Its durable role is the zoonotic-side epidemiological track's primary spatial argument.
+The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
 
 ## Extractable Value
 
@@ -47,6 +47,8 @@ Market-epicenter spatial epidemiology — early cases and environmental samples 
 As a scientific paper, what was not tested or is methodologically bounded: the paper's central evidence is statistical/spatial, not a direct virological chain of custody from a specific infected animal to a specific human case -- the authors themselves state they lack live-animal samples, so the paper cannot rule out that the market was a site of early superspreading among already-infected humans rather than the site of the actual animal-to-human jump (a distinction the paper argues against via the two-lineage evidence in the companion Pekar paper, but which this paper alone does not settle). Second, the underlying case-location dataset originates from the 2021 WHO-China report, whose own data-access and case-review limitations (see the WHO-China ingest already captured in this collection) this paper inherits -- a casebook note should not treat this paper's spatial analysis as fully independent of the WHO-China report's data-quality constraints. Third, the substantial author overlap with the 2020 Andersen et al. paper and the companion Pekar paper means this is not an arm's-length replication by an independent group; a casebook note representing "multiple studies converge on the market" should note that a meaningfully overlapping core research group produced the 2020, and both 2022, papers, rather than presenting this as three fully independent scientific teams.
 
 ## Recommended Next Action
+
+Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: the paper's erratum (Science, 2024-03-14) is neither captured nor read, so casebook claims resting on its specific spatial estimates are uncorrected against it — the same bounded debt the companion Pekar ingest carries.
