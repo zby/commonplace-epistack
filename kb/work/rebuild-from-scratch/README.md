@@ -50,6 +50,10 @@ After each case: refresh that case's ingest `Connections Found` sections, then c
 - Ingests: `type: …/epistack-ingest-report.md`; no `source_type`; COVID cluster carries typed `standing` blocks per `kb/covid/sources/COLLECTION.md`.
 - Types menu: each case `sources/COLLECTION.md` points at `kb/lhc/sources/types/` (tracked, not gitignored `kb/sources/types/`).
 
+### Local types beyond Phase 2.0
+
+Phase 2.0 typed the **source layer** only. [plan.md § Local types roadmap](./plan.md#local-types-roadmap) lists watch triggers for Phase 3+: optional `casebook-claim` note type, `standing` on LHC/eggs institutional ingests, per-genre lens docs. Default remains plain `note` + `COLLECTION.md` until mechanical failures justify a new type.
+
 ### Coverage anchors (from plan)
 
 **LHC (~6 notes + root):** safety-dispute map; LSAG cosmic-ray chain; Plaga/G&M dispute; strangelet branch; micro black-hole branch; Wagner/Sancho lawsuit; Ord–Hillerbrand–Sandberg critique.

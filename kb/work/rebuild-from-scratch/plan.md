@@ -179,6 +179,66 @@ commonplace-validate kb/eggs/sources
 
 Zero failures before Phase 3. With local types in place, off-list `genre` warnings should be **zero** — any warn means the local enum is incomplete.
 
+## Local types roadmap
+
+Phase 2.0 shipped the **source-layer** local types. Other local-type opportunities remain — use the backlog protocol (build local → prove on worked material → log in `backlog-to-commonplace.md`). Do not open framework PRs or edit `kb/commonplace/` during rebuild.
+
+### Decision rule
+
+Build a collection-local type when **all three** hold:
+
+1. The distinction **recurs** across cases or artifacts (not a one-off).
+2. A **validator or review gate** can enforce it cheaper than `COLLECTION.md` prose alone.
+3. The field meaning must be **type-owned** — collections own register and linking, not frontmatter semantics (`kb/commonplace/reference/collections-never-own-frontmatter-semantics.md`).
+
+Defer when prose + per-note gates suffice, or when the ask is really framework promotion without local proof yet.
+
+### Shipped (Phase 2.0 — do not regress)
+
+| Type | Location | What it types |
+|---|---|---|
+| `epistack-snapshot` | `kb/lhc/sources/types/` | Closed 18-value `genre`; `capture_fidelity`; `authoritative_artifact` |
+| `epistack-ingest-report` | `kb/lhc/sources/types/` | Extended Limitations lenses; optional `standing` object (schema rejects bare `disclosed_interests: unknown`) |
+
+All three cases reference these via each `sources/COLLECTION.md` Types menu. **Do not** point artifacts at gitignored `kb/sources/types/` scaffold.
+
+### Watch during Phase 3 (note layer)
+
+| Candidate | Location | What it would mechanize | Build when |
+|---|---|---|---|
+| `casebook-claim` (working name) | `kb/lhc/notes/types/` (canonical owner; covid/eggs use `../../lhc/notes/types/…`) | Dialectical attribution: holder + source link + grounding-layer marker (`verbatim` / `paraphrase-layer` / `second-hand`); optional Toulmin-shaped sections | ≥3 mechanical quote or conformance failures trace to missing attribution structure, not wording; or a second consuming project is imminent (`kb/commonplace/reference/text-contract-profiles.md` open question) |
+| Plain `kb/types/note.md` + `COLLECTION.md` | current default | Sufficient if Phase 3 passes quote and conformance gates without repeated mechanical misses | **Default for this rebuild** — closure does not require `casebook-claim` |
+
+Coverage anchors and citation discipline live in each `notes/COLLECTION.md`. A local claim type **supplements** the contract; it does not replace the neutrality `## Review` section.
+
+### Optional extensions on existing ingest type (no new type required)
+
+`standing` is already optional on `epistack-ingest-report.schema.yaml`. COVID carries it on all ten ingests; LHC and eggs omit it unless casework proves load-bearing value.
+
+| Case | Ingests worth `standing` | Fields that earn their keep |
+|---|---|---|
+| **LHC** | LSAG, CERN overview (institutional cluster) | `mandate` (commissioned safety review); `evidential_role`; operator self-statement vs independent literature |
+| **Eggs** | DGAC report, final Guidelines, AHA advisory (guideline cluster) | Three institutional genres under one dispute; symmetric advocacy (Barnard/PCRM alongside industry-funding critique) |
+| **COVID** | Already typed | `independence` (shared authorship, coordinated packages); `evidentiary_access` + `uncertainty_convention` on institutional verdicts |
+
+Add `standing` to an ingest when a casebook note will cite institutional warrant from ingest frontmatter — not before. Log upstream ask in backlog if the block survives Phase 3 contact.
+
+### Lower priority (Phase 4+ or post-closure)
+
+| Candidate | Location | Use | Build when |
+|---|---|---|---|
+| Per-genre Limitations lens docs | `kb/lhc/sources/types/lenses/<genre>.md` | One doc per recurring epistack-only genre carrying its ingest lens paragraph (ADR 018 pattern) | Ingest `Limitations` sections diverge in quality across the 26 reports |
+| Corpus sweep report | `kb/reports/types/` (tracked copy, not gitignored scaffold) | Structured record of validate + verify-quotes + conformance PASS/WARN/FAIL per phase | Operator wants durable sweep artifacts beyond workshop README tables |
+| Typed link vocabulary | note-layer or `COLLECTION.md` only | `independent-of` / `correlated-with` edges | **Still deferred** — two worked cases used prose + footer labels; eggs and COVID `standing.independence` may suffice |
+
+### What not to build locally during rebuild
+
+- Framework PRs for new shipped `genre` enum values — extend `epistack-snapshot` enum instead.
+- Global types under `kb/types/` — those are scaffold/regenerable; epistack-specific shapes belong under case `types/`.
+- `casebook-claim` **preemptively** — grow from need after Phase 3 notes exist, not before writing begins.
+
+Log any new local type in `backlog-to-commonplace.md` with **What we built locally** before asking for upstream promotion.
+
 ## Phase 3 — Casebook rebuild
 
 Order: **LHC → eggs → COVID**. LHC is the contract's first proof; eggs tests transfer to a different dispute shape; COVID is richest and most structurally ambiguous.
