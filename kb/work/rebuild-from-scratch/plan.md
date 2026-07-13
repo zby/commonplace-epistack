@@ -1,6 +1,6 @@
 # Workshop: rebuild casebooks from scratch
 
-Status: **in progress** — Phases 0–3 complete; **start at Phase 4** (2026-07-13)
+Status: **complete** (2026-07-13)
 
 > **Origin:** Framework canonical: `../commonplace/kb/work/epistack-examples-rebuild/epistack-rebuild-plan.md`. Session handoff: [README.md](./README.md).
 
@@ -9,12 +9,12 @@ Status: **in progress** — Phases 0–3 complete; **start at Phase 4** (2026-07
 | Layer | State |
 |---|---|
 | Source snapshots (26) | Migrated: `genre`, `capture_fidelity`, `authoritative_artifact`; type `epistack-snapshot` (`a1e0af8`) |
-| Ingest reports (26) | Placeholder `Connections Found` (empty casebook); type `epistack-ingest-report`; COVID `standing` blocks present |
+| Ingest reports (26) | `Connections Found` linked to live notes; type `epistack-ingest-report`; COVID `standing` blocks present |
 | Casebook notes | **14 notes** across LHC (6), eggs (4), COVID (4) + each `COLLECTION.md` |
-| Review / freshness | **Phase 4 started** — `commonplace-store.sqlite` with 14 collection-conformance baselines |
+| Review / freshness | **Complete** — 14 collection-conformance baselines; freshness demo in [README.md](./README.md) |
 | Local types | `kb/lhc/sources/types/` — tracked; all three cases reference them |
 
-**Next action:** [Phase 3 — Casebook rebuild](#phase-3--casebook-rebuild). After each case, refresh that case's ingest `Connections Found` prose against the live notes collection.
+**Closed.** See [README.md](./README.md) for gates and casebook entry points.
 
 Rebuild the three FLF casebook demonstrations from **retained sources upward** on the current Commonplace surface — not patch the first build.
 

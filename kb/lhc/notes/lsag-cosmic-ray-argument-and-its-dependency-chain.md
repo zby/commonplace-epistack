@@ -21,7 +21,7 @@ The naive Earth-survival version of the argument has a kinematic gap: cosmic-ray
 - **Giddings & Mangano (proponents) flag it themselves:** their introduction motivates the whole paper by noting that the cosmic-ray argument "does not automatically transfer" to LHC-produced, low-velocity black holes (G&M snapshot §1 summary, paraphrase layer — [Giddings & Mangano 2008](../sources/giddings-mangano-2008-astrophysical-implications-black-holes.md)).
 - **Wagner & Sancho (objectors) raise the same gap:** "Perhaps cosmic-ray collisions really are creating tiny black holes or strangelets, but those little bits of doomsday zip by too fast to cause any trouble. In the LHC, they say, the bad stuff could hang around long enough to be captured by Earth's gravity" ([Cosmic Log 2008](../sources/cosmic-log-doomsday-fears-spark-lawsuit-2008.md), article body, second-hand: Alan Boyle's restatement of Wagner and Sancho's argument, verbatim).
 
-The two parties agree on the gap and diverge on what follows from it: Giddings & Mangano derive a repair; the plaintiffs asked a court to halt operations pending review (see [the lawsuit note](./wagner-sancho-lawsuit-objections-and-court-disposition.md)).
+Giddings & Mangano propose the dense-body repair (G&M snapshot §1 and Abstract, paraphrase layer). Wagner & Sancho sought injunctive relief pending safety review rather than accepting that repair (Cosmic Log 2008, second-hand; see [the lawsuit note](./wagner-sancho-lawsuit-objections-and-court-disposition.md)).
 
 ## The repair: dense-body bounds
 
