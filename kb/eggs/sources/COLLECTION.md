@@ -51,13 +51,13 @@ Scan `../notes/` (this case's casebook) and the global `kb/notes/`, `kb/referenc
 
 ## Types
 
-This case does not define its own source types — it reuses the global `kb/sources/types/` collection shipped by `commonplace-init`, referenced with file-relative paths so all three cases stay consistent instead of each carrying its own copy:
+Epistack casebook sources share **tracked project-local types** owned by `kb/lhc/sources/types/` (see that collection's `COLLECTION.md`). From this directory, reference them with:
 
 | type | file-relative path (from a note in this directory) | use for |
 |---|---|---|
-| `snapshot` | `../../sources/types/snapshot.md` | verbatim external source captures |
-| `ingest-report` | `../../sources/types/ingest-report.md` | analysis of how a snapshot fits the KB |
-| `source-review` | `../../sources/types/source-review.md` | structured extraction + relevance review |
+| `epistack-snapshot` | `../../lhc/sources/types/epistack-snapshot.md` | external source captures with typed genre and capture fidelity |
+| `epistack-ingest-report` | `../../lhc/sources/types/epistack-ingest-report.md` | ingest analysis of how a snapshot fits the KB |
+| `source-review` | `../../sources/types/source-review.md` | structured extraction + relevance review (shipped scaffold, if used) |
 | `text` (implicit) | no frontmatter | raw captures awaiting classification |
 
 ## What does NOT belong here

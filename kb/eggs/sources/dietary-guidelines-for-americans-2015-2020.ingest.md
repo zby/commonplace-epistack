@@ -2,7 +2,7 @@
 description: "Ingest of the 2015-2020 Dietary Guidelines final policy: drops the 300 mg/day cholesterol cap but retains 'eat as little as possible' caution -- a partial, not full, adoption of the DGAC's framing."
 source_snapshot: "kb/eggs/sources/dietary-guidelines-for-americans-2015-2020.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [dietary-guidelines-history, cholesterol-policy, guideline-report, egg-industry-relevant]
 ---
 
@@ -24,7 +24,7 @@ The 2015-2020 Dietary Guidelines' final policy text is where the DGAC's 2015 "ch
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The binding 2015-2020 federal policy — cap dropped from Key Recommendations but qualitative "as little dietary cholesterol as possible" caution retained. Cited in the root [Whether dietary cholesterol and eggs raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) and [2015 dietary guideline cholesterol reversal and its limits](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md). Its durable role is partial adoption of the DGAC reversal — the load-bearing gap between committee report and final policy.
 
 ## Extractable Value
 
@@ -40,8 +40,6 @@ The `../notes/` casebook collection is empty — cleared for the from-scratch re
 As a policy document (not itself a research contribution), the load-bearing limitation for casebook purposes is that this source states institutional conclusions without reproducing the underlying evidence review in the same document -- its "as little as possible" instruction and its "adequate evidence is not available for a quantitative limit" claim both rest on citations (the IOM Dietary Reference Intakes report, and by inheritance the DGAC's own cited sources) that this capture did not independently verify; a casebook note should attribute these as the document's own stated position, not as independently confirmed facts. Second, because this document sits between the DGAC's 2015 advisory report and the 2020-2025 and 2025-2030 revision cycles, a casebook note should treat it as one snapshot in an ongoing five-year-cycle policy process, not a final or permanent US position -- later cycles may revisit the cholesterol question again, and this capture does not cover them. Third, "eat as little dietary cholesterol as possible" is a qualitative instruction with no operational threshold; a casebook note should flag that this makes the guidance difficult to test against outcomes data in the way the earlier 300 mg/day numeric cap could be, which is itself a relevant methodological fact for any sub-question about how directly the DGAC's evidence review and later positive-association findings (e.g. Zhong 2019) bear on what this document actually tells consumers to do.
 
 ## Recommended Next Action
-
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source.

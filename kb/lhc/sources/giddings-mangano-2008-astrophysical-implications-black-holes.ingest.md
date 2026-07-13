@@ -2,7 +2,7 @@
 description: "Ingest of Giddings & Mangano arXiv:0806.3381, the technical accretion-physics paper LSAG cites as its backing for the LHC black-hole safety conclusion."
 source_snapshot: "kb/lhc/sources/giddings-mangano-2008-astrophysical-implications-black-holes.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ./types/epistack-ingest-report.md
 domains: [lhc-safety, black-hole-physics, risk-assessment]
 ---
 
@@ -24,7 +24,7 @@ Giddings & Mangano grant, purely as a hypothesis for the sake of rigorous analys
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The technical backbone of the mainstream black-hole safety exclusion — the 97-page bounds paper LSAG cites rather than re-deriving. Load-bearing in [LSAG's cosmic-ray argument and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) (dense-body repair to the cosmic-ray argument), [Whether LHC collisions could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md), [Ord-Hillerbrand-Sandberg argument reliability critique](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) (characterized as legs A1/A2/A3), and [Plaga/Giddings-Mangano metastable black-hole dispute](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) (background exclusion G&M defend). Its durable role is quantitative astrophysical bounds plus the authors' own chain-of-hypotheticals framing.
 
 ## Extractable Value
 
@@ -39,8 +39,6 @@ The `../notes/` casebook collection is empty — cleared for the from-scratch re
 The most significant limitation for casebook purposes is one this ingest itself inherits: only about 14 of the paper's 97 pages (abstract, introduction, table of contents, and the summary/conclusions section) were read for this capture -- sections 3 through 8 and the technical appendices, which contain the actual quantitative derivations of accretion rates, stopping physics, and production-rate calculations underlying the D=5..8 conclusions, were not read and are represented in the snapshot only by their heading titles. A casebook note that needs the exact derivation steps or intermediate formulas (as opposed to the paper's stated conclusions) should not rely on this ingest or its snapshot alone and must go to the PDF directly. Second, as a scientific paper making conservative worst-case assumptions throughout, its conclusions are bounds, not point estimates -- the paper explicitly says its bounds "can likely be improved through further work removing... uncertainties" (introduction, read in full), meaning a casebook note should represent its conclusion as "no risk under conservative worst-case assumptions" rather than as a precise calculated risk level. Third, co-author Mangano is also a co-author of the LSAG official safety report this paper backs, so while the paper is a legitimate independent technical contribution (with an academically-based co-author, Giddings, with no CERN affiliation), a casebook note asserting this paper as fully independent verification of LSAG's claim should note the shared authorship rather than presenting the two documents as arm's-length checks on each other.
 
 ## Recommended Next Action
-
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding, and carried as declared debt in the casebook: this ingest read the paper partially. Sections 3-8 hold the D-by-D quantitative derivations; a deeper read is warranted if the casebook ever needs the derivations themselves rather than the stated conclusions. Until then, claims resting on those sections are paraphrase-layer at best.

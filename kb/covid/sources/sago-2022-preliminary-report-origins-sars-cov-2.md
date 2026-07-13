@@ -4,9 +4,11 @@ description: WHO SAGO's 2022 preliminary report -- key data are still missing on
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (sago-2022-preliminary-report-origins-sars-cov-2.pdf, 44pp, downloaded from cdn.who.int) is the authoritative capture. Mechanical extraction via pdftotext -layout, then targeted reading of the extracted text file to locate load-bearing passages, per kb/instructions/capture-long-documents.md. This markdown file quotes the executive summary's data-gap conclusion and the laboratory-incident-pathway subsection verbatim (short passages) and summarizes the rest in own words. Sections 3.1 (global framework recommendations, unrelated to SARS-CoV-2 specifically) and most of section 3.2's detailed epidemiological/genomic evidence tables were not read in full -- see the PDF for that material."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: government-report
 tags: [covid, origins-debate, government-report, who-international-body]
+capture_fidelity: partial-extraction
+authoritative_artifact: kb/covid/sources/sago-2022-preliminary-report-origins-sars-cov-2.pdf
 ---
 
 # Scientific Advisory Group for the Origins of Novel Pathogens (SAGO): Preliminary Report

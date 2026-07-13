@@ -1,6 +1,6 @@
 # Workshop: rebuild casebooks from scratch
 
-Status: **Phase 3 ready** (2026-07-13) — Phases 0–2 committed; casebook rebuild runs from **this repo**.
+Status: **complete** (2026-07-13) — Phases 0–5 done; conformance demonstrations shipped from **this repo**.
 
 > **Canonical source:** `../commonplace/kb/work/epistack-examples-rebuild/` in the framework repo. Sync [plan.md](./plan.md) from `epistack-rebuild-plan.md` when the framework plan changes. Edit the copy here during execution; promote durable findings via `backlog-to-commonplace.md`.
 
@@ -37,26 +37,27 @@ Produce conformance demonstrations for LHC, COVID, and eggs that:
 | 0 — init surface | **done** | `0a1f1cc` — `commonplace-init`; synced `kb/sources/types/` from framework |
 | 1 — archive downstream | **done** | `3bd4b4d` — deleted 14 notes, 26 ingests, review artifacts; kept sources |
 | 2 — source migration | **done** | `2b8cf1f` — 26 snapshots + 26 ingests; validate 0 failures |
-| 3 — casebook rebuild | **next** | LHC → eggs → COVID; per-note validate + verify-quotes |
-| 4 — corpus verification + freshness | pending | |
-| 5 — backlog + close workshops | pending | |
+| 2.0 — local source types | **done** | 2026-07-13 — `epistack-snapshot` / `epistack-ingest-report` at `kb/lhc/sources/types/`; capture fidelity typed; 0 genre warnings |
+| 3 — casebook rebuild | **done** | 14 notes (6 LHC, 4 eggs, 4 COVID); validate 0 failures; verify-quotes 116 match / 0 mismatch |
+| 4 — corpus verification + freshness | **done** | 14 collection-conformance baselines; staleness demo on `lsag-cosmic-ray-argument` edit |
+| 5 — backlog + close workshops | **done** | Outcomes appended; `post-commonplace-upgrade` retired |
 
-### Phase 3 checklist (LHC first)
+### Collection-conformance sweep (2026-07-13, codex partition)
 
-Coverage anchors from [plan.md](./plan.md); first-build filenames in git parent `3bd4b4d^` are a coverage checklist only.
+| Case | PASS | WARN | FAIL |
+|---|---:|---:|---:|
+| LHC (6) | 3 | 3 | 0 |
+| eggs (4) | 1 | 3 | 0 |
+| COVID (4) | 3 | 1 | 0 |
 
-- [ ] Root: `whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md`
-- [ ] `lsag-cosmic-ray-argument-and-its-dependency-chain.md`
-- [ ] `plaga-giddings-mangano-metastable-black-hole-dispute.md`
-- [ ] `whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md`
-- [ ] `wagner-sancho-lawsuit-objections-and-court-disposition.md`
-- [ ] `ord-hillerbrand-sandberg-argument-reliability-critique.md`
+Old first-build calibration: 14/14 WARN on neutrality gate. Rebuild: 7/14 PASS, 7/14 WARN, 0 FAIL — v2 `## Review` anti-rationalisation wording holds; remaining WARNs are synthesis glosses and grade-mixing (LHC strangelet note).
 
-After each note: `commonplace-validate <note>` and `commonplace-verify-quotes <note>` (target zero mismatches). After LHC case: collection-conformance review + finalize jobs.
+### Freshness demonstration
 
-### WIP from cross-repo session
-
-A draft LHC root note may exist uncommitted from work started outside this repo. **Discard or recommit from an in-repo session** — do not treat it as authoritative until validated in this environment.
+- Store: `kb/reports/commonplace-store.sqlite` (14 `review-pair` baselines)
+- Before edit: `commonplace-freshness-status --json` exit 0 (fresh)
+- Edit: `kb/lhc/notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md` (reverted after demo)
+- Staleness surfaced by: `commonplace-review-target-selector` (`note-changed`) and `commonplace-freshness-status` (exit 1, 1 stale target)
 
 ## Key inputs (in this repo)
 

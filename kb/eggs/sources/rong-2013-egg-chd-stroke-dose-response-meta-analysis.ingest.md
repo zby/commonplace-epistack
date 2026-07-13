@@ -2,7 +2,7 @@
 description: "Ingest of Rong 2013 BMJ meta-analysis: no overall egg-CHD/stroke association, but elevated CHD risk in diabetics (RR 1.54) and reduced hemorrhagic-stroke risk (RR 0.75) in subgroups."
 source_snapshot: "kb/eggs/sources/rong-2013-egg-chd-stroke-dose-response-meta-analysis.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [egg-cvd-epidemiology, meta-analysis, dietary-cholesterol, no-association-cluster]
 ---
 
@@ -24,7 +24,7 @@ This 2013 BMJ dose-response meta-analysis pools 8 prospective cohort studies (5 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Earlier null-overall meta-analysis — CHD/stroke RR ≈ 1 per egg/day, with a nominally significant diabetic-CHD subgroup. Cited in the root [Whether dietary cholesterol and eggs raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md), [Zhong vs null meta-analyses epidemiological dispute](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md), and [Diabetic subgroup as a contested joint](../notes/diabetic-subgroup-as-a-contested-joint.md). Its durable role is the pre-Zhong null pole whose subgroup finding the casebook treats as a separate contested joint.
 
 ## Extractable Value
 
@@ -40,8 +40,6 @@ The `../notes/` casebook collection is empty — cleared for the from-scratch re
 As a scientific paper (meta-analysis of prospective cohort studies), the load-bearing limitation for casebook purposes is what wasn't tested: this is observational epidemiology throughout, so even a null headline finding with zero measured heterogeneity cannot rule out confounding that biases the estimate toward the null -- the same residual-confounding critique the authors themselves apply to at least one other study cited in their discussion (the Australian-Aborigine cohort finding elevated risk) applies symmetrically to their own pooled null estimate, though the paper does not explicitly turn that critique on itself. Second, both statistically significant subgroup findings (diabetic CHD, hemorrhagic stroke) rest on very few contributing studies (2-4 reports each) and the authors themselves flag this as reason for caution -- a casebook note should preserve that caveat rather than presenting either subgroup RR with the same evidentiary weight as the primary null result. Third, the paper's search cutoff is June 2012, predating a decade of subsequent large-cohort evidence (including the companion Drouin-Chartier 2020 paper and the JAMA Zhong et al. 2019 study, both captured in this collection) -- a casebook note should treat this as one data point in the cluster's chronology, not the final word, and should not read this paper as having addressed or rebutted findings published after it.
 
 ## Recommended Next Action
-
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source. One standing caution the casebook carries: this paper's search cutoff is June 2012, so it neither addresses nor rebuts anything published after it — including Zhong 2019.

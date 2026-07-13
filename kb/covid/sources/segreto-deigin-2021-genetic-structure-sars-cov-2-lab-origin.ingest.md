@@ -2,14 +2,14 @@
 description: "Ingest of Segreto & Deigin 2021 BioEssays -- peer-reviewed paper arguing the furin cleavage site and pangolin-matched RBD are consistent with lab manipulation, rebutting 'Proximal Origin.'"
 source_snapshot: "kb/covid/sources/segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [covid-origins, lab-leak, molecular-virology, furin-cleavage-site]
 standing:
   evidential_role: primary-evidence
   review_process: peer-reviewed research article (BioEssays, Wiley)
   mandate: none — authors writing in their own capacity
   evidentiary_access: published genome sequences (SARS-CoV-2, RaTG13, MP789) and the published methods literature; the paper acknowledges it cannot access WIV's unpublished research records, so its manipulation account is a plausibility argument from published methods precedent, not a demonstration
-  disclosed_interests: unknown — no funding or conflict disclosure captured. One author (Deigin) is a biotech entrepreneur rather than an academic virologist; the acknowledgments credit the DRASTIC citizen-investigation group for underlying findings the paper builds on
+  disclosed_interests: not-captured — Wiley/CC BY article likely carries disclosures not recorded in this ingest
   uncertainty_convention: qualitative argument from "no known precedent" and codon rarity; the paper computes no probability and claims none — it argues lab origin cannot be ruled out, not that it is likelier
   independence: downstream of DRASTIC's non-institutional research, which it credits. Its codon-usage argument has a published rebuttal (Tyshkovskiy & Panchin, same journal) that is NOT captured in this collection
 ---
@@ -32,7 +32,7 @@ This is the central peer-reviewed paper making the case that SARS-CoV-2's geneti
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The captured peer-reviewed lab-hypothesis genomic counter-reading — site-directed mutagenesis equally consistent with the same RBD and furin features. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) and [Furin cleavage site and genomic features contested joint](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md). Its durable role is the direct rebuttal pole in the sharpest contested genomic joint.
 
 ## Extractable Value
 
@@ -48,9 +48,6 @@ As a scientific paper making an evidentiary argument primarily from sequence-com
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook's furin note now exists, and Andersen et al. 2020 — the paper this one rebuts section by section — is captured, so the note represents the exchange from both primary sources rather than from one side.
 
 Outstanding: the published rebuttal by Tyshkovskiy & Panchin is uncaptured. The exchange as captured therefore runs Andersen → Segreto & Deigin and stops; capturing the reply would make the back-and-forth symmetrical, which matters here because the asymmetry currently leaves the lab-side paper with the last word in the captured record — an artifact of what was captured, not of the literature.
 

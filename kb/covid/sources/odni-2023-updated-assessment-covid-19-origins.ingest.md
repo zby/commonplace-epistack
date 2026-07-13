@@ -2,7 +2,7 @@
 description: "Ingest of ODNI's June 2023 declassified assessment -- US IC remains divided: most elements low-confidence natural exposure, one moderate-confidence lab-associated, three unable to coalesce."
 source_snapshot: "kb/covid/sources/odni-2023-updated-assessment-covid-19-origins.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [covid-origins, intelligence-assessment, government-report, us-policy]
 standing:
   evidential_role: adjudicative
@@ -32,7 +32,7 @@ ODNI's June 2023 declassified document is the fuller declassified release of the
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+US IC declassified assessment — divided on most likely origin, convergent on not a bioweapon; engineering and lab-incident treated as separate questions. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md), [Official assessments disagree on COVID origins](../notes/official-assessments-disagree-on-covid-origins.md), and [Furin cleavage site and genomic features contested joint](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md). Its durable role is the divided institutional counterweight to WHO-China's single ranking.
 
 ## Extractable Value
 
@@ -48,8 +48,6 @@ The `../notes/` casebook collection is empty — cleared for the from-scratch re
 As a declassified intelligence product, its central limitation for casebook purposes is that its underlying raw intelligence reporting is, by design, not independently checkable -- a reader cannot verify the analysts' confidence levels against the source reporting the way a reader can, in principle, check the WHO-China report's cited scientific literature. The document's own text acknowledges this asymmetry only indirectly (via confidence-level hedging), not as an explicit epistemic-access limitation. Second, the document is politically situated in a way the other sources in this cluster are not to the same degree: it was produced at presidential request amid intense congressional and public pressure, and its own text states China "continues to hinder the global investigation" and characterizes Beijing's motives -- editorial framing a casebook note should attribute to the IC's own assessment rather than treat as an established fact independent of the source. Third, the document's information cutoff (August 2021) means it does not incorporate roughly two years of subsequent evidence (including material the SAGO 2022 report and later scientific literature discuss) -- a casebook note should not treat this as a current 2026 US government position without checking whether a more recent assessment exists.
 
 ## Recommended Next Action
-
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Nothing outstanding for this source.

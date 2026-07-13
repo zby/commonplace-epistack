@@ -4,9 +4,10 @@ description: Nicholas Wade's May 2021 essay arguing evidence "leans more strongl
 captured: 2026-07-09
 capture: web-fetch
 capture_note: "Live thebulletin.org URL returned HTTP 403 (Cloudflare challenge) to curl; the essay was instead fetched from the Wayback Machine snapshot at https://web.archive.org/web/20210505202918/https://thebulletin.org/2021/05/the-origin-of-covid-did-people-or-nature-open-pandoras-box-at-wuhan/ (captured by Internet Archive same-day as original publication, 2021-05-05). The archived HTML was extracted mechanically (Python re-based tag stripping of the article body region, not read as raw HTML) into plain text, then read in full from that extraction, per kb/instructions/capture-long-documents.md. This is copyrighted press content (Bulletin of the Atomic Scientists), so per that instruction's copyrighted-content treatment this markdown snapshot -- not a separate PDF/HTML artifact -- IS the capture: it preserves headline, byline, date, and only short verbatim quotations of load-bearing argument passages, with bracketed [summary: ...] own-words condensations for the rest of the essay's ~5,700-word body. No full-text raw copy of the essay is stored in this repository. The essay's reader-comments section (4 comments) and the Bulletin's donation-appeal boilerplate were trimmed entirely as non-load-bearing."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: news-article
 tags: [covid, lab-origin]
+capture_fidelity: partial-extraction
 ---
 
 # The origin of COVID: Did people or nature open Pandora's box at Wuhan?

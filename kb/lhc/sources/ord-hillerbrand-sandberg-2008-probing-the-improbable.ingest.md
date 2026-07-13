@@ -2,7 +2,7 @@
 description: "Ingest of Ord, Hillerbrand & Sandberg arXiv:0810.5515: risk estimates (incl. LHC safety reports) must be conditioned on the chance the argument itself is flawed; a methodology-level dissent."
 source_snapshot: "kb/lhc/sources/ord-hillerbrand-sandberg-2008-probing-the-improbable.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ./types/epistack-ingest-report.md
 domains: [lhc-safety, risk-assessment-methodology, philosophy-of-risk, global-catastrophic-risk]
 ---
 
@@ -24,7 +24,7 @@ Ord, Hillerbrand & Sandberg argue that scientific risk reports systematically co
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The methodological argument-reliability branch — discounts any low-probability safety report (including LSAG's) by the probability the argument itself is flawed. Has its own casebook note [Ord-Hillerbrand-Sandberg argument reliability critique](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) and cross-cuts the cosmic-ray chain [LSAG's cosmic-ray argument and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) and black-hole root [Whether LHC collisions could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md). Its durable role is meta-epistemic critique, deliberately separate from the physics dispute note.
 
 ## Extractable Value
 
@@ -40,9 +40,6 @@ As a conceptual essay applying a formal probabilistic framework to a case study,
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook note this ingest proposed now exists as a separate branch of the map, cross-referenced with — not merged into — the physics dispute, as recommended.
 
 Outstanding: this paper's citation of Tegmark & Bostrom (2005) on anthropic corrections to the cosmic-ray safety argument is an uncaptured source, and it matters more than a routine reference would: an anthropic-selection objection bears on the cosmic-ray argument's evidential force in a way none of the captured physics sources address.
 

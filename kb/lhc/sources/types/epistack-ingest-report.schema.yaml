@@ -1,0 +1,81 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+allOf:
+  - $ref: "../../../types/note.schema.yaml"
+  - type: object
+    properties:
+      frontmatter:
+        type: object
+        required:
+          - description
+          - source_snapshot
+          - ingested
+          - type
+          - domains
+        properties:
+          type:
+            const: kb/lhc/sources/types/epistack-ingest-report.md
+          source_snapshot:
+            type: string
+            minLength: 1
+          ingested:
+            type: string
+            format: date
+          source_type: false
+          domains:
+            type: array
+            minItems: 2
+            maxItems: 4
+            items:
+              type: string
+              minLength: 1
+          standing:
+            type: object
+            required:
+              - evidential_role
+              - review_process
+              - mandate
+              - evidentiary_access
+              - disclosed_interests
+              - uncertainty_convention
+              - independence
+            properties:
+              evidential_role:
+                type: string
+                minLength: 1
+              review_process:
+                type: string
+                minLength: 1
+              mandate:
+                type: string
+                minLength: 1
+              evidentiary_access:
+                type: string
+                minLength: 1
+              disclosed_interests:
+                type: string
+                minLength: 1
+                not:
+                  const: unknown
+              uncertainty_convention:
+                type: string
+                minLength: 1
+              independence:
+                type: string
+                minLength: 1
+            additionalProperties: false
+        additionalProperties: true
+      headings:
+        type: array
+        allOf:
+          - contains:
+              const: "## Classification"
+          - contains:
+              const: "## Summary"
+          - contains:
+              const: "## Connections Found"
+          - contains:
+              const: "## Extractable Value"
+          - contains:
+              const: "## Limitations (our opinion)"
+          - contains:
+              const: "## Recommended Next Action"

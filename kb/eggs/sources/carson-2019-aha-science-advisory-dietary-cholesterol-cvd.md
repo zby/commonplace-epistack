@@ -4,9 +4,10 @@ description: AHA science advisory on dietary cholesterol and CVD risk; abstract-
 captured: 2026-07-09
 capture: web-fetch
 capture_note: "Full text is paywalled/access-blocked and could not be captured. Checked and ruled out: Europe PMC record (PMID 31838890) shows isOpenAccess=N, inEPMC=N, inPMC=N, hasPDF=N, fullTextUrl availability 'Subscription required' (DOI redirect only); NCBI PMC ID-converter returns 'Identifier not found in PMC' for PMID 31838890 (no PMCID exists for this article); ahajournals.org's abstract page and its /doi/pdf/ URL both return HTTP 403 (Cloudflare bot-challenge page, not a login wall) to both direct curl and WebFetch; Semantic Scholar's API lists a 'BRONZE' open-access PDF pointing at that same ahajournals.org /doi/pdf/ URL, which also 403s. No ResearchGate full-text mirror exists (ResearchGate's page itself 403s; web search shows only a 'Request PDF' listing, i.e. no uploaded full text). Given this, capture follows the paywalled-source procedure: the abstract is captured in full and verbatim (source: Europe PMC's structured `abstractText` field for PMID 31838890, cross-checked against a WebFetch of the PubMed abstract page and against Semantic Scholar's API abstract field -- all three matched). The 'Section/heading structure' and 'Own-words summary' sections below are NOT drawn from the full text (unavailable) -- they are built from the verbatim abstract plus paraphrase of a secondary AHA-published source, a 2023 heart.org news article (Michael Merschel, AHA News, 2023-08-25, 'Here's the latest on dietary cholesterol and how it fits in with a healthy diet') that summarizes and short-quotes this advisory; those secondary short quotes are marked as such below and are quotes-of-a-quote (heart.org quoting the advisory), not independently verified against the primary text. No portion of the advisory's own body text, tables, figures, or Supplemental Digital Content was read."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: official-statement
 tags: [eggs, guidelines, guideline-report, science-advisory]
+capture_fidelity: partial-extraction
 ---
 
 # Dietary Cholesterol and Cardiovascular Risk: A Science Advisory From the American Heart Association

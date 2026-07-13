@@ -2,7 +2,7 @@
 description: "Ingest of Nicholas Wade's 2021 Bulletin essay -- most-cited journalistic synthesis of the lab-leak-plausibility case, covering the furin cleavage site, codon usage, geography, and WIV funding."
 source_snapshot: "kb/covid/sources/wade-2021-origin-of-covid-pandoras-box-wuhan.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [covid-origins, lab-leak, gain-of-function-research, science-journalism]
 standing:
   evidential_role: relay
@@ -32,7 +32,7 @@ Published in the Bulletin of the Atomic Scientists on 5 May 2021, this essay is 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Journalistic lab-leak-plausibility essay — captured under copyrighted-content treatment; cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) for what became publicly arguable and when, with technical claims attributed to primary sources Wade draws on rather than to Wade. Its durable role is public-narrative bridge, not peer-reviewed genomic evidence.
 
 ## Extractable Value
 
@@ -48,9 +48,6 @@ As a journalistic long-form essay by a non-virologist synthesizing others' techn
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook root note now exists and cites this essay for what became publicly arguable and when, attributing its technical claims to the primary sources it draws on rather than to Wade.
 
 Outstanding: the DEFUSE grant proposal (disclosed September 2021, postdating this essay) is uncaptured, and it is the strongest documentary source the lab-hypothesis side rests on that this KB does not hold. Its absence is the largest single gap in the covid source layer.
 

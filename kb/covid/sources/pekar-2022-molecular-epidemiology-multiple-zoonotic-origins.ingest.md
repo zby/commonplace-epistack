@@ -2,14 +2,14 @@
 description: "Ingest of Pekar et al. 2022 Science: molecular-clock and phylodynamic analysis argues SARS-CoV-2's lineage A/B diversity arose from at least two separate zoonotic introductions around November 2019."
 source_snapshot: "kb/covid/sources/pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [covid-origins, zoonotic-hypothesis, molecular-clock, phylodynamics]
 standing:
   evidential_role: primary-evidence
   review_process: peer-reviewed research article (Science); received an erratum (2023-10-13) that is not captured or read here
   mandate: none — academic research team
   evidentiary_access: published early-pandemic genomic sequences; no direct sampling of an intermediate host. The paper's inference assumes the released early-sequence record is representative — an assumption complicated by Chinese control over what was released, which the paper's own text does not address as a limit on its inference
-  disclosed_interests: unknown — not captured in this ingest
+  disclosed_interests: not-captured — ICMJE disclosures likely present in Science but not recorded in this ingest
   uncertainty_convention: statistical confidence intervals and simulation-based inference; date estimates depend on the chosen phylodynamic rooting and simulation methods
   independence: not independent of worobey-2022 (coordinated two-paper Science package, cross-referencing, overlapping authors) or of andersen-2020 (Garry, Holmes, Rambaut, Andersen on all three)
 ---
@@ -32,7 +32,7 @@ Pekar et al. use phylodynamic rooting methods combined with epidemic simulation 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Molecular-clock case for at least two separate zoonotic introductions (lineages A and B), with market-centered conclusion. Cited in the root [Whether SARS-CoV-2 arose from zoonotic spillover or a lab incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) and [Huanan market epicenter contested joint](../notes/huanan-market-epicenter-contested-joint.md) (second-hand corroboration of lineage-A geographic proximity). Its durable role is independent-introduction timing layered on Worobey's spatial case.
 
 ## Extractable Value
 
@@ -47,8 +47,6 @@ The `../notes/` casebook collection is empty — cleared for the from-scratch re
 As a scientific paper making a phylodynamic/statistical inference, what was not (and could not be) tested: the paper infers introduction events and their dates from patterns in the observed genomic sample, not from direct sampling of an infected intermediate-host animal -- like the companion Worobey paper, it cannot supply a virological chain of custody, and its two-introduction conclusion rests on the assumption that the available early-sample genomic dataset is a sufficiently representative and complete record of early diversity (an assumption complicated by China's control over what samples and sequences were released, a point this paper's text does not itself address as a limitation on its own inference). Second, the shared-authorship pattern across this paper, the companion Worobey paper, and the 2020 Andersen et al. paper means a casebook note should not present the convergence of all three papers' conclusions as three independent scientific confirmations -- it is substantially the same core research group extending and cross-citing its own earlier work, which is a legitimate scientific practice but a different evidentiary structure than independent replication. Third, this is a modeling paper whose central date estimates depend on the specific phylodynamic rooting and simulation methods chosen; the paper's own "Limitations" subsection (not read in detail for this ingest -- see the snapshot's capture_note) likely addresses model-sensitivity questions a casebook note relying on the specific date range should eventually verify against.
 
 ## Recommended Next Action
-
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: the paper's erratum (Science, 2023-10-13) is neither captured nor read. Any claim in the casebook resting on this paper's specific numeric estimates is therefore uncorrected against it — a bounded but real provenance debt, since the erratum's scope is unknown to this KB.

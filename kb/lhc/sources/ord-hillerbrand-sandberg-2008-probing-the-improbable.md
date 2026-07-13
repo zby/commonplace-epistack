@@ -4,9 +4,11 @@ description: "Ord, Hillerbrand & Sandberg (2008, Future of Humanity Institute) a
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "Captured as arXiv:0810.5515v1 (sole version, 30 Oct 2008; 18-page PDF). The PDF (sibling file, same slug) is the verbatim, authoritative capture of the full paper; this markdown file is a structural/navigational companion -- bibliographic metadata, the abstract quoted verbatim, full section structure, and per-section paraphrase, not a substitute for the PDF."
-type: ../../sources/types/snapshot.md
+type: ./types/epistack-snapshot.md
 genre: conceptual-essay
 tags: [arxiv-preprint, risk-methodology, philosophy-of-science-preprint]
+capture_fidelity: extraction-layer
+authoritative_artifact: kb/lhc/sources/ord-hillerbrand-sandberg-2008-probing-the-improbable.pdf
 ---
 
 # Probing the Improbable: Methodological Challenges for Risks with Low Probabilities and High Stakes

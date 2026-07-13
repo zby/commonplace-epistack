@@ -2,7 +2,7 @@
 description: "The 2008 Hawaii dismissal order anchors the LHC legal cluster: it records the complaint's three doomsday theories and dismisses on NEPA jurisdiction without touching the physics"
 source_snapshot: "sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ./types/epistack-ingest-report.md
 domains: [lhc-black-hole-fears, legal-process, nepa-jurisdiction]
 ---
 
@@ -24,7 +24,7 @@ Wagner and Sancho sued DOE, Fermilab, NSF, and CERN in March 2008 to enjoin LHC 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Highest-provenance court record for the litigation thread — complaint theories (via BACKGROUND restatement), defendants' LSAG-based safety position, NEPA jurisdictional dismissal. Primary evidence in [Wagner/Sancho lawsuit objections and court disposition](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) and the strangelet theory restatement in [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md). Its durable role is what each party asserted and how the district court disposed — not physics adjudication.
 
 ## Extractable Value
 
@@ -40,9 +40,6 @@ The order's factual statements about US involvement and LHC cost come from the d
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook note this ingest proposed now exists. It attributes the three catastrophe theories to the complaint via this order's BACKGROUND recitation, attributes the no-concern conclusion to CERN LSAG via the Strauss declaration, and states that both courts dismissed without adjudicating the physics.
 
 Nothing outstanding: this is the highest-provenance capture available for the filing (GPO govinfo).
 

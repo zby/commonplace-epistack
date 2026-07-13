@@ -2,7 +2,7 @@
 description: "Ingest of LSAG arXiv:0806.3414, CERN's own 2008 official safety review concluding the LHC presents no danger from black holes, strangelets, vacuum bubbles, or monopoles."
 source_snapshot: "kb/lhc/sources/lsag-2008-review-safety-lhc-collisions.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ./types/epistack-ingest-report.md
 domains: [lhc-safety, black-hole-physics, official-statement, risk-assessment]
 ---
 
@@ -24,7 +24,7 @@ LSAG's 2008 report updates CERN's 2003 safety review in light of new RHIC heavy-
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The commissioned 2008 safety review — the canonical official safety-report anchor. Cited across the black-hole root [Whether LHC collisions could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md), the cosmic-ray dependency chain [LSAG's cosmic-ray argument and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md), the strangelet branch [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md), the methodological critique [Ord-Hillerbrand-Sandberg argument reliability critique](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md), the Plaga/Giddings-Mangano dispute [Plaga/Giddings-Mangano metastable black-hole dispute](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md), and the litigation thread [Wagner/Sancho lawsuit objections and court disposition](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) (via the Strauss declaration). Its durable role is the safety-review consensus document every other position in this case argues with, cites, or is dismissed without reaching.
 
 ## Extractable Value
 
@@ -39,8 +39,6 @@ The `../notes/` casebook collection is empty — cleared for the from-scratch re
 As an official-institutional safety statement functioning also as a scientific review, its clearest limitation for casebook purposes is that it is not an independent third-party assessment: its authors are CERN theory-division staff (one a co-author of the companion technical paper it cites as its own backing), commissioned directly by CERN management to review CERN's own experiment. The report's factual physics claims appear robust and the independent endorsement by three physics societies is a genuine mitigating signal, but a casebook note should not present "independently reviewed and endorsed by three physics societies" (a claim sourced from CERN's own FAQ, cern-lhc-overview.md, not verified here against the societies' own statements) as equivalent to fully independent authorship of the underlying report. Second, per the report's own citation practice, its central black-hole risk-bound argument is not derived here but imported by reference from Giddings & Mangano 0806.3381 -- meaning any casebook claim sourced to "the LSAG report" for the detailed accretion-timescale mathematics is actually one citation-hop removed from where that math lives; attribution should go to the correct source for the correct level of claim (LSAG for the safety conclusion and its official-institutional weight, Giddings-Mangano for the underlying accretion derivation). Third, as with the companion technical paper, this report predates and does not engage with the later Plaga dissent (published August 2008, after this report) or the subsequent Giddings-Mangano reply -- a casebook note should not read this report as having addressed or rebutted that specific later critique, since chronologically it could not have.
 
 ## Recommended Next Action
-
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
 
 
 Outstanding: the report's claimed endorsement by the American Physical Society, the UK Institute of Physics, and the German Physical Society is asserted in CERN's FAQ but not captured from the endorsing bodies themselves. That chain is what the argument-reliability critique bears on most directly, so it is the cluster's most load-bearing uncaptured source.

@@ -4,9 +4,11 @@ description: "The 2015-2020 Dietary Guidelines' final policy text on dietary cho
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "Verbatim capture split across two files: the sibling PDF (dietary-guidelines-for-americans-2015-2020.pdf, 144pp) is the authoritative capture. It was not read page-by-page via the Read tool; per kb/instructions/capture-long-documents.md it was extracted mechanically with `pdftotext -layout` to a scratch text file, then that extraction was grepped for every 'cholesterol' occurrence (~35 hits) and 'egg' occurrence, and the surrounding text of each was read to locate the load-bearing passages. This markdown file quotes verbatim only the handful of short sentences that carry the case's central claim (the 300 mg/day cap's removal and its replacement qualitative guidance), reproduces the document's Key-Recommendations quantitative-limits list (short, load-bearing), and gives an own-words summary of the rest of the relevant chapter and of the document's overall structure. The bulk of the document -- Chapter 2 (food-group shift guidance), Chapter 3 (implementation/settings), all 14 appendixes (food-pattern tables, calorie tables, glossary, food-safety guidance, nutrient-source tables), and most of the Executive Summary and Introduction narrative -- was not read in full; it is out of scope for this ingest, which targets the document's treatment of dietary cholesterol and, secondarily, of eggs specifically. For the full document, read the PDF or the full extracted text (not committed to the KB)."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: guideline-report
 tags: [eggs, guidelines, guideline-report, government-report, policy]
+capture_fidelity: partial-extraction
+authoritative_artifact: kb/eggs/sources/dietary-guidelines-for-americans-2015-2020.pdf
 ---
 
 # 2015-2020 Dietary Guidelines for Americans (final policy document)

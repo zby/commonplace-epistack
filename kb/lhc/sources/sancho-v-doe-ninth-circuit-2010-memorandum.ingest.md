@@ -2,7 +2,7 @@
 description: "The Ninth Circuit's 2010 memorandum ends the LHC litigation on standing: speculative fear of future harm is no injury in fact, and the US has no control over CERN — again without ruling on the physics"
 source_snapshot: "sancho-v-doe-ninth-circuit-2010-memorandum.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ./types/epistack-ingest-report.md
 domains: [lhc-black-hole-fears, legal-process, standing-doctrine]
 ---
 
@@ -24,7 +24,7 @@ The Ninth Circuit affirms the Hawaii district court's dismissal of Wagner's LHC 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Ninth Circuit affirmance on standing — "speculative fear of future harm" and CERN non-party redressability. Cited in [Wagner/Sancho lawsuit objections and court disposition](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md). Its durable role is the appellate cap on the legal thread, again without reaching any physics dispute.
 
 ## Extractable Value
 
@@ -39,9 +39,6 @@ This is an unpublished memorandum — it is not precedent and deliberately compr
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook note on the litigation thread now exists and cites this snapshot with its second-hand provenance made explicit, as this ingest required.
 
 Outstanding, and the most concrete provenance debt in the LHC case: this text has not been verified against a primary copy of 392 F. App'x 610 (RECAP docket for CA9 No. 08-17389, or the Federal Appendix). It survives here only inside a copyrighted news article that reproduced it. Until a primary copy is obtained, treat punctuation-level detail as unverified.
 

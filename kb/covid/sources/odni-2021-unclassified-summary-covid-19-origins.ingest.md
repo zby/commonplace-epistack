@@ -2,7 +2,7 @@
 description: "Ingest of ODNI's Oct 2021 summary -- a 2-page excerpt verbatim-identical to the Key Takeaways of the later June 2023 declassification; same divided-IC finding, released earlier at lower depth."
 source_snapshot: "kb/covid/sources/odni-2021-unclassified-summary-covid-19-origins.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [covid-origins, intelligence-assessment, government-report]
 standing:
   evidential_role: adjudicative
@@ -32,7 +32,7 @@ This 2-page document, released October 2021, is the earliest public disclosure o
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Earlier declassification of the same IC product — substantively identical Key Takeaways to the 2023 release, independently valuable only for dating when the divided assessment first became public. Cited in [Official assessments disagree on COVID origins](../notes/official-assessments-disagree-on-covid-origins.md) to confirm textual identity with the 2023 document, not as a second independent assessment. Its durable role is provenance timestamp, not additional argument.
 
 ## Extractable Value
 
@@ -46,9 +46,6 @@ This document has no substantive content beyond what the 2023 declassification a
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook's official-assessments note now exists and records the textual-identity finding, so a future note author does not need to re-derive it: this document and the 2023 assessment are one product at two declassification depths, not two independent assessments.
 
 Nothing outstanding for this source.
 

@@ -2,7 +2,7 @@
 description: "Ingest of Barnard et al. 2019/2021: industry-funded egg/cholesterol studies were far likelier (49% vs 13%) to report conclusions discordant with their own results -- authored by PCRM."
 source_snapshot: "kb/eggs/sources/barnard-2019-industry-funding-cholesterol-research.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ../../lhc/sources/types/epistack-ingest-report.md
 domains: [egg-industry-funding, cholesterol-research, publication-bias, conflict-of-interest]
 ---
 
@@ -24,7 +24,7 @@ Screening PubMed and Cochrane CENTRAL for "egg" AND "cholesterol" studies in hum
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The industry-funding/advocacy-symmetry layer — discordant conclusions in industry-funded vs non-industry cholesterol intervention studies, with Barnard's own PCRM disclosure. Cited in the root [Whether dietary cholesterol and eggs raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) (funding-critique section). Its durable role is provenance and interpretation bias, not a competing HR estimate — orthogonal to the Zhong-vs-null epidemiological dispute.
 
 ## Extractable Value
 
@@ -44,9 +44,6 @@ Before selecting this paper, I searched for a more narrowly egg-industry-specifi
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook root note now carries the industry-funding critique, attributing the discordance-rate finding to Barnard et al. and the authors' PCRM advocacy commitment alongside it, per this collection's mandatory-evidentiality contract.
 
 Outstanding: the Tufts/Egg-Nutrition-Center-funded meta-analysis this paper names in its Discussion — whose two lead authors simultaneously sat on the Dietary Guidelines Advisory Committee — is uncaptured. It is the natural next capture if the casebook develops a guideline-committee-conflicts thread, and it is the only place where the funding critique and the guideline chronology would actually touch.
 

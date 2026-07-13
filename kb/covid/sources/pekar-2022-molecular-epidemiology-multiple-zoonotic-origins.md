@@ -4,9 +4,11 @@ description: Pekar et al.'s August 2022 Science paper arguing SARS-CoV-2's early
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "Sibling PDF (pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.pdf, 14pp, downloaded from the PMC Open Access Subset via the AWS-hosted PMC OA dataset, PMCID PMC9348752) is the authoritative capture. As with the companion Worobey et al. 2022 capture in this collection, the PDF's text layer is not machine-extractable via pdftotext (font-encoding issue specific to this Science 'first release' typeset PDF; pdftotext returned only page-furniture text and a stray results table, no body prose). Body text for this snapshot was instead extracted from the PMC HTML article page (https://pmc.ncbi.nlm.nih.gov/articles/PMC9348752/), mechanically stripped of HTML tags and with entities decoded before reading -- never the raw HTML. The PDF remains the authoritative artifact for figures, tables, and page-precise citation. Licensing: Copyright 2022 The Authors, distributed under a Creative Commons Attribution License 4.0 (CC BY) -- open access, exclusive licensee AAAS. Note: this article received a correction/erratum (Science 2023 Oct 13;382(6667):eadl0585); the correction itself was not captured or read for this snapshot."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: scientific-paper
 tags: [covid, zoonosis]
+capture_fidelity: extraction-layer
+authoritative_artifact: kb/covid/sources/pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.pdf
 ---
 
 # The molecular epidemiology of multiple zoonotic origins of SARS-CoV-2

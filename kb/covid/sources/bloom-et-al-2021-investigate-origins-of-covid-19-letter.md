@@ -4,9 +4,11 @@ description: 18-scientist Science letter (Bloom, Chan, Relman et al., May 2021) 
 captured: 2026-07-09
 capture: web-fetch
 capture_note: "PDF download blocked in this environment: both pmc.ncbi.nlm.nih.gov and science.org serve proof-of-work / Cloudflare interstitial challenge pages to non-browser clients, which returned 1.8KB HTML stubs instead of the PDF regardless of URL variant tried. Substituted authoritative artifact: the sibling file bloom-et-al-2021-investigate-origins-of-covid-19-letter.xml is the NLM/JATS full-text XML fetched from the Europe PMC REST API (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9520851/fullTextXML), which serves the same NIH-manuscript text (NIHMS1834584) PMC hosts. The letter is short (~700 words plus 9 references) and is licensed CC BY 4.0 per its own copyright statement in the XML, so this markdown snapshot reproduces the full body text verbatim rather than only excerpting it -- consistent with the public-domain/openly-licensed exception in kb/instructions/capture-long-documents.md (the concern that motivates the extraction-layer approach is long-document content-filter risk and context-stall risk, neither of which applies to a single-page letter). No content was trimmed beyond stripping XML markup and author-affiliation footnote numbering, which is preserved in the body below."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: open-letter
 tags: [covid, origins-debate, letter]
+capture_fidelity: full-verbatim-md
+authoritative_artifact: kb/covid/sources/bloom-et-al-2021-investigate-origins-of-covid-19-letter.xml
 ---
 
 # Investigate the origins of COVID-19

@@ -4,9 +4,11 @@ description: Barnard et al. 2019/2021 systematic review finding egg/poultry-indu
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "PMC's own PDF link for this article (pmc.ncbi.nlm.nih.gov/articles/PMC7958219/pdf/...) serves a JS-interstitial 'Preparing to download...' shell, not the PDF itself, and Europe PMC's OA-status API confirms PMC7958219 is not formally Open Access. However, Europe PMC's PDF-render endpoint (europepmc.org/articles/PMC7958219?pdf=render) does serve the full 8-page publisher PDF directly; that PDF is the sibling file barnard-2019-industry-funding-cholesterol-research.pdf in this directory (authoritative capture). It was extracted to text with pdftotext -layout and read in full (8 pages, single pass, no stall risk). This markdown file quotes the abstract, key results, and author-conflict/funding disclosures verbatim, with brief additional verbatim passages where wording (author's own framing, e.g. of what counts as 'industry funding') is load-bearing, plus own-words summaries of Methods and Discussion. Table 1 (funding-by-decade) and Table 2 (concordance-by-decade) are described in prose rather than reproduced as full tables; see the PDF for exact cell values."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: scientific-paper
 tags: [eggs, nutrition-literature]
+capture_fidelity: extraction-layer
+authoritative_artifact: kb/eggs/sources/barnard-2019-industry-funding-cholesterol-research.pdf
 ---
 
 # Industry Funding and Cholesterol Research: A Systematic Review

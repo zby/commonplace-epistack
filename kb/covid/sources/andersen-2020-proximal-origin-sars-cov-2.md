@@ -4,9 +4,11 @@ description: Andersen, Rambaut, Lipkin, Holmes & Garry's influential March 2020 
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "Sibling PDF (andersen-2020-proximal-origin-sars-cov-2.pdf, 3pp, downloaded from the PMC Open Access Subset, PMCID PMC7095063) is the authoritative capture. The article is short (a 3-page correspondence piece, not a full research article with an Abstract section) and its pdftotext -layout extraction was clean and complete, so the full mechanical-extraction text was read for this snapshot -- no pages were skipped. Per this collection's capture procedure, the markdown snapshot below still uses only short, load-bearing verbatim quotes rather than reproducing the full text; the rest is own-words summary. Licensing: copyright Springer Nature America, Inc. 2020; made available via the PMC Open Access Subset for unrestricted research re-use for the duration of the WHO COVID-19 pandemic declaration (not a standing CC BY license) -- see PMC copyright notice on the article page."
-type: ../../sources/types/snapshot.md
+type: ../../lhc/sources/types/epistack-snapshot.md
 genre: scientific-paper
 tags: [covid, zoonosis]
+capture_fidelity: extraction-layer
+authoritative_artifact: kb/covid/sources/andersen-2020-proximal-origin-sars-cov-2.pdf
 ---
 
 # The proximal origin of SARS-CoV-2

@@ -51,18 +51,18 @@ Scan `../notes/` (this case's casebook) and the global `kb/notes/`, `kb/referenc
 
 ## Types
 
-This case does not define its own source types — it reuses the global `kb/sources/types/` collection shipped by `commonplace-init`, referenced with file-relative paths so all three cases stay consistent instead of each carrying its own copy:
+Epistack casebook sources share **tracked project-local types** owned by `kb/lhc/sources/types/` (see that collection's `COLLECTION.md`). From this directory, reference them with:
 
 | type | file-relative path (from a note in this directory) | use for |
 |---|---|---|
-| `snapshot` | `../../sources/types/snapshot.md` | verbatim external source captures |
-| `ingest-report` | `../../sources/types/ingest-report.md` | analysis of how a snapshot fits the KB |
-| `source-review` | `../../sources/types/source-review.md` | structured extraction + relevance review |
+| `epistack-snapshot` | `../../lhc/sources/types/epistack-snapshot.md` | external source captures with typed genre and capture fidelity |
+| `epistack-ingest-report` | `../../lhc/sources/types/epistack-ingest-report.md` | ingest analysis; COVID institutional cluster may carry a typed `standing` block |
+| `source-review` | `../../sources/types/source-review.md` | structured extraction + relevance review (shipped scaffold, if used) |
 | `text` (implicit) | no frontmatter | raw captures awaiting classification |
 
-## The `standing` block (collection-local, COVID only)
+## The `standing` block (COVID institutional cluster)
 
-Ingest reports in this collection carry an additional `standing` block in frontmatter. It is a **collection-local experiment**, piloted here under the backlog protocol (build local → prove on a worked case → log the upstream ask); the other two cases do not carry it yet. The shipped `ingest-report` schema permits it — frontmatter is `additionalProperties: true` — so no fork of the shipped type was needed.
+COVID ingest reports in the institutional and paper cluster carry a `standing` block validated by `epistack-ingest-report.schema.yaml`. It is a **collection-local experiment** piloted here under the backlog protocol (build local → prove on a worked case → log the upstream ask); LHC and eggs omit `standing` unless a future worked case proves it load-bearing.
 
 **What it is for.** `source_type` records the genre; it cannot tell a reader that a mission's site access was negotiated with the state under investigation, or that an assessment's confidence levels are element-by-element votes. That material used to sit scattered in Classification and Limitations prose, where nothing could find it and nothing checked it. The block gives it a fixed home.
 

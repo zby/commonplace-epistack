@@ -2,7 +2,7 @@
 description: "Ingest of Giddings & Mangano arXiv:0808.4087, the CERN rebuttal identifying a formula-application error in Plaga's metastable-black-hole risk claim; mainstream side of the exchange."
 source_snapshot: "kb/lhc/sources/giddings-mangano-2008-comments-metastable-black-holes.md"
 ingested: "2026-07-09"
-type: ../../sources/types/ingest-report.md
+type: ./types/epistack-ingest-report.md
 domains: [lhc-safety, black-hole-physics, mainstream-physics-rebuttal, risk-assessment]
 ---
 
@@ -24,7 +24,7 @@ Giddings & Mangano directly rebut Plaga's arXiv:0808.1415 claim that a "metastab
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Giddings & Mangano's published rebuttal to Plaga's scenario-3 power-output claim — the mainstream reply in the physics exchange, not a full answer to scenario 3 as a whole. Cited in [Plaga/Giddings-Mangano metastable black-hole dispute](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) and [Whether LHC collisions could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md). Its durable role is the formula-recomputation objection that ends the captured exchange without either side conceding.
 
 ## Extractable Value
 
@@ -39,9 +39,6 @@ As a scientific paper, the central limitation is scope: the paper explicitly reb
 
 ## Recommended Next Action
 
-Phase 3 (casebook rebuild): write stance-neutral notes per `kb/work/rebuild-from-scratch/README.md` coverage anchors, then rewrite this section to name this source's durable role and link the notes that rest on it.
-
-The casebook note on the Plaga/Giddings-Mangano dispute now exists, and it uses this source as the ingest recommended: as the mainstream rebuttal, attributed to Giddings & Mangano and scoped to the formula-misapplication objection rather than presented as a full answer to Plaga's scenario 3.
 
 Nothing outstanding. (An earlier version of this section asked whether a concurrently-running capture of the LSAG report covered this exchange; the LSAG report is captured in this collection and does not engage the Plaga exchange, which postdates it.)
 

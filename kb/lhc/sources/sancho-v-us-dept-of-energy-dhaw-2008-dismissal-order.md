@@ -4,9 +4,10 @@ description: Full text of Judge Helen Gillmor's 2008 order dismissing the Wagner
 captured: 2026-07-09
 capture: pdf-read
 capture_note: "Official GPO govinfo PDF (Document 91, 26 pages) converted with pdftotext; page headers, page numbers, and double-spacing layout artifacts removed; mangled two-column caption re-set as linear text; section headings rendered as markdown headings; the opinion's single footnote re-set as a markdown footnote. No content edited."
-type: ../../sources/types/snapshot.md
+type: ./types/epistack-snapshot.md
 genre: court-opinion
 tags: [lhc, lawsuit]
+capture_fidelity: full-verbatim-md
 ---
 
 # Sancho v. U.S. Department of Energy, 578 F. Supp. 2d 1258 (D. Haw. 2008)

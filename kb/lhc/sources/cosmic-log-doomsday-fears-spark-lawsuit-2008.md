@@ -4,9 +4,10 @@ description: Alan Boyle's 2008 Cosmic Log report on the just-filed Wagner/Sancho
 captured: 2026-07-09
 capture: web-fetch
 capture_note: "Fetched via curl (article body extracted from the page's JSON-LD articleBody). Deliberately trimmed capture: the article is copyrighted NBC News content, so this snapshot preserves only headline, byline, date, the passages stating and quoting Wagner/Sancho's objections and the suit's requests, and bracketed connective summaries of the trimmed remainder. Bracketed [summary: ...] blocks are capture-time condensations, not article text."
-type: ../../sources/types/snapshot.md
+type: ./types/epistack-snapshot.md
 genre: news-article
 tags: [lhc, lawsuit]
+capture_fidelity: partial-extraction
 ---
 
 # Doomsday fears spark lawsuit
