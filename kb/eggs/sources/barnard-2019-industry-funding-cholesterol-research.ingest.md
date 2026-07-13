@@ -24,7 +24,11 @@ Screening PubMed and Cochrane CENTRAL for "egg" AND "cholesterol" studies in hum
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This systematic review is the case's meta-level source: it is not evidence about eggs and cardiovascular risk, but evidence about the *literature* on eggs and cholesterol — specifically, a funding-to-conclusion discordance pattern across 211 studies. Its casebook role is therefore a claim about the corpus itself, and it must be attributed together with its own authors' interest: the analysis is authored and compensated by PCRM, a body that publicly advocates against animal-derived foods, which places the critic on one side of the substantive dispute it is characterising. The casebook states both facts side by side.
+
+An important boundary the casebook holds: this paper does not name or analyse Zhong 2019, Rong 2013, or Drouin-Chartier 2020, none of which discloses egg- or poultry-industry funding. Its discordance finding must not be read as impeaching those sources by proximity. The one specific case it does name in its Discussion — an Egg-Nutrition-Center-funded meta-analysis whose lead authors sat on the Dietary Guidelines Advisory Committee — is not captured here, and remains the natural follow-up if the casebook develops a guideline-conflict-of-interest thread.
+
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the industry-funding critique of the literature, attributed alongside the critic's own advocacy commitment
 
 ## Extractable Value
 

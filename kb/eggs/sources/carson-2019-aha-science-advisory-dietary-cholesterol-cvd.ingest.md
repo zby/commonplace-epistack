@@ -24,7 +24,13 @@ This is the AHA's own 2019/2020 science advisory on dietary cholesterol, develop
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The AHA advisory is the last institutional word in the case's guideline chronology (2013 AHA/ACC → 2015 DGAC → the 2015-2020 Dietary Guidelines → Zhong 2019 → this advisory), and the casebook uses it as the clearest evidence that the 2015 "reversal" was not one position but three. The advisory names the guideline change as its own reason for existing, so the map can quote its self-attributed motivation rather than infer it. Its substantive posture is a split one worth keeping distinct: it accepts an intervention-study dietary-cholesterol-to-LDL link at the biomarker level while declining to reinstate a numeric cap, landing on pattern-based guidance — a position neither the null meta-analyses nor the DGAC report states in that form.
+
+Provenance limit, carried by the casebook as declared debt: capture is abstract-only (paywalled full text), so the advisory's specific egg-count guidance is grounded second-hand. Whether the advisory engages Zhong 2019 by name — it postdates it by roughly eight months — cannot be settled from the captured layer.
+
+- [The 2015 dietary guideline cholesterol reversal and its limits](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md) — evidence: the AHA's distinct landing point, and the biomarker/outcome split it turns on
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the most recent institutional position in the case
+- [dgac-2015-scientific-report.md](./dgac-2015-scientific-report.md) — compares-with: the advisory-committee report whose cholesterol conclusion this advisory revisits more cautiously
 
 ## Extractable Value
 

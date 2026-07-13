@@ -24,7 +24,11 @@ The Ninth Circuit affirms the Hawaii district court's dismissal of Wagner's LHC 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This memorandum is the legal cluster's endpoint, and its casebook role is a negative one that the map has to state carefully: the litigation ended without any court ruling on whether the LHC was dangerous. The panel affirmed on standing — speculative fear of future harm is not injury in fact — rather than on the district court's NEPA grounds, so the disposition is doubly jurisdictional. A reader who takes "the courts rejected the doomsday claims" as a verdict on the physics is reading the case wrong, and the casebook uses this document to say so.
+
+- [The 2008 Wagner/Sancho lawsuit's objections and their disposition in court](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) — evidence: the appellate disposition on standing, and its silence on the merits
+- [sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md](./sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md) — compares-with: the order under appeal; the district court dismissed on NEPA jurisdiction and limitations, the panel affirms on standing instead ("this court can affirm on any ground supported by the record")
+- [cosmic-log-doomsday-fears-spark-lawsuit-2008.md](./cosmic-log-doomsday-fears-spark-lawsuit-2008.md) — compares-with: the filing-time press account of the objections this ruling finally disposed of
 
 ## Extractable Value
 

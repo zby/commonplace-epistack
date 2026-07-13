@@ -32,7 +32,15 @@ ODNI's June 2023 declassified document is the fuller declassified release of the
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The ODNI assessment is the case's institutional counterweight to WHO, and the casebook's use of it turns on *how it is internally structured*: it does not speak with one voice. Four IC elements plus the National Intelligence Council favour natural exposure at low confidence, one (FBI) favours a lab-associated incident at moderate confidence, one (CIA) cannot decide, and the assessment says the disagreement stems from differing evidentiary weighting rather than from differing evidence. Held against WHO-China's "extremely unlikely" verdict on the lab pathway, this is the sharpest institutional disagreement in the case — and it is a disagreement between bodies with different mandates, different access, and different uncertainty conventions (WHO's qualitative pathway ranking versus the IC's confidence-graded, element-by-element vote), which the map records rather than resolves.
+
+It is also the one assessment produced by a body with an acknowledged political stake: undertaken at presidential request, released under sustained congressional pressure.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the element-by-element split and its stated cause
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the US intelligence community's divided verdict
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — evidence: the IC's judgment that the genomic features are not diagnostic either way
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the institutional verdict this one contradicts, under a different mandate and evidentiary access
+- [odni-2021-unclassified-summary-covid-19-origins.md](./odni-2021-unclassified-summary-covid-19-origins.md) — compares-with: the earlier, shallower declassification of this same product
 
 ## Extractable Value
 

@@ -24,7 +24,13 @@ The 2015-2020 Dietary Guidelines' final policy text is where the DGAC's 2015 "ch
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This is the binding federal policy text, and the casebook pairs it with the DGAC report to show a *narrowing*, not an adoption: the final Guidelines drop the 300 mg/day numeric cap while retaining cautionary language ("eat as little dietary cholesterol as possible") that the DGAC's own "not a nutrient of concern" framing had arguably superseded. The gap between advisory science and adopted policy is one of the case's three distinct institutional positions, and this document is one end of it.
+
+Zhong 2019 addresses itself to exactly this kind of document, recommending its finding "be considered in the development of dietary guidelines and updates" — which gives the casebook a clean, attributable "does the evidence outrun the policy" framing without the map having to assert that it does.
+
+- [The 2015 dietary guideline cholesterol reversal and its limits](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md) — derived-from: the policy text's retained caution, and how far it fell short of the DGAC's conclusion
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the operative federal position on dietary cholesterol
+- [dgac-2015-scientific-report.md](./dgac-2015-scientific-report.md) — compares-with: the advisory report this policy narrows
 
 ## Extractable Value
 

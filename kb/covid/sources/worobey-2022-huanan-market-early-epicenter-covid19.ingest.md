@@ -32,7 +32,14 @@ Worobey et al. argue, using kernel-density spatial analysis of the 174 December-
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Worobey 2022 is the spatial-epidemiological case for the Huanan market as the pandemic's epicenter, and the casebook's market note is organised around what it can and cannot establish: it is best read as a later, better-evidenced answer to a question the WHO-China report explicitly left open, using the CDC environmental-sample and vendor-location data that postdates that report. The contested joint the note maps is whether the market's early-case clustering identifies an *origin* or an *amplification event* — a distinction the paper argues for and its critics dispute on ascertainment-bias grounds.
+
+It is the spatial half of a coordinated two-paper package with Pekar 2022, and its author list overlaps substantially with both that paper and Andersen 2020, so the casebook treats the zoonotic pole as one extended research programme rather than as independent replication.
+
+- [Whether the Huanan market was the pandemic's epicenter or an amplifier](../notes/huanan-market-epicenter-contested-joint.md) — derived-from: the spatial clustering argument and the ascertainment-bias objection to it
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the zoonotic pole's strongest epidemiological argument
+- [pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.md](./pekar-2022-molecular-epidemiology-multiple-zoonotic-origins.md) — compares-with: the molecular-clock half of the same coordinated package
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the report whose open question on the market's role this paper addresses with later data
 
 ## Extractable Value
 

@@ -24,7 +24,11 @@ The 2015 DGAC's evidence-review report is the origin point of the "cholesterol i
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The DGAC report is where the cholesterol cap was actually abandoned on the evidence — "cholesterol is not a nutrient of concern for overconsumption" — and it is an advisory evidence review, not binding policy. That distinction is the casebook's load-bearing use of this source: the Secretaries were free not to adopt it verbatim, and did not. Reading the DGAC's headline and the final Dietary Guidelines' text as one event is the single most common way this episode is misdescribed, and the guideline note exists to keep them apart.
+
+- [The 2015 dietary guideline cholesterol reversal and its limits](../notes/2015-dietary-guideline-cholesterol-reversal-and-its-limits.md) — derived-from: the DGAC's own framing, and its distance from the policy text that followed
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the institutional position that the dietary-cholesterol limit was not evidence-supported
+- [dietary-guidelines-for-americans-2015-2020.md](./dietary-guidelines-for-americans-2015-2020.md) — compares-with: the final policy text, which narrows this report's conclusion rather than adopting it
 
 ## Extractable Value
 

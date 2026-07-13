@@ -24,7 +24,12 @@ Giddings & Mangano directly rebut Plaga's arXiv:0808.1415 claim that a "metastab
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This is the named rebuttal in the case's sharpest technical exchange: the authors of the safety argument's technical basis replying, by arXiv number, to the one physicist who published a quantitative dissent. Its casebook value is that it makes the dispute *bilateral and on the record* — the map does not have to characterise the mainstream objection to Plaga, it can quote the authors making it, and Plaga's own Section 7 appendix answering it. It stands in service of the same authors' longer astrophysical-implications paper and of the LSAG report, both captured in this collection.
+
+- [The Plaga/Giddings-Mangano dispute over metastable black-hole risk](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) — evidence: the five numbered objections to Plaga, and the exchange's unresolved endpoint
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the mainstream response to the case's principal published physics dissent
+- [plaga-2008-metastable-quantum-black-holes-catastrophic-risk.md](./plaga-2008-metastable-quantum-black-holes-catastrophic-risk.md) — compares-with: the paper this one targets, whose v3 appendix rebuts it in turn
+- [giddings-mangano-2008-astrophysical-implications-black-holes.md](./giddings-mangano-2008-astrophysical-implications-black-holes.md) — compares-with: the same authors' full technical treatment, which this comment defends
 
 ## Extractable Value
 

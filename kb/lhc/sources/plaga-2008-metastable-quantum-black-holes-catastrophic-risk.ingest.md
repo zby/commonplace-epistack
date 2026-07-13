@@ -24,7 +24,14 @@ Plaga proposes a third theoretical framework ("scenario 3") for the behavior of 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Plaga is the case's canonical published physics dissent: a quantitatively argued paper accepting that Giddings & Mangano's calculations are correct while denying that their parameter-range assumptions are compelled, and proposing a microcanonical scenario he argues their astrophysical exclusion does not cover. Its role in the casebook is precisely that narrowness — the dispute it opens is about the *completeness* of the safety argument, not its arithmetic, and it is answered on the record by the Giddings-Mangano comment, which Plaga's own Section 7 appendix answers in turn.
+
+An earlier version of this ingest asserted that Ord, Hillerbrand & Sandberg cite this paper approvingly-but-critically. That edge is withdrawn as unverified: the OHS capture in this collection contains no citation of Plaga, and the casebook's OHS note relates the two only as adjacent branches of the map, not as a citation relationship. The two sources are related in kind (both dispute the safety case without disputing its physics), not by citation.
+
+- [The Plaga/Giddings-Mangano dispute over metastable black-hole risk](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) — derived-from: the microcanonical scenario and the exchange it provoked
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the principal published objection on the black-hole branch
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: where this objection attaches to the safety argument's dependency chain
+- [giddings-mangano-2008-comments-metastable-black-holes.md](./giddings-mangano-2008-comments-metastable-black-holes.md) — compares-with: the direct reply this paper's appendix rebuts
 
 ## Extractable Value
 

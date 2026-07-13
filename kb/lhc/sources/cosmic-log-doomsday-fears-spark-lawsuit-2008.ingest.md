@@ -24,7 +24,13 @@ Written within a week of the March 21, 2008 filing, this is the load-bearing con
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This is the press-side anchor of the legal cluster: the contemporaneous, filing-week record of what the Wagner/Sancho suit alleged and what Wagner said he wanted from it, in his own quoted words, alongside CERN's and the physicists' immediate responses. Its casebook role is to show how the objections were framed for a public audience at the moment they entered court — the reason the lawsuit note can attribute the plaintiffs' aims to the plaintiffs rather than to the court's later characterisation of them.
+
+- [The 2008 Wagner/Sancho lawsuit's objections and their disposition in court](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) — evidence: Wagner's own framing of the suit's aims at filing, and the three destruction theories as reported
+- [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md) — evidence: the strangelet scenario as it was put to a general audience
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the cosmic-ray argument in the form it reached the public, with its rebuttals quoted
+- [sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md](./sancho-v-us-dept-of-energy-dhaw-2008-dismissal-order.md) — compares-with: the court's later recitation of the same three scenarios and its jurisdictional disposition of the requests reported here
+- [sancho-v-doe-ninth-circuit-2010-memorandum.md](./sancho-v-doe-ninth-circuit-2010-memorandum.md) — compares-with: the appellate endpoint of the suit this article reports at filing
 
 ## Extractable Value
 

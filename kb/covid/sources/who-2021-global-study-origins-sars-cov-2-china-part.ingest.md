@@ -32,7 +32,16 @@ The joint WHO-China report is the earliest and most access-privileged formal ori
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The WHO-China joint study is the case's most consequential and most attacked institutional document, and every one of the casebook's four notes touches it. It is the only origins investigation with in-country access — and that access, along with the team's composition, was negotiated with the government whose territory was under investigation, which is the structural fact its critics build on and which the map records as descriptive rather than as an accusation. Its four-pathway ranking, and specifically its "extremely unlikely" rating for a laboratory incident, is the verdict the ODNI assessment contradicts, the Bloom letter criticises as imbalanced, and SAGO's majority declines to endorse while three SAGO members would leave it standing.
+
+Its own hedges are load-bearing too: on the Huanan market it reaches no firm conclusion about the market's role, a question Worobey 2022 later answers with data that did not exist when this report was written.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the four-pathway ranking, the "extremely unlikely" wording, and the access constraints under which it was produced
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the anchoring institutional verdict, and the disputed conditions of its production
+- [Whether the Huanan market was the pandemic's epicenter or an amplifier](../notes/huanan-market-epicenter-contested-joint.md) — evidence: the report's explicit non-conclusion on the market's role
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — evidence: the institutional reading of the genomic evidence
+- [odni-2023-updated-assessment-covid-19-origins.md](./odni-2023-updated-assessment-covid-19-origins.md) — compares-with: the assessment that contradicts this report's lab-pathway verdict under a different mandate and access
+- [sago-2022-preliminary-report-origins-sars-cov-2.md](./sago-2022-preliminary-report-origins-sars-cov-2.md) — compares-with: the later WHO advisory body that revisits this report without settling it
 
 ## Extractable Value
 

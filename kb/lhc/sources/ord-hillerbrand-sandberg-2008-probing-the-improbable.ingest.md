@@ -24,7 +24,14 @@ Ord, Hillerbrand & Sandberg argue that scientific risk reports systematically co
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This paper is the case's second-order objection, and the casebook treats it as a distinct branch rather than as one more entry in the physics dispute: it does not contest any calculation in LSAG or Giddings & Mangano — it praises the latter's multi-sub-argument structure — but argues that a safety report's bottom-line probability is conditional on the report's own argument being sound, so that the probability of an error in the argument dominates the stated risk bound. That is an attack on the *reliability of the safety argument*, which is why it attaches to every branch of the map at once and not to any single physical claim.
+
+Its citation of Tegmark & Bostrom (2005) on anthropic corrections to the cosmic-ray argument remains an uncaptured source in this collection; the casebook carries it as a declared gap.
+
+- [The Ord-Hillerbrand-Sandberg critique: safety arguments' own reliability](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) — derived-from: the argument-reliability critique in full
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the objection that attaches to the safety case as a whole rather than to a physical claim within it
+- [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md) — evidence: the same second-order objection as it bears on the strangelet branch
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the critique of what a dependency chain's bottom-line number can be taken to mean
 
 ## Extractable Value
 

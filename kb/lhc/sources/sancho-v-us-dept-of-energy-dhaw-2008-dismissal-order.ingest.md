@@ -24,7 +24,12 @@ Wagner and Sancho sued DOE, Fermilab, NSF, and CERN in March 2008 to enjoin LHC 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This order is the legal cluster's primary anchor and the authoritative record of three things the casebook leans on: what the complaint actually alleged (the three catastrophe theories, at Compl. ¶ 13, recited in the order's BACKGROUND section), the federal government's factual position on US involvement in the LHC, and the fact that the dismissal rested on jurisdiction rather than on the physics. As with the appellate memorandum, its role in the map is to keep the legal outcome from being read as a scientific verdict.
+
+- [The 2008 Wagner/Sancho lawsuit's objections and their disposition in court](../notes/wagner-sancho-lawsuit-objections-and-court-disposition.md) — derived-from: the pleaded theories, the government's position, and the jurisdictional ground of dismissal
+- [Whether LHC heavy-ion collisions could produce dangerous strangelets](../notes/whether-lhc-heavy-ion-collisions-could-produce-dangerous-strangelets.md) — evidence: the strangelet theory as pleaded in the complaint
+- [sancho-v-doe-ninth-circuit-2010-memorandum.md](./sancho-v-doe-ninth-circuit-2010-memorandum.md) — compares-with: the appeal that affirmed this dismissal on standing grounds rather than the district court's major-federal-action and limitations grounds
+- [cosmic-log-doomsday-fears-spark-lawsuit-2008.md](./cosmic-log-doomsday-fears-spark-lawsuit-2008.md) — compares-with: the press account of the same complaint at filing time, with Wagner's own framing of what the suit sought
 
 ## Extractable Value
 

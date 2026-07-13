@@ -24,7 +24,11 @@ This is CERN's general public-facing technical overview of the LHC (specificatio
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+CERN's own public page is this case's first-person operator statement, and its load-bearing role is delegation: it states CERN's safety position in lay terms and then hands the technical justification to the LSAG report rather than restating the physics. The FAQ's "you can read the full report here" link points to https://cds.cern.ch/record/1111112 — the LSAG report captured in this collection — which makes this page the documented hinge between CERN's public assurance and the underlying literature. It also asserts an independent-endorsement chain (American Physical Society, UK Institute of Physics, German Physical Society) that is not itself captured here; the casebook carries that as a declared gap rather than as an established fact.
+
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: CERN's own public safety assurance, and the fact that its authority rests on LSAG rather than on the page's own reasoning
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the lay restatement of the cosmic-ray argument, and the uncaptured endorsement chain
+- [lsag-2008-review-safety-lhc-collisions.md](./lsag-2008-review-safety-lhc-collisions.md) — compares-with: the report this page names as its authority
 
 ## Extractable Value
 

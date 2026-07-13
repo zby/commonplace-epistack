@@ -32,7 +32,10 @@ This 2-page document, released October 2021, is the earliest public disclosure o
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This document's dialectical role is almost entirely a warning about double-counting: it is **not an independent earlier assessment**, but a shallower declassification of the same underlying intelligence product released more fully in 2023 — a fact this ingest established by direct verbatim text comparison, not by title similarity. A casebook that treated ODNI 2021 and ODNI 2023 as two converging institutional judgments would be inflating the evidence base by one. The official-assessments note counts them as one product at two declassification depths.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — evidence: the 2021 release, and the fact that it is not independent of the 2023 assessment
+- [odni-2023-updated-assessment-covid-19-origins.md](./odni-2023-updated-assessment-covid-19-origins.md) — compares-with: the fuller declassification of the same product, whose Key Takeaways section this document's text reproduces verbatim
 
 ## Extractable Value
 

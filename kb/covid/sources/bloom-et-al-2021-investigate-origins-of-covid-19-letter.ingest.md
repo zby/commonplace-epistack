@@ -32,7 +32,11 @@ Published in Science on 14 May 2021, this short (~700-word) letter argues that b
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+The Bloom letter is the case's standing-shift artifact: eighteen credentialed mainstream scientists, at Stanford, Harvard, MIT-adjacent and Fred Hutch institutions, publicly stating in Science that the lab hypothesis was not yet excludable and deserved investigation. Its casebook role is precisely bounded, and the boundary matters: **it does not argue for lab origin.** It argues that the question is open, and it does so partly by criticising the WHO-China report's imbalance — the source of the "4 of 313 pages" claim the official-assessments note attributes to it. A casebook note that cited this letter as evidence *for* the lab hypothesis would misread it.
+
+- [How the official assessments of COVID-19 origins diverge](../notes/official-assessments-disagree-on-covid-origins.md) — derived-from: the named critique of the WHO-China report's allocation of investigative attention
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: that mainstream scientists judged the question open in May 2021, distinct from any position on the answer
+- [who-2021-global-study-origins-sars-cov-2-china-part.md](./who-2021-global-study-origins-sars-cov-2-china-part.md) — compares-with: the report this letter names and criticises
 
 ## Extractable Value
 

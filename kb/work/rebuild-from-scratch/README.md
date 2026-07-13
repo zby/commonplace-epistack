@@ -1,6 +1,6 @@
 # Workshop: rebuild casebooks from scratch
 
-Status: **in progress** — Phases 0–2.0 complete; **Phase 3 ready for local agent** (2026-07-13)
+Status: **in progress** — Phases 0–3 complete; **Phase 4 in progress** (2026-07-13)
 
 > **Canonical source:** `../commonplace/kb/work/epistack-examples-rebuild/epistack-rebuild-plan.md` in the framework repo. [plan.md](./plan.md) is the execution copy; sync from framework when the plan changes. Promote durable findings via `backlog-to-commonplace.md`.
 
@@ -80,8 +80,8 @@ See [plan.md § What closes this workshop](./plan.md#what-closes-this-workshop).
 | 1 | done | `3bd4b4d` |
 | 2 | done | `2b8cf1f` |
 | 2.0 | done | `a1e0af8` |
-| 3 | **not started** | notes cleared 2026-07-13 after interrupted session |
-| 4 | pending | |
+| 3 | **done** | 14 notes (6 LHC + 4 eggs + 4 COVID); 124/124 quote matches; ingests refreshed |
+| 4 | **in progress** | collection-conformance: 7 PASS / 7 WARN (first pass); freshness store created |
 | 5 | pending | |
 
 ## Evaluation boundary

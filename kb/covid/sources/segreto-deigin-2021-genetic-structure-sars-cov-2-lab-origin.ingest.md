@@ -32,7 +32,13 @@ This is the central peer-reviewed paper making the case that SARS-CoV-2's geneti
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This is the lab-leak side's peer-reviewed technical anchor, and the casebook's furin note is built on the confrontation between its seventh section — a structured, point-by-point rebuttal of Andersen et al.'s "Proximal Origin," which is captured in this collection — and that paper's own reading of the same genomic features. The two sources read the same evidence (furin cleavage site, RBD, codon usage, RaTG13 comparison) to opposite conclusions, which is what makes this a contested joint rather than a settled question with a dissent.
+
+Its provenance is itself a feature of the case the map records: the paper's acknowledgments credit the DRASTIC citizen-investigation group for underlying findings (the BtCoV/4991-RaTG13 identity, the WIV database-renaming timeline), so a peer-reviewed source here is downstream of non-institutional research — and one co-author is a biotech entrepreneur rather than an academic virologist.
+
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — derived-from: the lab-manipulation reading of the genomic features, and the rebuttal of Proximal Origin
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the lab-hypothesis pole's strongest peer-reviewed technical statement
+- [andersen-2020-proximal-origin-sars-cov-2.md](./andersen-2020-proximal-origin-sars-cov-2.md) — compares-with: the paper this one rebuts section by section
 
 ## Extractable Value
 

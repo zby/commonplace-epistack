@@ -24,7 +24,14 @@ This 2020 BMJ paper combines (a) a primary analysis of three large US prospectiv
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This paper is the strongest member of the null-association pole and, uniquely in this collection, a *named rebuttal*: its discussion engages Zhong et al. 2019 directly, attributing the disagreement to design differences rather than to error. That lets the casebook cite the rebuttal to its holder instead of manufacturing one, which is exactly how the Zhong-vs-null-meta-analyses note is built. It is also one of the two sources that surface the diabetic-subgroup signal — at RR 1.25-1.40 with confidence intervals touching the null, notably weaker than Rong 2013's RR 1.54 (1.14-2.09) — which is the contested joint the diabetic-subgroup note maps.
+
+The hybrid design is worth keeping visible: this is a primary analysis of three Harvard cohorts *plus* an updated meta-analysis of 28 studies, and the cohorts it pools are not independent of the ones Rong 2013 pooled. The null pole is therefore not three arm's-length replications.
+
+- [Zhong 2019 versus the null-association meta-analyses](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md) — derived-from: the named rebuttal of Zhong 2019 and its stated grounds
+- [The diabetic subgroup as a contested joint in the egg/cholesterol evidence](../notes/diabetic-subgroup-as-a-contested-joint.md) — evidence: the weaker, more equivocal diabetic-subgroup estimate
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the most recent large-scale null finding
+- [rong-2013-egg-chd-stroke-dose-response-meta-analysis.md](./rong-2013-egg-chd-stroke-dose-response-meta-analysis.md) — compares-with: the earlier null meta-analysis this paper updates, with overlapping cohorts and a shared senior author
 
 ## Extractable Value
 

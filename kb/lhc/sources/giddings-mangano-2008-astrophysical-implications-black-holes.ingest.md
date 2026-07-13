@@ -24,7 +24,14 @@ Giddings & Mangano grant, purely as a hypothesis for the sake of rigorous analys
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+This paper is the technical basis of the safety case, not merely one source among several: the LSAG report cites it (reference [2]) for the stopped-black-hole accretion bound rather than re-deriving it, so any casebook claim about the detailed physics of why a stable micro black hole would not consume the Earth attributes here, and any claim about the *official* position attributes to LSAG. Within this collection it is also the target of Plaga's dissent and the parent of the short Giddings-Mangano reply, making the three papers a single technical-exchange cluster.
+
+- [Whether the LHC could produce a dangerous stable micro black hole](../notes/whether-lhc-could-produce-a-dangerous-stable-micro-black-hole.md) — evidence: the accretion/stopping physics the safety argument's black-hole limb rests on
+- [The Plaga/Giddings-Mangano dispute over metastable black-hole risk](../notes/plaga-giddings-mangano-metastable-black-hole-dispute.md) — evidence: the astrophysical exclusion argument Plaga contends leaves a parameter regime unexamined
+- [CERN LSAG's argument from cosmic-ray exposure and its dependency chain](../notes/lsag-cosmic-ray-argument-and-its-dependency-chain.md) — evidence: the white-dwarf/neutron-star repair of the cosmic-ray argument's velocity/capture gap
+- [The Ord-Hillerbrand-Sandberg critique: safety arguments' own reliability](../notes/ord-hillerbrand-sandberg-argument-reliability-critique.md) — evidence: the multi-sub-argument structure OHS praise as good practice while still arguing it cannot bound the probability that the argument itself errs
+- [plaga-2008-metastable-quantum-black-holes-catastrophic-risk.md](./plaga-2008-metastable-quantum-black-holes-catastrophic-risk.md) — compares-with: the dissent aimed at this paper's assumptions rather than its calculations
+- [lsag-2008-review-safety-lhc-collisions.md](./lsag-2008-review-safety-lhc-collisions.md) — compares-with: the official report that adopts this paper's result by citation
 
 ## Extractable Value
 

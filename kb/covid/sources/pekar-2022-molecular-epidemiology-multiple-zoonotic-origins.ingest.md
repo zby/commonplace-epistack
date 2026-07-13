@@ -32,7 +32,13 @@ Pekar et al. use phylodynamic rooting methods combined with epidemic simulation 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Pekar 2022 is the molecular-clock half of a coordinated two-paper Science package with Worobey 2022; the papers cross-reference each other and share much of their author list, so the casebook represents them as a coordinated pair rather than as two independent lines of evidence. Its specific contribution to the map is a *dated* two-introduction model (lineages A and B, November 2019) that sharpens Andersen 2020's general "natural selection in an animal host or in early humans" framing into a testable timeline — and thereby also sharpens what the lab-leak side would have to displace.
+
+An earlier version of this ingest speculated that this paper bears on the Bloom letter's dating arguments, hedged with "if that source discusses timing" — it does not; the letter takes no position on molecular-clock dating. That edge is withdrawn as speculative.
+
+- [Whether the Huanan market was the pandemic's epicenter or an amplifier](../notes/huanan-market-epicenter-contested-joint.md) — evidence: the two-introduction molecular-clock dating that constrains when and how often the virus entered humans
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the zoonotic pole's phylodynamic argument
+- [worobey-2022-huanan-market-early-epicenter-covid19.md](./worobey-2022-huanan-market-early-epicenter-covid19.md) — compares-with: the spatial-epidemiological half of the same coordinated package, with a substantially overlapping author list
 
 ## Extractable Value
 

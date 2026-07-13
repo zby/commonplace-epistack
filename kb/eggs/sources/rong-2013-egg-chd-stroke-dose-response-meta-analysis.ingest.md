@@ -24,7 +24,14 @@ This 2013 BMJ dose-response meta-analysis pools 8 prospective cohort studies (5 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Rong 2013 is the earlier of the two null-association meta-analyses and the one whose diabetic-subgroup result is *nominally significant* (RR 1.54, 1.14-2.09) where its successor's is equivocal. That asymmetry is the substance of the diabetic-subgroup note: the two sources on the same side of the headline question disagree about the strength of the one signal that survives inside it.
+
+Its relationship to Drouin-Chartier 2020 is not arm's-length replication — the two share a senior author (Frank B. Hu) and overlapping cohorts — which the casebook records rather than treating the null pole as an independent convergence of evidence.
+
+- [The diabetic subgroup as a contested joint in the egg/cholesterol evidence](../notes/diabetic-subgroup-as-a-contested-joint.md) — evidence: the stronger, nominally significant diabetic-subgroup estimate
+- [Zhong 2019 versus the null-association meta-analyses](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md) — evidence: the null pole's earlier and methodologically explicit member
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: no overall CHD/stroke association on a dose-response synthesis of 8 cohorts
+- [drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md](./drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md) — compares-with: the successor synthesis, non-independent of this one
 
 ## Extractable Value
 

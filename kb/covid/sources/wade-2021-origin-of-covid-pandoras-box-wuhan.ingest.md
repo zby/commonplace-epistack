@@ -32,7 +32,13 @@ Published in the Bulletin of the Atomic Scientists on 5 May 2021, this essay is 
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Wade's essay is the case's public-transmission artifact: the piece that carried the lab-leak argument to a broad, non-specialist audience in spring 2021. The casebook's use of it is deliberately restricted. It is an argued synthesis by a science journalist, not original research and not first-hand reporting; its technical claims are drawn from others (Segreto & Deigin, Chan, Ebright, Quay, Relman), and its acknowledgments credit Deigin's earlier independent essay as the originating analysis. So the map cites Wade for *what became publicly arguable and when*, and cites the technical sources for the technical claims themselves.
+
+Held against the Bloom letter, published nine days earlier, it marks the two distinct registers the lab hypothesis entered the mainstream in: eighteen scientists asking for investigation while taking no position, and one journalist reaching an explicit conclusion. Conflating them would misattribute a verdict to the scientists.
+
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the argued journalistic synthesis that moved the lab hypothesis into mainstream public debate
+- [segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md](./segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md) — compares-with: the peer-reviewed source whose furin-cleavage-site and codon arguments this essay restates for a general audience
+- [bloom-et-al-2021-investigate-origins-of-covid-19-letter.md](./bloom-et-al-2021-investigate-origins-of-covid-19-letter.md) — compares-with: the contemporaneous process appeal, which reaches no conclusion where this essay does
 
 ## Extractable Value
 

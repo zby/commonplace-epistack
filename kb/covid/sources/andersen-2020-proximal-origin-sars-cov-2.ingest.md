@@ -32,7 +32,14 @@ Andersen, Rambaut, Lipkin, Holmes, and Garry's March 2020 Nature Medicine corres
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+"Proximal Origin" is the zoonotic side's foundational genomic argument and the single most contested document in the case. Its casebook role is twofold: it supplies the natural-selection reading of the RBD and furin cleavage site that the furin note holds against Segreto & Deigin's lab-manipulation reading, and it is the paper the later zoonotic literature (Worobey 2022, Pekar 2022) treats as established background while extending it with evidence unavailable in March 2020.
+
+Two facts the casebook keeps attached to it. Its author set is not independent of the later zoonotic papers — Andersen, Rambaut, Holmes and Garry appear on Worobey and Pekar too — so the zoonotic pole is substantially one extended research programme, not three convergent ones. And the paper is separately contested over whether its authors' private early-2020 communications expressed more lab-origin uncertainty than the published text conveys; that controversy is *not* captured in this collection and the casebook must not assert it from this source.
+
+- [Whether the furin cleavage site and RBD are evidence of laboratory manipulation](../notes/furin-cleavage-site-and-genomic-features-contested-joint.md) — derived-from: the natural-selection reading of the genomic features
+- [Whether SARS-CoV-2 arose from zoonotic spillover or a laboratory-associated incident](../notes/whether-sars-cov-2-arose-from-zoonotic-spillover-or-a-lab-incident.md) — evidence: the zoonotic pole's founding scientific statement
+- [segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md](./segreto-deigin-2021-genetic-structure-sars-cov-2-lab-origin.md) — compares-with: the peer-reviewed paper whose seventh section is a structured rebuttal of this one
+- [worobey-2022-huanan-market-early-epicenter-covid19.md](./worobey-2022-huanan-market-early-epicenter-covid19.md) — compares-with: the later, substantially same-author extension of this argument
 
 ## Extractable Value
 

@@ -24,7 +24,17 @@ Pooling individual-level diet and outcome data across six long-running US cohort
 
 ## Connections Found
 
-The `../notes/` casebook collection is empty — cleared for the from-scratch rebuild (2026-07-13). Per current ingest guidance, no prospective connection inventory is written while no casebook notes exist; this section will name the source's durable dialectical role once Phase 3 casebook notes are written.
+Zhong 2019 is the source that reopened the case: an individual-participant-data pooled analysis of six US cohorts reporting a positive dose-response association after a decade of reassuring syntheses. It is the positive pole of the epidemiological dispute, and its own Discussion supplies the attributable *reason* for the disagreement — it ascribes prior null findings partly to residual confounding and shorter follow-up. The casebook's dispute note is built from that exchange: Zhong's stated grounds on one side, Drouin-Chartier's named rebuttal on the other, with the map itself not adjudicating.
+
+The genre distinction the shipped type system cannot express sits exactly on the axis of this dispute: this is a pooled analysis of primary cohort data, while Rong 2013 and Drouin-Chartier 2020 are syntheses of the published literature. All three carry `source_type: scientific-paper`.
+
+No connection is drawn to Barnard 2019's industry-funding critique: Zhong discloses no industry funding and is not among the studies that analysis characterises.
+
+- [Zhong 2019 versus the null-association meta-analyses](../notes/zhong-vs-null-meta-analyses-epidemiological-dispute.md) — derived-from: the positive dose-response finding and Zhong's own account of why the prior literature differs
+- [The diabetic subgroup as a contested joint in the egg/cholesterol evidence](../notes/diabetic-subgroup-as-a-contested-joint.md) — evidence: the positive-pole reading of the diabetic signal
+- [Whether dietary cholesterol and egg consumption raise cardiovascular risk](../notes/whether-dietary-cholesterol-and-eggs-raise-cardiovascular-risk.md) — evidence: the principal positive-association finding in the case
+- [rong-2013-egg-chd-stroke-dose-response-meta-analysis.md](./rong-2013-egg-chd-stroke-dose-response-meta-analysis.md) — compares-with: the null meta-analysis pole this paper positions itself against
+- [drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md](./drouin-chartier-2020-egg-consumption-cvd-cohorts-meta-analysis.md) — compares-with: the null synthesis that rebuts this paper by name
 
 ## Extractable Value
 
