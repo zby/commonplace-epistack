@@ -1,6 +1,8 @@
 {
   "experiment": "verdict x neutrality-reminder 2x2",
-  "status": "frozen, not launched",
+  "status": "retired before launch — do not execute",
+  "invalidated_at": "2026-07-12",
+  "invalidation_record": "../LESSONS-LEARNED.md",
   "frozen_at": "2026-07-12",
   "base_commit": "bbf088c9a9267af84d59a6f469dc8862e69d8989",
   "preregistration": {

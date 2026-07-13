@@ -1,6 +1,6 @@
 # Track A: neutrality instrument and factorial preparation
 
-Status: **complete** (2026-07-12) — see Results at the bottom. The factorial is frozen and **not launched**, which is the intended endpoint.
+Status: **failed preparation; restart required** (2026-07-12). The existing factorial was never launched and must not be launched. See [`track-a/LESSONS-LEARNED.md`](./track-a/LESSONS-LEARNED.md).
 
 ## Why this track exists
 
@@ -9,7 +9,7 @@ The casebooks make one central claim: they map a controversy without taking a si
 1. **The claim needs an instrument.** If we cannot detect a neutrality breach in our own notes, we cannot honestly assert the notes are neutral. The `## Review` section now in each case contract is a candidate instrument. It has never been run against the corpus, so we do not know whether it catches the drift signature the pilot found, or whether it fires on ordinary neutral connective prose.
 2. **The machinery needs evidence that it earns its cost.** The silently-averaged pilot showed drift is real but confounded verdict-presence with removal of the neutrality reminder. So we still cannot say whether the *reminder* — the cheap part, one sentence in a contract — does any work, or whether only the *absence of a verdict* — the expensive architectural part — does. That is the question a reader of the entry would ask, and the 2×2 answers it.
 
-The durable outputs are therefore: a review gate an operator can actually run on real casebook notes, an honest verdict on how far that gate can be trusted, and a launch-ready experiment whose result belongs in `backlog-to-commonplace.md` as methodology evidence. This track owns semantic measurement only; it implements no provenance tooling, and it is not a substitute for casebook coverage work (COVID remains the thinnest map).
+The former intended outputs were a runnable review gate and a launch-ready experiment. The post-completion audit found that those outputs did not meet their claimed boundary; they are retained as failed-preparation evidence. Any replacement remains semantic-measurement work only and must follow the staged restart boundary in `track-a/LESSONS-LEARNED.md`.
 
 ## Work
 
