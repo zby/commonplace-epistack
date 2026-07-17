@@ -10,6 +10,10 @@ Commonplace Epistack applies Commonplace — our general methodology for agent-o
 
 *Leave for your own bio / "see LinkedIn" — not something I should draft on your behalf.*
 
+## Additional Context
+
+Beyond the three casebooks, Commonplace is dogfooded on itself: the framework's own knowledge base documents a real, causally-connected self-improvement event, not narrated abstractly but traced through actual commits — an agent noticed its own type system was doing two incompatible jobs at once, drafted the fix, and that fix changed what the validator afterward enforced and what a later agent afterward searched: https://github.com/zby/commonplace/blob/v0.1.3/kb/reference/commonplace-as-a-reflective-system.md — If it's useful evidence that the loop in Sections 2–4 generalizes past epistemics specifically, that's an independent second worked instance, not something we're asking you to take on faith — it's checkable the same way the casebook figures are.
+
 ## Interest in Further Paid Work
 
 *Your call — earlier in this project you raised the idea that a strong-but-partial entry might still draw interest. If you want, I can draft an honest, non-oversold version of that ("we think the methodology and the caught-failure story are the strongest part of this entry, and there's a clear next-step roadmap in §7 if there's interest") — say the word.*
