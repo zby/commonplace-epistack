@@ -13,3 +13,4 @@ kb/reports/types/
 
 # Regenerable Commonplace reports
 kb/reports/connect/
+kb/reports/*.sqlite
