@@ -2,6 +2,8 @@
 
 **Repos:** this repository (casework: three casebooks, evidence, judge runbook) and [`commonplace`](https://github.com/zby/commonplace) (framework: methodology, types, validators, review system) — pinned at tag [**`v0.1.3`**](https://github.com/zby/commonplace/tree/v0.1.3), not a moving main. See `SUBMISSION-RUNBOOK.md` for setup and the audit commands.
 
+**What this is, precisely.** Commonplace is our general methodology for agent-operated, typed, review-gated knowledge bases. Epistack is that methodology *applied* to private epistemology — one investigator building a trustworthy, structured view of a contested topic for themselves — not a separate methodology invented for this competition. What follows demonstrates the application on real material; it is not yet a self-contained package someone else could point at a new topic today (Section 7 names this limit directly).
+
 ---
 
 ## 1. Why compounding fails under agents, and what we did about it
@@ -10,7 +12,7 @@ Investigations compound only when the next investigator — human or agent — c
 
 In an agent-operated system this is sharper than in a human-only one, because the methodology is not documentation *about* the system — it is the system's operative rule. An agent reads the collection contract, the type spec, the review criterion, and derives its behavior from what it found, with nobody deciding to re-derive it by hand. That means the unglamorous parts — descriptions written as retrieval filters, completeness marks that are enforced rather than merely asserted, quote verification that fails a build rather than warns — are epistemic infrastructure, not housekeeping. A rule nobody can find is inert; a completeness claim that stops a thorough reader while members are still missing cuts the wire exactly where it is trusted.
 
-**What we built in response** is not a claim that we solved epistemic assessment. It is a demonstration of a *self-improving epistemic methodology*: source capture, casebook contracts, type checks, quote verification, semantic review, and a backlog channel form a loop where discovered failures become operative changes to the next run, not lessons that evaporate. Section 7 reports a real failure this loop caught in its own evaluation layer — we are not asserting this abstractly.
+**What we built in response** is not a claim that we solved epistemic assessment. It is a demonstration that Commonplace's self-improving loop — source capture, casebook contracts, type checks, quote verification, semantic review, and a backlog channel — carries over to private epistemology intact: discovered failures become operative changes to the next run, not lessons that evaporate. Section 7 reports a real failure this loop caught in its own evaluation layer — we are not asserting this abstractly.
 
 ## 2. The loop, and where the human is
 
@@ -89,6 +91,7 @@ The same pipeline — capture, connect, structure, verify, review — ran on thr
 
 **Other named limits, not solved in prose:**
 
+- **Not yet a self-contained package.** Standing up a new casebook today means a person familiar with Commonplace hand-assembling the collection contracts, local types, and case structure — the way these three were built — not running a tool against a new topic and getting a casebook out. Turning the application into a reusable package is future work, not a claim this submission makes.
 - **No enforced lineage from proposal → ADR → implementation.** Design rationale management here is a *distributed-surfaces-plus-author-discipline* practice, not a mechanically-traced one; an unretrieved rule is still an inert rule even when it is retained somewhere.
 - **Generalization is demonstrated on three worked case shapes, not proven by independent replication.** A clean-room convergence experiment that would separate forced structure from freely chosen structure is designed and preregistered, not run.
 - **Correlated-evidence and funding-cluster detection generalize only as prose-plus-metadata today** (Section 6), not as a reusable computed instrument — the honest state of a real but partial capability.
