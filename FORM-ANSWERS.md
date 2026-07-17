@@ -14,6 +14,4 @@ Commonplace Epistack applies our general methodology for agent-operated, review-
 
 Commonplace is also dogfooded on itself: the framework's knowledge base documents a real self-improvement event, traced through actual commits — an agent noticed its own type system was doing two incompatible jobs, fixed it, and that fix changed what the validator afterward enforced. It's a second worked instance of the loop, outside epistemics and checkable the same way the casebook figures are: https://github.com/zby/commonplace/blob/v0.1.3/kb/reference/commonplace-as-a-reflective-system.md
 
-## Interest in Further Paid Work
 
-*Your call — earlier in this project you raised the idea that a strong-but-partial entry might still draw interest. If you want, I can draft an honest, non-oversold version of that ("we think the methodology and the caught-failure story are the strongest part of this entry, and there's a clear next-step roadmap in §7 if there's interest") — say the word.*
